@@ -1,0 +1,181 @@
+{
+ "title": "We and they: amra, tomra, ora",
+ "focus": "Plural pronouns amra / tomra / ora with their possessive and object forms, verb endings across tenses, and noun plurals with -ra and -gulo.",
+ "body": "# We and they: amra, tomra, ora\n\nThe plural pronouns are easy, because they **borrow the verb endings you already know**:\n\n- **amra** (we) takes the same ending as **ami**: ami jai → **amra jai**\n- **tomra** (you all) takes the same ending as **tumi**: tumi jao → **tomra jao**\n- **ora** (they) takes the same ending as **o**: o jay → **ora jay**\n\nSo there's nothing new to learn on the verb. Only the pronoun changes.\n\n| | Present | Past | Future | Right now |\n|---|---|---|---|---|\n| **amra** (we) | amra jai | amra gelam | amra jabo | amra jacchi |\n| **tomra** (you all) | tomra jao | tomra gele | tomra jabe | tomra jaccho |\n| **ora** (they) | ora jay | ora gelo | ora jabe | ora jacche |\n\nThe other forms add **-der** instead of -r:\n\n| | Possessive | To / object |\n|---|---|---|\n| amra | **amader** (our) | **amaderke** (to us) |\n| tomra | **tomader** (your, plural) | **tomaderke** (to you all) |\n| ora | **oder** (their) | **oderke** (to them) |\n\n**Plural nouns.** Add **-ra** to people and **-gulo** to things and animals: **bondhu-ra** (the friends), **chele-ra** (the boys), **beral-gulo** (the cats), **boi-gulo** (the books). Like -ta, these mean *the* specific ones.\n\nWith a quantity word, **don't** add a plural ending: **anek lok** (many people), **kichu boi** (some books), **sob khabar** (all the food).\n\n## Examples\n\n- **amra kal jabo**: we'll go tomorrow\n- **ora gelo**: they went\n- **tomra kothay jaccho?**: where are you all going?\n- **Ollie amader beral**: Ollie is our cat\n- **amaderke bolo**: tell us\n- **beral-gulo ghumocche**: the cats are sleeping\n- **amar bondhu-ra ashche**: my friends are coming\n- **anek lok esheche**: lots of people have come\n\n## Common mistakes\n\n- ❌ **anek lok-ra**. With anek, kichu or sob, leave the noun bare: ✅ **anek lok**.\n- ❌ **ora jai**. ora takes the o ending: ✅ **ora jay**. Think of ami/amra, tumi/tomra, o/ora as pairs.\n- Use **-ra** for people and **-gulo** for everything else. **chele-gulo** exists, but it sounds dismissive.\n\n## Words\n\nPeople: **lok**, **manush**, **chele**, **meye**, **bondhu**, **baccha**, plus **sobai** (everyone), **keu** (someone), **kichu** (something), **sob** (all), **anek** (many).\n",
+ "cards": [
+  {
+   "English": "We go (in general)",
+   "Romanization": "amra jai",
+   "Bengali": "আমরা যাই",
+   "Notes": "amra takes the same ending as ami: ami jai → amra jai"
+  },
+  {
+   "English": "They go (in general)",
+   "Romanization": "ora jay",
+   "Bengali": "ওরা যায়",
+   "Notes": "ora takes the same ending as o: o jay → ora jay"
+  },
+  {
+   "English": "We went (past)",
+   "Romanization": "amra gelam",
+   "Bengali": "আমরা গেলাম",
+   "Notes": "same as ami gelam; only the pronoun changes"
+  },
+  {
+   "English": "They went",
+   "Romanization": "ora gelo",
+   "Bengali": "ওরা গেলো",
+   "Notes": "same as o gelo"
+  },
+  {
+   "English": "We'll go tomorrow",
+   "Romanization": "amra kal jabo",
+   "Bengali": "আমরা কাল যাবো",
+   "Notes": "amra + -bo, like ami jabo"
+  },
+  {
+   "English": "They will come tomorrow",
+   "Romanization": "ora kal ashbe",
+   "Bengali": "ওরা কাল আসবে",
+   "Notes": "ora + -be, like o ashbe"
+  },
+  {
+   "English": "Where are you all going? (to a group)",
+   "Romanization": "tomra kothay jaccho?",
+   "Bengali": "তোমরা কোথায় যাচ্ছো?",
+   "Notes": "tomra (you all) takes the tumi ending: jaccho"
+  },
+  {
+   "English": "Have you all eaten? (to a group)",
+   "Romanization": "tomra kheyecho?",
+   "Bengali": "তোমরা খেয়েছো?",
+   "Notes": "tomra + kheyecho, the same ending as tumi kheyecho"
+  },
+  {
+   "English": "Ollie is our cat",
+   "Romanization": "Ollie amader beral",
+   "Bengali": "অলি আমাদের বিড়াল",
+   "Notes": "amader = our; amar → amader"
+  },
+  {
+   "English": "Where's your (plural) house? — to a group",
+   "Romanization": "tomader bari kothay?",
+   "Bengali": "তোমাদের বাড়ি কোথায়?",
+   "Notes": "tomader = your (plural); tomar → tomader"
+  },
+  {
+   "English": "What are their names?",
+   "Romanization": "oder naam ki?",
+   "Bengali": "ওদের নাম কী?",
+   "Notes": "oder = their; naam stays singular"
+  },
+  {
+   "English": "Tell us",
+   "Romanization": "amaderke bolo",
+   "Bengali": "আমাদেরকে বলো",
+   "Notes": "amaderke = (to) us; amake → amaderke"
+  },
+  {
+   "English": "I saw them",
+   "Romanization": "ami oderke dekhlam",
+   "Bengali": "আমি ওদেরকে দেখলাম",
+   "Notes": "oderke = them; oke → oderke"
+  },
+  {
+   "English": "The cats are sleeping (right now)",
+   "Romanization": "beral-gulo ghumocche",
+   "Bengali": "বিড়ালগুলো ঘুমোচ্ছে",
+   "Notes": "-gulo = plural 'the' for animals and things"
+  },
+  {
+   "English": "The boys are playing (right now)",
+   "Romanization": "chele-ra khelche",
+   "Bengali": "ছেলেরা খেলছে",
+   "Notes": "-ra = plural for people; khela → khelche"
+  },
+  {
+   "English": "My friends are coming (right now)",
+   "Romanization": "amar bondhu-ra ashche",
+   "Bengali": "আমার বন্ধুরা আসছে",
+   "Notes": "bondhu + -ra = the friends"
+  },
+  {
+   "English": "We all went",
+   "Romanization": "amra sobai gelam",
+   "Bengali": "আমরা সবাই গেলাম",
+   "Notes": "sobai = everyone; amra sobai = all of us"
+  },
+  {
+   "English": "Lots of people have come",
+   "Romanization": "anek lok esheche",
+   "Bengali": "অনেক লোক এসেছে",
+   "Notes": "anek (many) + bare noun: no -ra after anek"
+  },
+  {
+   "English": "I'll buy some books",
+   "Romanization": "ami kichu boi kinbo",
+   "Bengali": "আমি কিছু বই কিনবো",
+   "Notes": "kichu = some; the noun stays bare"
+  },
+  {
+   "English": "person / people (everyday word)",
+   "Romanization": "lok",
+   "Bengali": "লোক",
+   "Notes": "anek lok = lots of people; ekjon lok = a person"
+  },
+  {
+   "English": "person / human being",
+   "Romanization": "manush",
+   "Bengali": "মানুষ",
+   "Notes": "o bhalo manush = he/she is a good person"
+  },
+  {
+   "English": "boy / son",
+   "Romanization": "chele",
+   "Bengali": "ছেলে",
+   "Notes": "amar chele = my son; ekta chele = a boy"
+  },
+  {
+   "English": "girl / daughter",
+   "Romanization": "meye",
+   "Bengali": "মেয়ে",
+   "Notes": "amar meye = my daughter; meye-ra = the girls"
+  },
+  {
+   "English": "friend",
+   "Romanization": "bondhu",
+   "Bengali": "বন্ধু",
+   "Notes": "bondhu-ra = the friends"
+  },
+  {
+   "English": "child / baby / kid",
+   "Romanization": "baccha",
+   "Bengali": "বাচ্চা",
+   "Notes": "baccha-ra = the kids; also used for kittens and puppies"
+  },
+  {
+   "English": "everyone",
+   "Romanization": "sobai",
+   "Bengali": "সবাই",
+   "Notes": "sob (all) + -i; takes the o ending: sobai jay"
+  },
+  {
+   "English": "someone / anyone",
+   "Romanization": "keu",
+   "Bengali": "কেউ",
+   "Notes": "with na or -ni it means 'nobody': keu asheni"
+  },
+  {
+   "English": "Is anyone home?",
+   "Romanization": "barite keu ache?",
+   "Bengali": "বাড়িতে কেউ আছে?",
+   "Notes": "keu = anyone; ache = is there"
+  },
+  {
+   "English": "Nobody has come",
+   "Romanization": "keu asheni",
+   "Bengali": "কেউ আসেনি",
+   "Notes": "keu + -ni = nobody has; like o asheni"
+  }
+ ]
+}

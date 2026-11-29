@@ -1,0 +1,187 @@
+{
+ "title": "Feelings and the body: lage and paoa",
+ "focus": "The impersonal lage / paoa construction with the -r subject (amar thanda lagche, amar ghum pacche); body parts and aches.",
+ "body": "# Feelings and the body: lage and paoa\n\nIn English you say \"I am cold\" or \"I like it\". Bengali turns it around: the feeling **happens to you**. The person goes in the **-r (genitive)** form, and the feeling is the subject of **lage** (strikes, is felt) or **paoa** (gets).\n\n**amar thanda lagche** = I'm cold (lit. \"to-me cold is-striking\").\n\n**amar bhalo lage** = I like it (lit. \"to-me good strikes\").\n\nYou already know **amar khide peyeche** (I'm hungry). That's the same pattern with **paoa**.\n\n| Feeling | Bengali | Lit. |\n|---|---|---|\n| I like it (in general) | **amar bhalo lage** | to-me good strikes |\n| I liked it (just now) | **amar bhalo legeche** | to-me good has-struck |\n| I didn't like it | **amar bhalo lageni** | to-me good didn't-strike |\n| I'm cold | **amar thanda lagche** | to-me cold is-striking |\n| I'm sleepy | **amar ghum pacche** | to-me sleep is-getting |\n| I'm thirsty | **amar teshta peyeche** | to-me thirst has-got |\n| I'm scared | **amar bhoy lagche** | to-me fear is-striking |\n| I'm embarrassed | **amar lojja lagche** | to-me shame is-striking |\n| I'm tired | **amar klanto lagche** | to-me tired is-striking |\n| I'm angry | **amar rag hocche** | to-me anger is-happening |\n| I'm sad | **amar mon kharap** | my mind (is) bad |\n| My head hurts | **amar matha byatha korche** | my head pain is-doing |\n\nThe verb never changes for the person. Only the first word changes: **amar** (me), **tomar** (you), **or** (him/her), **Ollie-r** (Ollie).\n\n**Tense.** **lage** = in general, **lagche** = right now, **legeche** = has struck (a reaction to something you just tried), **lageni** = didn't.\n\n## Examples\n\n- **tomar Kolkata bhalo lage?**: do you like Kolkata?\n- **khabar-ta amar khub bhalo legeche**: I really liked the food\n- **amar ghum pacche**: I'm sleepy\n- **Ollie-r abar khide peyeche**: Ollie is hungry again\n- **amar pet byatha korche**: my stomach hurts\n\n## Common mistakes\n\n- ❌ **ami thanda**. That sounds like \"I am a cold thing\". Say ✅ **amar thanda lagche**.\n- ❌ **ami bhalo lage**. The person takes -r: ✅ **amar bhalo lage**.\n- **amar khide peyeche** uses the -eche form even though you're hungry *now*: the hunger \"has arrived\". The same goes for **teshta peyeche**.\n\n## Words\n\nThe body: **matha** (head), **chokh** (eye), **kan** (ear), **nak** (nose), **mukh** (mouth, face), **dat** (tooth), **hat** (hand, arm), **pa** (foot, leg), **pet** (stomach), **pith** (back), **gola** (throat), **chul** (hair). Add **byatha korche** for any ache: **pith byatha korche** (my back hurts).\n",
+ "cards": [
+  {
+   "English": "I like it (in general)",
+   "Romanization": "amar bhalo lage",
+   "Bengali": "আমার ভালো লাগে",
+   "Notes": "lit. 'to-me good strikes'; the person takes -r"
+  },
+  {
+   "English": "I didn't like it",
+   "Romanization": "amar bhalo lageni",
+   "Bengali": "আমার ভালো লাগেনি",
+   "Notes": "lage + -ni = didn't strike"
+  },
+  {
+   "English": "Did you like it? (just now)",
+   "Romanization": "tomar bhalo legeche?",
+   "Bengali": "তোমার ভালো লেগেছে?",
+   "Notes": "legeche = has struck; use it for a reaction to something just tried"
+  },
+  {
+   "English": "I really liked the food",
+   "Romanization": "khabar-ta amar khub bhalo legeche",
+   "Bengali": "খাবারটা আমার খুব ভালো লেগেছে",
+   "Notes": "a nice thing to say after a meal at the in-laws'"
+  },
+  {
+   "English": "Do you like Kolkata?",
+   "Romanization": "tomar Kolkata bhalo lage?",
+   "Bengali": "তোমার কলকাতা ভালো লাগে?",
+   "Notes": "tomar = to you; lage = in general"
+  },
+  {
+   "English": "Ollie likes fish",
+   "Romanization": "Ollie-r mach bhalo lage",
+   "Bengali": "অলির মাছ ভালো লাগে",
+   "Notes": "Ollie-r = to Ollie; mach = fish"
+  },
+  {
+   "English": "I'm cold (feeling cold)",
+   "Romanization": "amar thanda lagche",
+   "Bengali": "আমার ঠান্ডা লাগছে",
+   "Notes": "lagche = is striking (right now); not 'ami thanda'"
+  },
+  {
+   "English": "I'm sleepy",
+   "Romanization": "amar ghum pacche",
+   "Bengali": "আমার ঘুম পাচ্ছে",
+   "Notes": "ghum = sleep; pacche = is getting (paoa)"
+  },
+  {
+   "English": "Ollie is hungry again",
+   "Romanization": "Ollie-r abar khide peyeche",
+   "Bengali": "অলির আবার খিদে পেয়েছে",
+   "Notes": "same pattern as amar khide peyeche; abar = again"
+  },
+  {
+   "English": "I'm thirsty",
+   "Romanization": "amar teshta peyeche",
+   "Bengali": "আমার তেষ্টা পেয়েছে",
+   "Notes": "teshta = thirst; works just like khide peyeche"
+  },
+  {
+   "English": "I'm scared",
+   "Romanization": "amar bhoy lagche",
+   "Bengali": "আমার ভয় লাগছে",
+   "Notes": "bhoy = fear; you'll also hear bhoy korche"
+  },
+  {
+   "English": "I'm embarrassed / shy",
+   "Romanization": "amar lojja lagche",
+   "Bengali": "আমার লজ্জা লাগছে",
+   "Notes": "lojja = shame, shyness"
+  },
+  {
+   "English": "I'm feeling tired",
+   "Romanization": "amar klanto lagche",
+   "Bengali": "আমার ক্লান্ত লাগছে",
+   "Notes": "klanto = tired"
+  },
+  {
+   "English": "I'm getting angry",
+   "Romanization": "amar rag hocche",
+   "Bengali": "আমার রাগ হচ্ছে",
+   "Notes": "rag = anger; hocche = is happening"
+  },
+  {
+   "English": "I'm sad / I'm feeling down",
+   "Romanization": "amar mon kharap",
+   "Bengali": "আমার মন খারাপ",
+   "Notes": "lit. 'my mind (is) bad'; no verb needed"
+  },
+  {
+   "English": "I'm not feeling well",
+   "Romanization": "amar shorir bhalo nei",
+   "Bengali": "আমার শরীর ভালো নেই",
+   "Notes": "shorir = body; lit. 'my body isn't well'"
+  },
+  {
+   "English": "I have a headache",
+   "Romanization": "amar matha byatha korche",
+   "Bengali": "আমার মাথা ব্যথা করছে",
+   "Notes": "matha = head; byatha korche = is aching"
+  },
+  {
+   "English": "My stomach hurts",
+   "Romanization": "amar pet byatha korche",
+   "Bengali": "আমার পেট ব্যথা করছে",
+   "Notes": "pet = stomach; swap in any body part"
+  },
+  {
+   "English": "head",
+   "Romanization": "matha",
+   "Bengali": "মাথা",
+   "Notes": "matha kharap = crazy (lit. 'bad head')"
+  },
+  {
+   "English": "eye",
+   "Romanization": "chokh",
+   "Bengali": "চোখ",
+   "Notes": "the kh is breathy"
+  },
+  {
+   "English": "ear",
+   "Romanization": "kan",
+   "Bengali": "কান",
+   "Notes": "kan byatha = earache"
+  },
+  {
+   "English": "nose",
+   "Romanization": "nak",
+   "Bengali": "নাক",
+   "Notes": "short a"
+  },
+  {
+   "English": "mouth / face",
+   "Romanization": "mukh",
+   "Bengali": "মুখ",
+   "Notes": "means both mouth and face"
+  },
+  {
+   "English": "tooth",
+   "Romanization": "dat",
+   "Bengali": "দাঁত",
+   "Notes": "nasal vowel (দাঁত); dat byatha = toothache"
+  },
+  {
+   "English": "hand / arm",
+   "Romanization": "hat",
+   "Bengali": "হাত",
+   "Notes": "covers the whole arm"
+  },
+  {
+   "English": "foot / leg",
+   "Romanization": "pa",
+   "Bengali": "পা",
+   "Notes": "covers the whole leg"
+  },
+  {
+   "English": "back (of the body)",
+   "Romanization": "pith",
+   "Bengali": "পিঠ",
+   "Notes": "pith byatha = backache"
+  },
+  {
+   "English": "throat",
+   "Romanization": "gola",
+   "Bengali": "গলা",
+   "Notes": "also 'voice' and 'neck'"
+  },
+  {
+   "English": "hair (on the head)",
+   "Romanization": "chul",
+   "Bengali": "চুল",
+   "Notes": "Ollie's fur is lom, not chul"
+  },
+  {
+   "English": "Ollie is sleeping on my back",
+   "Romanization": "Ollie amar pithe ghumocche",
+   "Bengali": "অলি আমার পিঠে ঘুমোচ্ছে",
+   "Notes": "pith + -e = on the back; ghumocche = is sleeping"
+  }
+ ]
+}

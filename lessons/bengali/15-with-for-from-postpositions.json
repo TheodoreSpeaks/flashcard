@@ -1,0 +1,187 @@
+{
+ "title": "With, for, from: postpositions",
+ "focus": "Postpositions with the -er form (amar sathe, tomar jonno, barir kache, khaoar age/pore, rasta diye, chini chara); town and getting around.",
+ "body": "# With, for, from: postpositions\n\nEnglish puts little words *before* a noun (with me, for you). Bengali puts them *after*, and most of them want the **-r / -er form** (the \"of\" form you already know from **amar**, **tomar**, **Ollie-r**, **barir**).\n\nSo \"with me\" is literally \"my with\": **amar sathe**. \"Near the house\" is \"the house's near\": **barir kache**. You already met this pattern in **tebiler opore** (on the table) and **barir bhetore** (inside the house).\n\n| Postposition | Meaning | Example |\n|---|---|---|\n| **sathe** | with (a person) | **amar sathe** = with me |\n| **jonno** | for | **tomar jonno** = for you |\n| **theke** | from | **Paris theke** = from Paris |\n| **kache** | near; on (someone) | **barir kache** = near the house; **amar kache** = I have it on me |\n| **age** | before | **khaoar age** = before eating |\n| **pore** | after | **khaoar pore** = after eating |\n| **diye** | through, along; using | **rasta diye** = along the road; **haat diye** = by hand |\n| **chara** | without | **chini chara** = without sugar |\n| **dike** | towards | **barir dike** = towards home |\n| **niche** | under | **tebiler niche** = under the table |\n| **pashe** | next to, beside | **amar pashe** = next to me |\n\nThree that break the -er rule:\n\n- **theke** sits straight after place names: **Paris theke**, **station theke**.\n- **diye** and **chara** sit straight after things: **rasta diye**, **chini chara**. With people, **chara** takes **-ke**: **tomake chara** (without you).\n- **age** and **pore** with a verb use the **-oar** form: **khaoa** (eating) → **khaoar age** (before eating).\n\n## Examples\n\n- **amar sathe esho**: come with me\n- **eta tomar jonno**: this is for you\n- **station-ta amar barir kache**: the station is near my house\n- **tomar kache taka ache?**: do you have money on you?\n- **ei rasta diye jao**: go along this road\n- **Ollie tebiler niche ache**: Ollie is under the table\n- **dokan-ta hashpataler pashe**: the shop is next to the hospital\n\n## Common mistakes\n\n- ❌ **sathe ami**. The postposition comes after, and the pronoun takes -r: ✅ **amar sathe**.\n- ❌ **ami sathe**. Use the \"of\" form: **amar**, **tomar**, **or**, **Ollie-r**.\n- To say *how* you travel, use the locative, not diye: **bus-e jabo** (I'll go by bus), **metro-te jabo** (by metro).\n\n## Words\n\nTown and getting around: **rasta** (road), **bajar** (market), **station**, **hashpatal** (hospital), **office**, **school**, **dokan** (shop), **gari** (car), **bus**, **metro**, **taxi**, **hete jaoa** (to walk, go on foot), **dur / dure** (far / far away).\n",
+ "cards": [
+  {
+   "English": "with me",
+   "Romanization": "amar sathe",
+   "Bengali": "আমার সাথে",
+   "Notes": "sathe = with; takes the -r form: amar (my) + sathe. Also heard: amar songe"
+  },
+  {
+   "English": "Come with me",
+   "Romanization": "amar sathe esho",
+   "Bengali": "আমার সাথে এসো",
+   "Notes": "esho = come (tumi command)"
+  },
+  {
+   "English": "I'll go with you",
+   "Romanization": "ami tomar sathe jabo",
+   "Bengali": "আমি তোমার সাথে যাবো",
+   "Notes": "tomar sathe = with you; lit. 'your with'"
+  },
+  {
+   "English": "This is for you",
+   "Romanization": "eta tomar jonno",
+   "Bengali": "এটা তোমার জন্য",
+   "Notes": "jonno = for; tomar jonno = for you"
+  },
+  {
+   "English": "I bought fish for Ollie",
+   "Romanization": "ami Ollie-r jonno mach kinlam",
+   "Bengali": "আমি অলির জন্য মাছ কিনলাম",
+   "Notes": "Ollie-r jonno = for Ollie; mach = fish"
+  },
+  {
+   "English": "I've come from Paris",
+   "Romanization": "ami Paris theke eshechi",
+   "Bengali": "আমি প্যারিস থেকে এসেছি",
+   "Notes": "theke = from; goes straight after a place name, no -er"
+  },
+  {
+   "English": "How far is it from the station?",
+   "Romanization": "station theke koto dur?",
+   "Bengali": "স্টেশন থেকে কত দূর?",
+   "Notes": "theke = from; koto dur = how far"
+  },
+  {
+   "English": "The station is near my house",
+   "Romanization": "station-ta amar barir kache",
+   "Bengali": "স্টেশনটা আমার বাড়ির কাছে",
+   "Notes": "barir kache = near the house; lit. 'the house's near'"
+  },
+  {
+   "English": "Do you have money (on you)?",
+   "Romanization": "tomar kache taka ache?",
+   "Bengali": "তোমার কাছে টাকা আছে?",
+   "Notes": "X-er kache ache = X has it on them, right now"
+  },
+  {
+   "English": "Wash your hands before eating",
+   "Romanization": "khaoar age hat dhuye nao",
+   "Bengali": "খাওয়ার আগে হাত ধুয়ে নাও",
+   "Notes": "khaoa → khaoar age = before eating; dhuye nao = wash (for yourself)"
+  },
+  {
+   "English": "Ollie sleeps after eating (in general)",
+   "Romanization": "Ollie khaoar pore ghumay",
+   "Bengali": "অলি খাওয়ার পরে ঘুমায়",
+   "Notes": "khaoar pore = after eating"
+  },
+  {
+   "English": "Go along this road",
+   "Romanization": "ei rasta diye jao",
+   "Bengali": "এই রাস্তা দিয়ে যাও",
+   "Notes": "diye = through / along; rasta = road"
+  },
+  {
+   "English": "tea without sugar",
+   "Romanization": "chini chara cha",
+   "Bengali": "চিনি ছাড়া চা",
+   "Notes": "chara = without; comes after the noun; chini = sugar"
+  },
+  {
+   "English": "I can't live without you",
+   "Romanization": "ami tomake chara thakte parbo na",
+   "Bengali": "আমি তোমাকে ছাড়া থাকতে পারবো না",
+   "Notes": "with people chara takes -ke: tomake chara = without you"
+  },
+  {
+   "English": "I'm heading home (right now)",
+   "Romanization": "ami barir dike jacchi",
+   "Bengali": "আমি বাড়ির দিকে যাচ্ছি",
+   "Notes": "dike = towards; barir dike = towards home"
+  },
+  {
+   "English": "Ollie is under the table",
+   "Romanization": "Ollie tebiler niche ache",
+   "Bengali": "অলি টেবিলের নিচে আছে",
+   "Notes": "niche = under; opposite of tebiler opore (on the table)"
+  },
+  {
+   "English": "Sit next to me",
+   "Romanization": "amar pashe bosho",
+   "Bengali": "আমার পাশে বসো",
+   "Notes": "pashe = beside; bosho = sit (tumi command)"
+  },
+  {
+   "English": "The shop is next to the hospital",
+   "Romanization": "dokan-ta hashpataler pashe",
+   "Bengali": "দোকানটা হাসপাতালের পাশে",
+   "Notes": "hashpatal + -er + pashe"
+  },
+  {
+   "English": "Go right",
+   "Romanization": "dan dike jao",
+   "Bengali": "ডান দিকে যাও",
+   "Notes": "dan = right; dike = towards, so 'go towards the right'"
+  },
+  {
+   "English": "road / street",
+   "Romanization": "rasta",
+   "Bengali": "রাস্তা",
+   "Notes": "ei rasta = this road"
+  },
+  {
+   "English": "market",
+   "Romanization": "bajar",
+   "Bengali": "বাজার",
+   "Notes": "pronounced with a j in Kolkata; bajar kora = to do the grocery shopping"
+  },
+  {
+   "English": "hospital",
+   "Romanization": "hashpatal",
+   "Bengali": "হাসপাতাল",
+   "Notes": "hashpatal-e = at/to the hospital"
+  },
+  {
+   "English": "car",
+   "Romanization": "gari",
+   "Bengali": "গাড়ি",
+   "Notes": "also any vehicle; rhymes with bari (house)"
+  },
+  {
+   "English": "to walk / go on foot",
+   "Romanization": "hete jaoa",
+   "Bengali": "হেঁটে যাওয়া",
+   "Notes": "hete = on foot (lit. 'having walked') + jaoa = to go"
+  },
+  {
+   "English": "I'll walk there (go on foot)",
+   "Romanization": "ami hete jabo",
+   "Bengali": "আমি হেঁটে যাবো",
+   "Notes": "hete = on foot; jabo = I'll go"
+  },
+  {
+   "English": "I'll go by bus",
+   "Romanization": "ami bus-e jabo",
+   "Bengali": "আমি বাসে যাবো",
+   "Notes": "bus-e = by/on the bus; travel uses the locative, not diye"
+  },
+  {
+   "English": "I'll go by metro",
+   "Romanization": "ami metro-te jabo",
+   "Bengali": "আমি মেট্রোতে যাবো",
+   "Notes": "metro + -te (after a vowel) = by metro"
+  },
+  {
+   "English": "Call a taxi",
+   "Romanization": "ekta taxi dako",
+   "Bengali": "একটা ট্যাক্সি ডাকো",
+   "Notes": "dako = call (over); same verb as Ollie-ke dako"
+  },
+  {
+   "English": "How do I get to the station?",
+   "Romanization": "station-e kibhabe jabo?",
+   "Bengali": "স্টেশনে কীভাবে যাবো?",
+   "Notes": "kibhabe = how, in what way; lit. 'to the station how will I go?'"
+  },
+  {
+   "English": "Is the market far?",
+   "Romanization": "bajar-ta ki dure?",
+   "Bengali": "বাজারটা কি দূরে?",
+   "Notes": "dure = far away; ki at the start makes a yes/no question"
+  }
+ ]
+}

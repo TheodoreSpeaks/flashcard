@@ -1,0 +1,187 @@
+{
+ "title": "Numbers, time and days",
+ "focus": "Numbers with the counters -ta and -jon; telling the time with kota baje; kal, porshu and torshu; days of the week; money and shopping.",
+ "body": "# Numbers, time and days\n\n**Numbers 1–10:** **ek, dui, tin, char, pach, choy, sat, aat, noy, dosh**. Bigger round numbers: **kuri** (20), **ponchash** (50), **eksho** (100), **ek hajar** (1000).\n\n**Counters.** When you count *things*, add **-ta** (or its variants) to the number: **ekta** (one), **duto** (two), **tinte** (three), **charte** (four), **pachta** (five). When you count *people*, use **-jon**: **ekjon, dujon, tinjon**. You already know **ekta kukur** (a dog); it's the same -ta.\n\n**Asking how many.** **koto?** is how much (money, amount): **koto dam?** **kota?** is how many (countable things): **kota beral?** For people, **kojon?** (how many people).\n\n**Telling the time.** The verb is **baje** (it strikes). **kota baje?** = what time is it? Answer with the counter: **pachta baje** (it's five o'clock). Add **-y** for \"at\": **pachtay** (at five), **kotay?** (at what time?). **sare** = half past: **sare charte** (4:30).\n\n| Word | Meaning |\n|---|---|\n| **kal** | yesterday / tomorrow (the tense tells you which) |\n| **porshu** | day before yesterday / day after tomorrow (by tense) |\n| **torshu** | three days ago / three days from now (by tense) |\n| **shokal** | morning (shokale = in the morning) |\n| **dupur** | midday, early afternoon |\n| **bikel** | late afternoon |\n| **shondhe** | evening (shondhebela = in the evening) |\n| **raat** | night (raate = at night) |\n| **minit / ghonta** | minute / hour |\n| **din / hapta / mash / bochor** | day / week / month / year (hapta is everyday; shoptaho is formal) |\n\n**Days of the week:** **Sombar** (Mon), **Mongolbar** (Tue), **Budhbar** (Wed), **Brihoshpotibar** (Thu), **Shukrobar** (Fri), **Shonibar** (Sat), **Robibar** (Sun). **bar** = day of the week, so **aaj ki bar?** = what day is it today? No word for \"on\" is needed: **Shonibar ashbo** = I'll come on Saturday.\n\n## Examples\n\n- **duto beral**: two cats\n- **tinjon lok**: three people\n- **kota baje?**: what time is it?\n- **sare charte baje**: it's half past four\n- **tumi kotay ashbe?**: what time will you come?\n- **ami porshu jabo**: I'll go the day after tomorrow\n- **o porshu elo**: he/she came the day before yesterday\n- **ek ghonta lagbe**: it'll take an hour\n- **etar dam koto?**: how much is this?\n\n## Common mistakes\n\n- ❌ **dui beral**. With a noun, use the counter form: ✅ **duto beral**, ✅ **dujon bondhu**.\n- ❌ **koto beral?** for \"how many cats\". Use ✅ **kota beral?** Keep **koto** for amounts and prices.\n- Don't use -ta for people when counting: ✅ **tinjon lok**, not tinte lok.\n\n## Words\n\nMoney and shopping: **taka** (money, rupees), **dam** (price), **sosta** (cheap), **dami** (expensive), **khuchro** (change, small notes), **koto dam?** (how much does it cost?).\n",
+ "cards": [
+  {
+   "English": "Numbers 1 to 5",
+   "Romanization": "ek, dui, tin, char, pach",
+   "Bengali": "এক, দুই, তিন, চার, পাঁচ",
+   "Notes": "pach has a nasal sound (পাঁচ); ek sounds close to 'ak'"
+  },
+  {
+   "English": "Numbers 6 to 10",
+   "Romanization": "choy, sat, aat, noy, dosh",
+   "Bengali": "ছয়, সাত, আট, নয়, দশ",
+   "Notes": "aat (8) has a long a; noy (9) is the same word as 'is not'"
+  },
+  {
+   "English": "twenty",
+   "Romanization": "kuri",
+   "Bengali": "কুড়ি",
+   "Notes": "Kolkata uses kuri; you'll also hear bish"
+  },
+  {
+   "English": "two cats",
+   "Romanization": "duto beral",
+   "Bengali": "দুটো বেড়াল",
+   "Notes": "dui + counter → duto; counted things take -ta/-to/-te"
+  },
+  {
+   "English": "three people",
+   "Romanization": "tinjon lok",
+   "Bengali": "তিনজন লোক",
+   "Notes": "-jon is the counter for people"
+  },
+  {
+   "English": "How many cats do you have?",
+   "Romanization": "tomar kota beral ache?",
+   "Bengali": "তোমার কটা বেড়াল আছে?",
+   "Notes": "kota = how many (countable); lit. 'your how-many cats are?'"
+  },
+  {
+   "English": "What time is it?",
+   "Romanization": "kota baje?",
+   "Bengali": "কটা বাজে?",
+   "Notes": "lit. 'how many strike?'; baje = (the clock) strikes"
+  },
+  {
+   "English": "It's five o'clock",
+   "Romanization": "pachta baje",
+   "Bengali": "পাঁচটা বাজে",
+   "Notes": "pach + -ta + baje; the hour takes the counter"
+  },
+  {
+   "English": "It's half past four",
+   "Romanization": "sare charte baje",
+   "Bengali": "সাড়ে চারটে বাজে",
+   "Notes": "sare = half past; char → charte"
+  },
+  {
+   "English": "What time will you come?",
+   "Romanization": "tumi kotay ashbe?",
+   "Bengali": "তুমি কটায় আসবে?",
+   "Notes": "kota + -y = at what time; ashbe = you'll come"
+  },
+  {
+   "English": "I'll go the day after tomorrow",
+   "Romanization": "ami porshu jabo",
+   "Bengali": "আমি পরশু যাবো",
+   "Notes": "porshu + future = day after tomorrow"
+  },
+  {
+   "English": "He/she came the day before yesterday",
+   "Romanization": "o porshu elo",
+   "Bengali": "ও পরশু এলো",
+   "Notes": "porshu + past = day before yesterday; like kal, the tense decides"
+  },
+  {
+   "English": "What day is it today?",
+   "Romanization": "aaj ki bar?",
+   "Bengali": "আজ কী বার?",
+   "Notes": "bar = day of the week"
+  },
+  {
+   "English": "I'll come on Saturday",
+   "Romanization": "ami Shonibar ashbo",
+   "Bengali": "আমি শনিবার আসবো",
+   "Notes": "no word for 'on' needed; Shonibar = Saturday"
+  },
+  {
+   "English": "I drink tea in the morning (habitually)",
+   "Romanization": "ami shokale cha khai",
+   "Bengali": "আমি সকালে চা খাই",
+   "Notes": "shokal (morning) + -e = in the morning"
+  },
+  {
+   "English": "Ollie sleeps the whole afternoon",
+   "Romanization": "Ollie sara dupur ghumay",
+   "Bengali": "অলি সারা দুপুর ঘুমায়",
+   "Notes": "sara = whole; dupur = midday / early afternoon"
+  },
+  {
+   "English": "It'll take an hour",
+   "Romanization": "ek ghonta lagbe",
+   "Bengali": "এক ঘণ্টা লাগবে",
+   "Notes": "ghonta = hour; lagbe = will take (laga = to be needed)"
+  },
+  {
+   "English": "Wait five minutes",
+   "Romanization": "pach minit darao",
+   "Bengali": "পাঁচ মিনিট দাঁড়াও",
+   "Notes": "darao = stand / wait; no counter with minit"
+  },
+  {
+   "English": "I'll stay in Kolkata for a week",
+   "Romanization": "ami ek hapta Kolkatay thakbo",
+   "Bengali": "আমি এক হপ্তা কলকাতায় থাকবো",
+   "Notes": "hapta = week (everyday word); shoptaho is formal"
+  },
+  {
+   "English": "I went to Kolkata last year",
+   "Romanization": "ami goto bochor Kolkata gelam",
+   "Bengali": "আমি গত বছর কলকাতা গেলাম",
+   "Notes": "goto = last; bochor = year"
+  },
+  {
+   "English": "money / rupees",
+   "Romanization": "taka",
+   "Bengali": "টাকা",
+   "Notes": "taka is both 'money' and the currency word"
+  },
+  {
+   "English": "How much is this?",
+   "Romanization": "etar dam koto?",
+   "Bengali": "এটার দাম কত?",
+   "Notes": "lit. 'this-of price how-much?'; dam = price"
+  },
+  {
+   "English": "cheap",
+   "Romanization": "sosta",
+   "Bengali": "সস্তা",
+   "Notes": "opposite of dami"
+  },
+  {
+   "English": "expensive",
+   "Romanization": "dami",
+   "Bengali": "দামি",
+   "Notes": "dam (price) + -i = pricey"
+  },
+  {
+   "English": "This is cheap, I'll buy two",
+   "Romanization": "eta sosta, ami duto kinbo",
+   "Bengali": "এটা সস্তা, আমি দুটো কিনবো",
+   "Notes": "duto on its own = two (of them)"
+  },
+  {
+   "English": "a hundred rupees",
+   "Romanization": "eksho taka",
+   "Bengali": "একশো টাকা",
+   "Notes": "eksho = one hundred; dusho = two hundred"
+  },
+  {
+   "English": "fifty rupees",
+   "Romanization": "ponchash taka",
+   "Bengali": "পঞ্চাশ টাকা",
+   "Notes": "ponchash = 50"
+  },
+  {
+   "English": "A thousand rupees? That's too expensive!",
+   "Romanization": "ek hajar taka? khub dami!",
+   "Bengali": "এক হাজার টাকা? খুব দামি!",
+   "Notes": "hajar = thousand"
+  },
+  {
+   "English": "Do you have change?",
+   "Romanization": "khuchro ache?",
+   "Bengali": "খুচরো আছে?",
+   "Notes": "khuchro = change, small notes or coins"
+  },
+  {
+   "English": "I don't have any money on me",
+   "Romanization": "amar kache taka nei",
+   "Bengali": "আমার কাছে টাকা নেই",
+   "Notes": "amar kache = with me / on me; nei = there isn't"
+  }
+ ]
+}

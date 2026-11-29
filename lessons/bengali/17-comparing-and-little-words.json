@@ -1,0 +1,187 @@
+{
+ "title": "Comparing and the little words",
+ "focus": "Comparison with -er cheye, aro, sobcheye, eki rokom, moto; particles -i, -o, to, tai na?, naki, cholo.",
+ "body": "# Comparing and the little words\n\n**Comparing** in Bengali doesn't change the adjective. There's no \"-er\" like big/bigger. Instead you put **-er cheye** (than) after the thing you're comparing with: **Ollie kukur-tar cheye boro** (Ollie is bigger than the dog, lit. 'Ollie, than the dog, big').\n\n| Pattern | Means | Example |\n|---|---|---|\n| X**-er cheye** + adj | more ... than X | **o amar cheye lomba**: he/she is taller than me |\n| X**-er cheye beshi** | more than X | **Ollie amar cheye beshi ghumay**: Ollie sleeps more than me |\n| **aro** | more, (even) more | **aro ektu**: a little more |\n| **sobcheye** + adj | the most ... | **eta sobcheye bhalo**: this is the best |\n| **eki rokom** | the same (kind) | **duto eki rokom**: the two are the same |\n| X**-er moto** | like X | **bagher moto**: like a tiger |\n\nThe **-er** is the same possessive ending you already know (amar, Ollie-r, kukur-tar). After **ami** you get **amar cheye**, after **tumi** **tomar cheye**.\n\n**The little words** are tiny particles that change the feel of a sentence. Kolkata speech is full of them.\n\n| Particle | Adds | Example |\n|---|---|---|\n| **-i** | emphasis: 'this very', 'me and nobody else' | **ami-i korbo**: *I'll* do it; **ekhuni**: right now |\n| **-o** | also, too, even | **ami-o**: me too; **jol-o dao**: give water too |\n| **to** | after all, I'm telling you | **ami to bolechi!**: I *did* tell you! |\n| **tai na?** | ..., right? / isn't it? | **aaj thanda, tai na?** |\n| **naki** | or / is it that...? | **cha naki kofi?**: tea or coffee? |\n| **cholo** | let's | **cholo jai**: let's go |\n\n## Examples\n\n- **Ollie kukur-tar cheye boro**: Ollie is bigger than the dog\n- **eta otar cheye beshi jhal**: this one is spicier than that one\n- **ami aro ektu khabo**: I'll have a little more\n- **Ollie sobcheye dushtu beral**: Ollie is the naughtiest cat\n- **Ollie ekta choto bagher moto**: Ollie is like a little tiger\n- **ekhuni esho**: come right now\n- **ami to tomake bolechi!**: I did tell you!\n- **tumi jaccho naki?**: oh, are you leaving?\n- **cholo cha khai**: let's have tea\n\n## Common mistakes\n\n- ❌ **Ollie kukur-ta cheye boro**. The thing you compare with takes **-er**: ✅ **kukur-tar cheye**.\n- ❌ **ami cheye**. Use the possessive: ✅ **amar cheye** (than me).\n- **naki** at the end of a sentence isn't \"or\". It means \"is that so?\": **tumi jaccho naki?** (you're going, are you?).\n- **-o** sticks to the word it's about: **ami-o jabo** (I'll go too) vs **jol-o dao** (give water too).\n\n## Words\n\nDescribing words: **lomba** (tall/long), **bete** (short), **mota** (fat/thick), **roga** (thin), **notun** (new), **purono** (old), **shoja** (easy/straight), **kothin** (hard), **mishti** (sweet), **jhal** (spicy), **tok** (sour), **nonta** (salty), **taratari** (quickly), **aste** (slowly).\n",
+ "cards": [
+  {
+   "English": "Ollie is bigger than the dog",
+   "Romanization": "Ollie kukur-tar cheye boro",
+   "Bengali": "অলি কুকুরটার চেয়ে বড়",
+   "Notes": "kukur-tar cheye = than the dog; the adjective boro doesn't change"
+  },
+  {
+   "English": "This one is spicier than that one",
+   "Romanization": "eta otar cheye beshi jhal",
+   "Bengali": "এটা ওটার চেয়ে বেশি ঝাল",
+   "Notes": "otar cheye = than that one; beshi (more) is optional but common"
+  },
+  {
+   "English": "He/she is taller than me",
+   "Romanization": "o amar cheye lomba",
+   "Bengali": "ও আমার চেয়ে লম্বা",
+   "Notes": "amar cheye = than me (not ami cheye); lomba = tall"
+  },
+  {
+   "English": "Ollie sleeps more than me",
+   "Romanization": "Ollie amar cheye beshi ghumay",
+   "Bengali": "অলি আমার চেয়ে বেশি ঘুমায়",
+   "Notes": "beshi = more; ghumay = sleeps (in general)"
+  },
+  {
+   "English": "I'll have a little more",
+   "Romanization": "ami aro ektu khabo",
+   "Bengali": "আমি আরো একটু খাবো",
+   "Notes": "aro = more; ektu = a little; handy at the dinner table"
+  },
+  {
+   "English": "This is the best",
+   "Romanization": "eta sobcheye bhalo",
+   "Bengali": "এটা সবচেয়ে ভালো",
+   "Notes": "sobcheye = than all = the most; sobcheye bhalo = best"
+  },
+  {
+   "English": "Ollie is the naughtiest cat",
+   "Romanization": "Ollie sobcheye dushtu beral",
+   "Bengali": "অলি সবচেয়ে দুষ্টু বেড়াল",
+   "Notes": "sobcheye + dushtu = most naughty"
+  },
+  {
+   "English": "Which one is the best?",
+   "Romanization": "kon-ta sobcheye bhalo?",
+   "Bengali": "কোনটা সবচেয়ে ভালো?",
+   "Notes": "kon-ta = which one; good for asking about sweets at a shop"
+  },
+  {
+   "English": "These two are the same",
+   "Romanization": "duto eki rokom",
+   "Bengali": "দুটো একই রকম",
+   "Notes": "duto = the two (things); eki rokom = the same kind (ek + -i emphasis)"
+  },
+  {
+   "English": "Ollie is like a little tiger",
+   "Romanization": "Ollie ekta choto bagher moto",
+   "Bengali": "অলি একটা ছোট বাঘের মতো",
+   "Notes": "bagh = tiger; bagher moto = like a tiger (-er + moto)"
+  },
+  {
+   "English": "I'll do it (me, not you)",
+   "Romanization": "ami-i korbo",
+   "Bengali": "আমিই করবো",
+   "Notes": "-i adds emphasis: 'I myself'"
+  },
+  {
+   "English": "Come right now! (to a friend)",
+   "Romanization": "ekhuni esho!",
+   "Bengali": "এখুনি এসো!",
+   "Notes": "ekhuni = ekhon + -i = this very moment"
+  },
+  {
+   "English": "Me too",
+   "Romanization": "ami-o",
+   "Bengali": "আমিও",
+   "Notes": "-o = also/too; ami-o jabo = I'll go too"
+  },
+  {
+   "English": "Give me water too",
+   "Romanization": "amake jol-o dao",
+   "Bengali": "আমাকে জলও দাও",
+   "Notes": "-o goes on the word it's about: jol-o = water too"
+  },
+  {
+   "English": "I did tell you!",
+   "Romanization": "ami to tomake bolechi!",
+   "Bengali": "আমি তো তোমাকে বলেছি!",
+   "Notes": "to = 'after all / you know'; adds insistence"
+  },
+  {
+   "English": "It's cold today, isn't it?",
+   "Romanization": "aaj thanda, tai na?",
+   "Bengali": "আজ ঠান্ডা, তাই না?",
+   "Notes": "tai na? = 'isn't that so?'; works after any statement"
+  },
+  {
+   "English": "Tea or coffee?",
+   "Romanization": "cha naki kofi?",
+   "Bengali": "চা নাকি কফি?",
+   "Notes": "naki = or (in questions)"
+  },
+  {
+   "English": "Oh, are you leaving? (is that so?)",
+   "Romanization": "tumi jaccho naki?",
+   "Bengali": "তুমি যাচ্ছ নাকি?",
+   "Notes": "naki at the end = 'is it that...?', mild surprise"
+  },
+  {
+   "English": "Let's go",
+   "Romanization": "cholo jai",
+   "Bengali": "চলো যাই",
+   "Notes": "cholo + verb (ami form) = let's ...; cholo khai = let's eat"
+  },
+  {
+   "English": "short (in height)",
+   "Romanization": "bete",
+   "Bengali": "বেঁটে",
+   "Notes": "opposite of lomba (tall); the e is nasal, 'bẽte'"
+  },
+  {
+   "English": "fat / thick",
+   "Romanization": "mota",
+   "Bengali": "মোটা",
+   "Notes": "also for a thick book; Ollie ektu mota = Ollie's a bit fat"
+  },
+  {
+   "English": "thin (of a person or animal)",
+   "Romanization": "roga",
+   "Bengali": "রোগা",
+   "Notes": "opposite of mota"
+  },
+  {
+   "English": "new",
+   "Romanization": "notun",
+   "Bengali": "নতুন",
+   "Notes": "notun bari = new house"
+  },
+  {
+   "English": "This is an old book",
+   "Romanization": "eta ekta purono boi",
+   "Bengali": "এটা একটা পুরোনো বই",
+   "Notes": "purono = old (things); not for people's age"
+  },
+  {
+   "English": "easy / straight",
+   "Romanization": "shoja",
+   "Bengali": "সোজা",
+   "Notes": "eta shoja = this is easy; shoja jao = go straight"
+  },
+  {
+   "English": "Bengali isn't hard",
+   "Romanization": "bangla kothin na",
+   "Bengali": "বাংলা কঠিন না",
+   "Notes": "kothin = hard/difficult"
+  },
+  {
+   "English": "The tea is too sweet",
+   "Romanization": "cha-ta khub beshi mishti",
+   "Bengali": "চা-টা খুব বেশি মিষ্টি",
+   "Notes": "mishti = sweet (also 'a sweet'); khub beshi = too much"
+  },
+  {
+   "English": "sour",
+   "Romanization": "tok",
+   "Bengali": "টক",
+   "Notes": "tok doi = sour (plain) yogurt"
+  },
+  {
+   "English": "salty",
+   "Romanization": "nonta",
+   "Bengali": "নোনতা",
+   "Notes": "nonta khabar = savoury/salty snacks"
+  },
+  {
+   "English": "quickly / fast",
+   "Romanization": "taratari",
+   "Bengali": "তাড়াতাড়ি",
+   "Notes": "everyday word; druto (দ্রুত) means the same but is bookish"
+  }
+ ]
+}

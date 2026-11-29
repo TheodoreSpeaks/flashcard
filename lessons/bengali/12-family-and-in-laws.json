@@ -1,0 +1,187 @@
+{
+ "title": "Family and in-laws",
+ "focus": "Kolkata kinship terms by side of the family, in-laws and hobu (to-be), polite phrases for meeting family, and words for visiting a home.",
+ "body": "# Family and in-laws\n\nBengali has a separate word for almost every relative, and the word says **which side** of the family they're on. You use these words to **address** people too: you call your fiancée's mother's sister **mashi**, not by her name. For anyone older than you, use the kin term, never the bare name.\n\n| Relation | Word | Their spouse |\n|---|---|---|\n| mother / father | **ma / baba** | |\n| elder brother / elder sister | **dada / didi** | boudi / jamaibabu |\n| younger brother / younger sister | **bhai / bon** | |\n| mother's sister | **mashi** | **mesho** |\n| father's sister | **pishi** | **pishe** |\n| father's younger brother | **kaku** | **kakima** |\n| father's elder brother | **jethu** | **jethima** |\n| mother's brother | **mama** | **mami** |\n| grandparents (mother's side) | **dadu / dida** | |\n| grandparents (father's side) | **thakurda / thakuma** | |\n\n**In-laws.** **shoshur** (father-in-law), **shashuri** (mother-in-law), **shoshur bari** (the in-laws' home). You will be the **jamai** (son-in-law). Before the wedding, **hobu** means \"to-be\": **hobu bou** (fiancée), **hobu bor** (fiancé).\n\n**Polite habits.** Greet elders with **nomoshkar** and hands together. Don't use their names; use the kin word, and add **-moshai** for extra respect (**meshomoshai**, **pishemoshai**). Bring **mishti**, and praise the food.\n\n## Examples\n\n- **o amar hobu bou**: she's my fiancée\n- **amra or mamar bari jabo**: we'll go to her mama's house\n- **sobai kemon ache?**: how is everyone?\n- **kakima, ranna-ta darun hoyeche**: kakima, the cooking is wonderful\n- **ki bole dakbo?**: what should I call them?\n- **ami mishti niye eshechi**: I've brought sweets\n\n## Common mistakes\n\n- ❌ Calling an elder by name. Use the kin term: **mashi**, **kaku**, **dada**.\n- Mixing up the sides: **mama** is mother's brother, **kaku** is father's brother. **mashi** is mother's sister, **pishi** is father's sister.\n- **dadu/dida** usually means the mother's parents in Kolkata; the father's parents are **thakurda/thakuma**.\n\n## Words\n\nHome and visiting: **rannaghor** (kitchen), **dorja** (door), **janala** (window), **chador** (sheet, shawl), **nimontron** (invitation), **mishti** (sweets), **bhetore esho** (come in), **abar esho** (come again).\n",
+ "cards": [
+  {
+   "English": "mum and dad / parents",
+   "Romanization": "ma-baba",
+   "Bengali": "মা-বাবা",
+   "Notes": "ma = mother, baba = father; together = parents"
+  },
+  {
+   "English": "elder brother / elder sister (also how you address them)",
+   "Romanization": "dada / didi",
+   "Bengali": "দাদা / দিদি",
+   "Notes": "used for any older man/woman of your generation, not just siblings"
+  },
+  {
+   "English": "younger brother / younger sister",
+   "Romanization": "bhai / bon",
+   "Bengali": "ভাই / বোন",
+   "Notes": "you call younger siblings by name, not by these words"
+  },
+  {
+   "English": "mother's sister (aunt) / her husband",
+   "Romanization": "mashi / mesho",
+   "Bengali": "মাসি / মেসো",
+   "Notes": "respectful: meshomoshai"
+  },
+  {
+   "English": "father's sister (aunt) / her husband",
+   "Romanization": "pishi / pishe",
+   "Bengali": "পিসি / পিসে",
+   "Notes": "respectful: pishemoshai"
+  },
+  {
+   "English": "father's younger brother (uncle) / his wife",
+   "Romanization": "kaku / kakima",
+   "Bengali": "কাকু / কাকিমা",
+   "Notes": "kakima is also how you address a friend's mother"
+  },
+  {
+   "English": "father's elder brother (uncle) / his wife",
+   "Romanization": "jethu / jethima",
+   "Bengali": "জেঠু / জেঠিমা",
+   "Notes": "jethu is older than baba; kaku is younger"
+  },
+  {
+   "English": "mother's brother (uncle) / his wife",
+   "Romanization": "mama / mami",
+   "Bengali": "মামা / মামি",
+   "Notes": "mamar bari = mama's house, the classic holiday home"
+  },
+  {
+   "English": "mother's father / mother's mother",
+   "Romanization": "dadu / dida",
+   "Bengali": "দাদু / দিদা",
+   "Notes": "in Kolkata dadu is also used loosely for any grandfather"
+  },
+  {
+   "English": "father's father / father's mother",
+   "Romanization": "thakurda / thakuma",
+   "Bengali": "ঠাকুরদা / ঠাকুমা",
+   "Notes": "father's parents; dadu/dida are usually the mother's"
+  },
+  {
+   "English": "father-in-law / mother-in-law",
+   "Romanization": "shoshur / shashuri",
+   "Bengali": "শ্বশুর / শাশুড়ি",
+   "Notes": "the w in শ্ব is silent: shoshur"
+  },
+  {
+   "English": "the in-laws' home",
+   "Romanization": "shoshur bari",
+   "Bengali": "শ্বশুরবাড়ি",
+   "Notes": "lit. 'father-in-law house'; written as one word"
+  },
+  {
+   "English": "son-in-law",
+   "Romanization": "jamai",
+   "Bengali": "জামাই",
+   "Notes": "what her family will call you; hobu jamai = son-in-law to-be"
+  },
+  {
+   "English": "wife / husband (everyday words)",
+   "Romanization": "bou / bor",
+   "Bengali": "বউ / বর",
+   "Notes": "amar bou = my wife"
+  },
+  {
+   "English": "She's my fiancée",
+   "Romanization": "o amar hobu bou",
+   "Bengali": "ও আমার হবু বউ",
+   "Notes": "hobu = to-be; hobu bou = wife-to-be; hobu bor = fiancé"
+  },
+  {
+   "English": "We'll go to her mama's house",
+   "Romanization": "amra or mamar bari jabo",
+   "Bengali": "আমরা ওর মামার বাড়ি যাবো",
+   "Notes": "or mamar = her mama's; double -r: or + mama-r"
+  },
+  {
+   "English": "Hello (respectful greeting to elders)",
+   "Romanization": "nomoshkar",
+   "Bengali": "নমস্কার",
+   "Notes": "said with palms together; safe with any elder"
+  },
+  {
+   "English": "How is everyone?",
+   "Romanization": "sobai kemon ache?",
+   "Bengali": "সবাই কেমন আছে?",
+   "Notes": "sobai takes the o ending: ache"
+  },
+  {
+   "English": "Kakima, the cooking is wonderful",
+   "Romanization": "kakima, ranna-ta darun hoyeche",
+   "Bengali": "কাকিমা, রান্নাটা দারুণ হয়েছে",
+   "Notes": "ranna = cooking; darun hoyeche = has turned out great"
+  },
+  {
+   "English": "What should I call them?",
+   "Romanization": "ki bole dakbo?",
+   "Bengali": "কী বলে ডাকবো?",
+   "Notes": "lit. 'what having-said shall-I-call'; ask this when meeting a new relative"
+  },
+  {
+   "English": "kitchen",
+   "Romanization": "rannaghor",
+   "Bengali": "রান্নাঘর",
+   "Notes": "ranna (cooking) + ghor (room)"
+  },
+  {
+   "English": "door",
+   "Romanization": "dorja",
+   "Bengali": "দরজা",
+   "Notes": "dorja-ta kholo = open the door"
+  },
+  {
+   "English": "window",
+   "Romanization": "janala",
+   "Bengali": "জানালা",
+   "Notes": "janalay = at the window"
+  },
+  {
+   "English": "sheet / shawl",
+   "Romanization": "chador",
+   "Bengali": "চাদর",
+   "Notes": "a bedsheet or a shawl worn in winter"
+  },
+  {
+   "English": "invitation",
+   "Romanization": "nimontron",
+   "Bengali": "নিমন্ত্রণ",
+   "Notes": "in speech often nemontonno"
+  },
+  {
+   "English": "sweets",
+   "Romanization": "mishti",
+   "Bengali": "মিষ্টি",
+   "Notes": "also means 'sweet' (taste) and 'cute'"
+  },
+  {
+   "English": "Come in (to a friend)",
+   "Romanization": "bhetore esho",
+   "Bengali": "ভেতরে এসো",
+   "Notes": "bhetore = inside; esho = come"
+  },
+  {
+   "English": "Come again! (to a friend or younger person)",
+   "Romanization": "abar esho",
+   "Bengali": "আবার এসো",
+   "Notes": "said when a guest leaves"
+  },
+  {
+   "English": "I've brought sweets",
+   "Romanization": "ami mishti niye eshechi",
+   "Bengali": "আমি মিষ্টি নিয়ে এসেছি",
+   "Notes": "niye asha = bring (lit. 'having taken, come')"
+  },
+  {
+   "English": "Ollie is sitting at the window",
+   "Romanization": "Ollie janalay boshe ache",
+   "Bengali": "অলি জানালায় বসে আছে",
+   "Notes": "boshe ache = is sitting (lit. 'having sat, is')"
+  }
+ ]
+}

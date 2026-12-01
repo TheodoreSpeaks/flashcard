@@ -17,6 +17,7 @@ fc never generates content itself: cards and lessons are written elsewhere
 """
 
 import hashlib
+import itertools
 import json
 import os
 import random
@@ -637,8 +638,11 @@ def review_queue(db: sqlite3.Connection, meta: dict) -> dict:
 
     due = [r["id"] for r in db.execute(
         "select id, nid from cards where queue = ? and due <= ? order by due, ord", (REVIEW, today)) if pick(r)]
+    # alternate main and reverse cards so a backlog of one kind never starves the other
+    by_ord = [db.execute("select id, nid from cards where queue = ? and ord = ? order by due", (NEW, o)).fetchall()
+              for o in card_ords(meta)]
     new = []
-    for r in db.execute("select id, nid from cards where queue = ? order by due, ord", (NEW,)):
+    for r in (r for group in itertools.zip_longest(*by_ord) for r in group if r is not None):
         if len(new) >= new_limit:
             break
         if pick(r):

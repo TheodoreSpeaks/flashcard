@@ -4,6 +4,92 @@
  "body": "# Apni, tui, and talking about language\n\nYou speak with **tumi**. But other people won't always use tumi with you, and you'll hear two other levels all the time:\n\n| Level | Used for | How are you? | Will you go? | Come! |\n|---|---|---|---|---|\n| **apni** | polite: elders, strangers, shopkeepers | **apni kemon achen?** | **apni jaben?** | **ashun** |\n| **tumi** | friends, partner, family your age | **kemon acho?** | **tumi jabe?** | **esho** |\n| **tui** | very close friends, siblings, kids, pets | **kemon achis?** | **tui jabi?** | **ai** |\n\n**Spotting them by the verb ending:**\n\n- **apni**: ends in **-en / -un**: achen, khaben, koren, ashun, boshun, khan\n- **tui**: ends in **-is / -i / bare stem**: achis, korchis, jabi, kheye ne, ai\n\nWhen an older relative, a shopkeeper or someone you've just met says **apni** to you, they're being polite. Use apni back with elders: **bhalo achi, apni?** If a close friend or cousin switches to **tui**, that's affection, not rudeness. Everyone talks to cats in tui: **Ollie, ai!**\n\n## Examples\n\n- **apni kemon achen?**: how are you? (polite)\n- **ashun, boshun**: come in, have a seat (polite)\n- **cha khan**: have some tea (polite)\n- **abar ashben**: please come again (polite, said as you leave)\n- **tui ki korchis?**: what are you up to? (tui)\n- **kheye ne**: eat up (tui)\n- **ei shobdo-tar mane ki?**: what does this word mean?\n- **ami thik bollam?**: did I say it right?\n\n## Common mistakes\n\n- ❌ **apni kemon acho?** The verb must match: ✅ **apni kemon achen?**\n- Don't answer an elder with tui forms you've picked up from friends. Tui to an elder is rude.\n\n## Words\n\nTalking about language: **bhasha** (language), **shobdo** (word), **bakko** (sentence), **mane** (meaning), **banan** (spelling), **uchcharon** (pronunciation), **bhul** (mistake), **thik** (right/correct), **ingreji** (English), **bujhini** (I didn't understand).\n",
  "cards": [
   {
+   "English": "Please come in (polite, apni)",
+   "Romanization": "ashun",
+   "Bengali": "আসুন",
+   "Notes": "polite command of asha; bhetore ashun = come inside"
+  },
+  {
+   "English": "Please have a seat (polite, apni)",
+   "Romanization": "boshun",
+   "Bengali": "বসুন",
+   "Notes": "polite command of bosha; tumi form is bosho"
+  },
+  {
+   "English": "word",
+   "Romanization": "shobdo",
+   "Bengali": "শব্দ",
+   "Notes": "notun shobdo = new word"
+  },
+  {
+   "English": "language",
+   "Romanization": "bhasha",
+   "Bengali": "ভাষা",
+   "Notes": "bangla bhasha = the Bengali language"
+  },
+  {
+   "English": "meaning",
+   "Romanization": "mane",
+   "Bengali": "মানে",
+   "Notes": "also used like 'I mean...' in speech"
+  },
+  {
+   "English": "spelling",
+   "Romanization": "banan",
+   "Bengali": "বানান",
+   "Notes": "banan-ta ki? = how is it spelled?"
+  },
+  {
+   "English": "pronunciation",
+   "Romanization": "uchcharon",
+   "Bengali": "উচ্চারণ",
+   "Notes": "tomar uchcharon bhalo = your pronunciation is good"
+  },
+  {
+   "English": "sentence",
+   "Romanization": "bakko",
+   "Bengali": "বাক্য",
+   "Notes": "spelled বাক্য but said 'bakko'"
+  },
+  {
+   "English": "polite 'you' (elders, strangers)",
+   "Romanization": "apni",
+   "Bengali": "আপনি",
+   "Notes": "verbs end in -en: apni kemon achen?"
+  },
+  {
+   "English": "intimate 'you' (close friends, little kids, pets)",
+   "Romanization": "tui",
+   "Bengali": "তুই",
+   "Notes": "verbs end in -is: tui kemon achis?"
+  },
+  {
+   "English": "mistake / wrong",
+   "Romanization": "bhul",
+   "Bengali": "ভুল",
+   "Notes": "bhul kora = to make a mistake"
+  },
+  {
+   "English": "right / correct",
+   "Romanization": "thik",
+   "Bengali": "ঠিক",
+   "Notes": "thik ache = OK, fine"
+  },
+  {
+   "English": "slowly",
+   "Romanization": "aste aste",
+   "Bengali": "আস্তে আস্তে",
+   "Notes": "aste = slow, gentle; doubled = slowly"
+  },
+  {
+   "English": "once / one time",
+   "Romanization": "ekbar",
+   "Bengali": "একবার",
+   "Notes": "aar ekbar = once more"
+  }
+ ],
+ "sentences": [
+  {
    "English": "How are you? — polite apni",
    "Romanization": "apni kemon achen?",
    "Bengali": "আপনি কেমন আছেন?",
@@ -20,18 +106,6 @@
    "Romanization": "apni khaben?",
    "Bengali": "আপনি খাবেন?",
    "Notes": "khaben = apni form of khabe"
-  },
-  {
-   "English": "Please come in (polite, apni)",
-   "Romanization": "ashun",
-   "Bengali": "আসুন",
-   "Notes": "polite command of asha; bhetore ashun = come inside"
-  },
-  {
-   "English": "Please have a seat (polite, apni)",
-   "Romanization": "boshun",
-   "Bengali": "বসুন",
-   "Notes": "polite command of bosha; tumi form is bosho"
   },
   {
    "English": "Please have some tea (polite, apni)",
@@ -106,24 +180,6 @@
    "Notes": "ai = tui form of esho; everyone uses tui with pets"
   },
   {
-   "English": "word",
-   "Romanization": "shobdo",
-   "Bengali": "শব্দ",
-   "Notes": "notun shobdo = new word"
-  },
-  {
-   "English": "language",
-   "Romanization": "bhasha",
-   "Bengali": "ভাষা",
-   "Notes": "bangla bhasha = the Bengali language"
-  },
-  {
-   "English": "meaning",
-   "Romanization": "mane",
-   "Bengali": "মানে",
-   "Notes": "also used like 'I mean...' in speech"
-  },
-  {
    "English": "What does this word mean?",
    "Romanization": "ei shobdo-tar mane ki?",
    "Bengali": "এই শব্দটার মানে কী?",
@@ -134,24 +190,6 @@
    "Romanization": "eta banglay kibhabe bolbo?",
    "Bengali": "এটা বাংলায় কীভাবে বলবো?",
    "Notes": "kibhabe = how (in what way); bolbo = I'll say"
-  },
-  {
-   "English": "spelling",
-   "Romanization": "banan",
-   "Bengali": "বানান",
-   "Notes": "banan-ta ki? = how is it spelled?"
-  },
-  {
-   "English": "pronunciation",
-   "Romanization": "uchcharon",
-   "Bengali": "উচ্চারণ",
-   "Notes": "tomar uchcharon bhalo = your pronunciation is good"
-  },
-  {
-   "English": "sentence",
-   "Romanization": "bakko",
-   "Bengali": "বাক্য",
-   "Notes": "spelled বাক্য but said 'bakko'"
   },
   {
    "English": "I made a mistake",

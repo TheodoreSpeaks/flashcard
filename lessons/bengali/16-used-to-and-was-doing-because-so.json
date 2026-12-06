@@ -10,6 +10,122 @@
    "Notes": "khe- + -tam; -tam = 'I used to'"
   },
   {
+   "English": "I was eating",
+   "Romanization": "ami khacchilam",
+   "Bengali": "আমি খাচ্ছিলাম",
+   "Notes": "khacchi (I'm eating) + -lam → was eating"
+  },
+  {
+   "English": "because",
+   "Romanization": "karon",
+   "Bengali": "কারণ",
+   "Notes": "also a noun: 'reason'; ki karone? = for what reason?"
+  },
+  {
+   "English": "so / that's why",
+   "Romanization": "tai",
+   "Bengali": "তাই",
+   "Notes": "starts the result: ..., tai ami jaini"
+  },
+  {
+   "English": "as a child / in my childhood",
+   "Romanization": "chotobelay",
+   "Bengali": "ছোটবেলায়",
+   "Notes": "choto (small) + bela (time) + -y (in) = in the small time"
+  },
+  {
+   "English": "then / at that time",
+   "Romanization": "tokhon",
+   "Bengali": "তখন",
+   "Notes": "pairs with jokhon (when); ekhon = now"
+  },
+  {
+   "English": "before / in the past",
+   "Romanization": "age",
+   "Bengali": "আগে",
+   "Notes": "age ami Kolkatay thaktam = I used to live in Kolkata before"
+  },
+  {
+   "English": "story",
+   "Romanization": "golpo",
+   "Bengali": "গল্প",
+   "Notes": "golpo kora = to chat, have a long talk"
+  },
+  {
+   "English": "I remember",
+   "Romanization": "amar mone ache",
+   "Bengali": "আমার মনে আছে",
+   "Notes": "lit. 'it is in my mind'; uses amar, not ami"
+  },
+  {
+   "English": "Do you remember?",
+   "Romanization": "tomar mone ache?",
+   "Bengali": "তোমার মনে আছে?",
+   "Notes": "lit. 'is it in your mind?'"
+  },
+  {
+   "English": "I don't remember",
+   "Romanization": "amar mone nei",
+   "Bengali": "আমার মনে নেই",
+   "Notes": "nei = isn't there; lit. 'it's not in my mind'"
+  },
+  {
+   "English": "I miss you / I think of you",
+   "Romanization": "tomar kotha mone pore",
+   "Bengali": "তোমার কথা মনে পড়ে",
+   "Notes": "lit. 'your words come to mind'; the usual way to say 'I miss you'"
+  },
+  {
+   "English": "every day",
+   "Romanization": "roj",
+   "Bengali": "রোজ",
+   "Notes": "o roj ashto = he/she used to come every day"
+  },
+  {
+   "English": "grandma (mother's mother)",
+   "Romanization": "dida",
+   "Bengali": "দিদা",
+   "Notes": "father's mother is thakuma"
+  },
+  {
+   "English": "bed",
+   "Romanization": "bichana",
+   "Bengali": "বিছানা",
+   "Notes": "bichanay = on the bed"
+  },
+  {
+   "English": "rain",
+   "Romanization": "brishti",
+   "Bengali": "বৃষ্টি",
+   "Notes": "brishti hocche = it's raining"
+  },
+  {
+   "English": "when, as in 'when you called, ...'",
+   "Romanization": "jokhon",
+   "Bengali": "যখন",
+   "Notes": "pairs with tokhon: jokhon X, tokhon Y"
+  },
+  {
+   "English": "after that / then (next)",
+   "Romanization": "tarpor",
+   "Bengali": "তারপর",
+   "Notes": "tarpor ki holo? = and then what happened?"
+  },
+  {
+   "English": "to come to mind (remember)",
+   "Romanization": "mone pora",
+   "Bengali": "মনে পড়া",
+   "Notes": "ebar mone poreche = now I remember"
+  },
+  {
+   "English": "to forget",
+   "Romanization": "bhule jaoa",
+   "Bengali": "ভুলে যাওয়া",
+   "Notes": "bhule gechi = I forgot; bhule jeo na = don't forget"
+  }
+ ],
+ "sentences": [
+  {
    "English": "He/she used to come every day",
    "Romanization": "o roj ashto",
    "Bengali": "ও রোজ আসতো",
@@ -44,12 +160,6 @@
    "Romanization": "amar dida golpo bolto",
    "Bengali": "আমার দিদা গল্প বলতো",
    "Notes": "dida = maternal grandmother; golpo = story; bolto = used to tell"
-  },
-  {
-   "English": "I was eating",
-   "Romanization": "ami khacchilam",
-   "Bengali": "আমি খাচ্ছিলাম",
-   "Notes": "khacchi (I'm eating) + -lam → was eating"
   },
   {
    "English": "Ollie was sleeping",
@@ -112,70 +222,10 @@
    "Notes": "the classic way to keep someone's story going"
   },
   {
-   "English": "because",
-   "Romanization": "karon",
-   "Bengali": "কারণ",
-   "Notes": "also a noun: 'reason'; ki karone? = for what reason?"
-  },
-  {
-   "English": "so / that's why",
-   "Romanization": "tai",
-   "Bengali": "তাই",
-   "Notes": "starts the result: ..., tai ami jaini"
-  },
-  {
-   "English": "as a child / in my childhood",
-   "Romanization": "chotobelay",
-   "Bengali": "ছোটবেলায়",
-   "Notes": "choto (small) + bela (time) + -y (in) = in the small time"
-  },
-  {
-   "English": "then / at that time",
-   "Romanization": "tokhon",
-   "Bengali": "তখন",
-   "Notes": "pairs with jokhon (when); ekhon = now"
-  },
-  {
-   "English": "before / in the past",
-   "Romanization": "age",
-   "Bengali": "আগে",
-   "Notes": "age ami Kolkatay thaktam = I used to live in Kolkata before"
-  },
-  {
-   "English": "story",
-   "Romanization": "golpo",
-   "Bengali": "গল্প",
-   "Notes": "golpo kora = to chat, have a long talk"
-  },
-  {
-   "English": "I remember",
-   "Romanization": "amar mone ache",
-   "Bengali": "আমার মনে আছে",
-   "Notes": "lit. 'it is in my mind'; uses amar, not ami"
-  },
-  {
-   "English": "Do you remember?",
-   "Romanization": "tomar mone ache?",
-   "Bengali": "তোমার মনে আছে?",
-   "Notes": "lit. 'is it in your mind?'"
-  },
-  {
-   "English": "I don't remember",
-   "Romanization": "amar mone nei",
-   "Bengali": "আমার মনে নেই",
-   "Notes": "nei = isn't there; lit. 'it's not in my mind'"
-  },
-  {
    "English": "Now I remember! (it's come back to me)",
    "Romanization": "ebar mone poreche!",
    "Bengali": "এবার মনে পড়েছে!",
    "Notes": "mone pora = to come to mind; ebar = now, this time"
-  },
-  {
-   "English": "I miss you / I think of you",
-   "Romanization": "tomar kotha mone pore",
-   "Bengali": "তোমার কথা মনে পড়ে",
-   "Notes": "lit. 'your words come to mind'; the usual way to say 'I miss you'"
   },
   {
    "English": "Don't forget! (to a friend)",

@@ -145,7 +145,8 @@ function packPanel(p) {
   const lessons = p.lessons.map(u => `
     <div class="lesson ${u.unlocked ? "" : "locked"}">
       <span>${marks(u)}</span><span class="faint">${u.n}</span>
-      <span>${u.unlocked ? `<a href="#/lesson/${p.name}/${u.n}">${esc(u.title)}</a>` : `${esc(u.title)} <button class="small" onclick="unlockTo('${p.name}', ${u.n})">unlock</button>`}</span>
+      <span>${u.unlocked ? `<a href="#/lesson/${p.name}/${u.n}">${esc(u.title)}</a>` : `${esc(u.title)} <button class="small" onclick="unlockTo('${p.name}', ${u.n})">unlock</button>`}
+        ${u.sentences_unlocked ? ` <a class="small" href="#/lesson/${p.name}/${u.n}/sentences">+ sentences</a>` : u.sentences && u.unlocked ? ` <span class="small faint">+ sentences later</span>` : ""}</span>
       <span class="small muted">${u.cards ? `<span class="bar"><i style="width:${Math.round(u.ratio * 100)}%"></i></span> ${Math.round(u.learned_ratio * 100)}% learned` : ""}</span>
     </div>`).join("");
   return `<div class="panel">
@@ -155,10 +156,15 @@ function packPanel(p) {
         <button ${p.due + p.new ? "" : "disabled"} onclick="location.hash='#/review/${p.name}'">Review</button></div>
     </div>
     ${p.waiting > 0 ? `<div class="small faint" style="margin-top:6px">${p.waiting} more new cards waiting (limit ${p.new_per_day}/day)</div>` : ""}
+    ${sentenceLinks(p, "")}
     ${p.next_lesson ? `<div style="margin-top:12px"><a href="#/lesson/${p.name}/${p.next_lesson.n}"><b>Lesson ${p.next_lesson.n} ready:</b> ${esc(p.next_lesson.title)} →</a></div>` : ""}
     ${p.lock_reason ? `<div class="small muted" style="margin-top:12px">Next lesson unlocks when you ${esc(p.lock_reason)}.</div>` : ""}
     ${p.lessons.length ? `<details><summary>Lessons</summary><div class="lessons">${lessons}</div></details>` : ""}
   </div>`;
+}
+
+function sentenceLinks(p, prefix) {
+  return p.sentences_ready.map(u => `<div style="margin-top:12px"><a href="#/lesson/${p.name}/${u.n}/sentences"><b>${prefix}Lesson ${u.n} sentences ready:</b> ${esc(u.title)} →</a></div>`).join("");
 }
 
 async function unlockTo(name, n) {
@@ -222,17 +228,21 @@ async function finish(done) {
   onKey = null;
   const packs = await api("/api/packs");
   const ready = packs.filter(p => p.next_lesson);
+  const sentences = packs.map(p => sentenceLinks(p, `${esc(p.name)} `)).join("");
   const rows = done.map(d => `<div>${esc(d.name)}: ${d.answered} answered, ${d.missed} missed</div>`).join("");
   app.innerHTML = `<a href="#/">← home</a><div class="panel"><h2>Done</h2>
     <div style="margin-top:8px">${done.some(d => d.answered) ? rows : `<span class="muted">Nothing to review right now.</span>`}</div>
+    ${sentences}
     ${ready.map(p => `<div style="margin-top:12px"><a href="#/lesson/${p.name}/${p.next_lesson.n}"><b>${esc(p.name)} lesson ${p.next_lesson.n} ready:</b> ${esc(p.next_lesson.title)} →</a></div>`).join("")}
   </div>`;
 }
 
 // ---------- lesson ----------
-async function lesson(name, n) {
+async function lesson(name, n, part) {
   onKey = null;
-  const L = await api(`/api/lesson/${name}/${n}`);
+  const sentences = part === "sentences";
+  const path = `/api/lesson/${name}/${n}${sentences ? "/sentences" : ""}`;
+  const L = await api(path);
   const f0 = L.front[0], b0 = L.back[0], b1 = L.back[1];
   const picks = L.cards.map((c, i) => {
     const v = c.values;
@@ -243,16 +253,22 @@ async function lesson(name, n) {
         ${c.kind === "similar" ? `<div class="warn">${esc(c.note)}</div>` : ""}</div>
     </label>`;
   }).join("");
-  const status = L.unit.done ? "mastered ✓" : L.unit.cards ? `${L.unit.cards} cards · ${Math.round(L.unit.learned_ratio * 100)}% learned` : "new";
+  const status = L.unit.done ? "mastered ✓" : L.unit.cards ? `${L.unit.cards} words · ${Math.round(L.unit.learned_ratio * 100)}% learned` : "new";
+  const body = `<div class="body">${markdown(L.body.replace(/^\s*#{1,2}\s+[^\n]*\n/, line => line.includes(L.title) ? "" : line))}</div>`;
+  const pct = Math.round(L.unit_ratio * 100);
+  const part2 = sentences || !L.unit.sentences ? ""
+    : L.unit.sentences_unlocked ? `<div class="panel"><a href="#/lesson/${name}/${L.n}/sentences"><b>Part 2: ${L.unit.sentences} sentences</b> using these words →</a></div>`
+    : `<div class="panel small muted"><b>Part 2: ${L.unit.sentences} sentences</b> using these words unlocks once they're ${pct}% learned${L.unit.opened ? ` (now ${Math.round(L.unit.learned_ratio * 100)}%)` : ""}.</div>`;
   app.innerHTML = `
-    <div class="topbar"><a href="#/">← home</a><span>${esc(name)} · lesson ${L.n} of ${L.total} · ${status}</span></div>
-    <h1 style="margin-top:14px">${esc(L.title)}</h1>
-    <div class="body">${markdown(L.body.replace(/^\s*#{1,2}\s+[^\n]*\n/, line => line.includes(L.title) ? "" : line))}</div>
-    <div class="panel"><h2>Cards for this lesson</h2>
+    <div class="topbar"><a href="#/">← home</a><span>${esc(name)} · lesson ${L.n} of ${L.total}${sentences ? " · part 2: sentences" : ""} · ${status}</span></div>
+    <h1 style="margin-top:14px">${esc(L.title)}${sentences ? ": sentences" : ""}</h1>
+    ${sentences ? `<p class="muted">You've learned this lesson's words; these sentences put them to work.</p><details><summary>Reread the lesson</summary>${body}</details>` : body}
+    <div class="panel"><h2>${sentences ? "Sentences" : L.unit.sentences ? "Part 1: words" : "Cards for this lesson"}</h2>
       <div class="small muted" style="margin:4px 0 8px">New cards are ticked. ≈ similar ones are left for you to decide; greyed-out ones are already in the pack. Untick anything you already know.</div>
       <div class="row" style="margin-bottom:8px"><button class="small" id="tick-all">Tick all</button><button class="small" id="untick-all">Untick all</button></div>
       ${picks}
     </div>
+    ${part2}
     <div class="sticky row spread"><span class="muted small" id="count"></span><button class="primary" id="add">Add cards</button></div>`;
   const boxes = [...app.querySelectorAll("input[type=checkbox]")];
   const count = () => boxes.filter(b => b.checked).length;
@@ -267,7 +283,7 @@ async function lesson(name, n) {
   update();
   document.getElementById("add").onclick = async () => {
     try {
-      const r = await api(`/api/lesson/${name}/${L.n}`, {picked: boxes.filter(b => b.checked).map(b => Number(b.dataset.i))});
+      const r = await api(path, {picked: boxes.filter(b => b.checked).map(b => Number(b.dataset.i))});
       app.querySelector(".sticky").innerHTML = `<span><b>Added ${r.added}</b> to ${esc(name)}.</span>
         <span class="row"><a href="#/">Home</a><button class="primary" onclick="location.hash='#/review/${name}'">Review now</button></span>`;
     } catch (e) { showError(e); }
@@ -280,7 +296,7 @@ async function route() {
   const parts = location.hash.replace(/^#\/?/, "").split("/").filter(Boolean);
   try {
     if (parts[0] === "review") await review(parts[1]);
-    else if (parts[0] === "lesson") await lesson(parts[1], parts[2]);
+    else if (parts[0] === "lesson") await lesson(parts[1], parts[2], parts[3]);
     else await home();
   } catch (e) { showError(e); }
 }

@@ -58,7 +58,9 @@
       "Pinyin": "shuǐdiànfèi",
       "Example": "房租不包水电费。 fángzū bù bāo shuǐdiànfèi: Rent doesn't include utilities",
       "Notes": "水 water + 电 diàn electricity (电话, 电视) + 费 fèi fee, 贝 shell = money (学费, 小费) = water and power fees. 包水电 = utilities included; 燃气费 = 燃 burn + 气 gas: gas bill"
-    },
+    }
+  ],
+  "sentences": [
     {
       "English": "If you rent in Shanghai, the rent takes almost half your income.",
       "Hanzi": "在上海租房，房租差不多占收入一半。",

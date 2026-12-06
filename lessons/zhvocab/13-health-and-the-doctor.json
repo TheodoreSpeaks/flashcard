@@ -58,7 +58,9 @@
       "Pinyin": "shǒushù",
       "Example": "我爸下周要做手术。 wǒ bà xià zhōu yào zuò shǒushù: My dad is having surgery next week",
       "Notes": "手 shǒu hand + 术 shù skill, technique (技术, 美术, 艺术) = hand technique, so surgery. 做手术 = have (or perform) surgery."
-    },
+    }
+  ],
+  "sentences": [
     {
       "English": "Whenever I'm under a lot of stress, I can't sleep.",
       "Hanzi": "压力一大，我就失眠。",

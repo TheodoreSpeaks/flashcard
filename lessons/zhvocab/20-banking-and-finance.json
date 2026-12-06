@@ -58,7 +58,9 @@
       "Pinyin": "zhuǎnzhàng",
       "Example": "我直接转账给你吧。 wǒ zhíjiē zhuǎnzhàng gěi nǐ ba: I'll just transfer it to you",
       "Notes": "转 zhuǎn turn, transfer (转身, 转告) + 账 zhàng account, 贝 money (账单, 结账) = turn money over to another account, so transfer. 微信转账 = WeChat transfer."
-    },
+    }
+  ],
+  "sentences": [
     {
       "English": "Interest on savings is so low now, it's not worth it.",
       "Hanzi": "现在存款利息太低了，不划算。",

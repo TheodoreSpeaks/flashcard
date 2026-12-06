@@ -10,6 +10,140 @@
    "Notes": "sathe = with; takes the -r form: amar (my) + sathe. Also heard: amar songe"
   },
   {
+   "English": "tea without sugar",
+   "Romanization": "chini chara cha",
+   "Bengali": "চিনি ছাড়া চা",
+   "Notes": "chara = without; comes after the noun; chini = sugar"
+  },
+  {
+   "English": "road / street",
+   "Romanization": "rasta",
+   "Bengali": "রাস্তা",
+   "Notes": "ei rasta = this road"
+  },
+  {
+   "English": "market",
+   "Romanization": "bajar",
+   "Bengali": "বাজার",
+   "Notes": "pronounced with a j in Kolkata; bajar kora = to do the grocery shopping"
+  },
+  {
+   "English": "hospital",
+   "Romanization": "hashpatal",
+   "Bengali": "হাসপাতাল",
+   "Notes": "hashpatal-e = at/to the hospital"
+  },
+  {
+   "English": "car",
+   "Romanization": "gari",
+   "Bengali": "গাড়ি",
+   "Notes": "also any vehicle; rhymes with bari (house)"
+  },
+  {
+   "English": "to walk / go on foot",
+   "Romanization": "hete jaoa",
+   "Bengali": "হেঁটে যাওয়া",
+   "Notes": "hete = on foot (lit. 'having walked') + jaoa = to go"
+  },
+  {
+   "English": "with (someone)",
+   "Romanization": "sathe",
+   "Bengali": "সাথে",
+   "Notes": "after the -r form: amar sathe = with me"
+  },
+  {
+   "English": "for (someone)",
+   "Romanization": "jonno",
+   "Bengali": "জন্য",
+   "Notes": "tomar jonno = for you"
+  },
+  {
+   "English": "from (a place)",
+   "Romanization": "theke",
+   "Bengali": "থেকে",
+   "Notes": "straight after a place: Paris theke"
+  },
+  {
+   "English": "near; on (someone)",
+   "Romanization": "kache",
+   "Bengali": "কাছে",
+   "Notes": "barir kache = near the house; amar kache = on me"
+  },
+  {
+   "English": "through / along; using",
+   "Romanization": "diye",
+   "Bengali": "দিয়ে",
+   "Notes": "rasta diye = along the road; hat diye = by hand"
+  },
+  {
+   "English": "without",
+   "Romanization": "chara",
+   "Bengali": "ছাড়া",
+   "Notes": "chini chara = without sugar; tomake chara = without you"
+  },
+  {
+   "English": "towards",
+   "Romanization": "dike",
+   "Bengali": "দিকে",
+   "Notes": "barir dike = towards home"
+  },
+  {
+   "English": "under",
+   "Romanization": "niche",
+   "Bengali": "নিচে",
+   "Notes": "tebiler niche = under the table"
+  },
+  {
+   "English": "next to / beside",
+   "Romanization": "pashe",
+   "Bengali": "পাশে",
+   "Notes": "amar pashe = next to me"
+  },
+  {
+   "English": "right (direction)",
+   "Romanization": "dan",
+   "Bengali": "ডান",
+   "Notes": "dan dike = to the right; dan hat = right hand"
+  },
+  {
+   "English": "left (direction)",
+   "Romanization": "bam",
+   "Bengali": "বাম",
+   "Notes": "bam dike = to the left"
+  },
+  {
+   "English": "far / far away",
+   "Romanization": "dur / dure",
+   "Bengali": "দূর / দূরে",
+   "Notes": "koto dur? = how far?; dure = far away"
+  },
+  {
+   "English": "how (in what way)",
+   "Romanization": "kibhabe",
+   "Bengali": "কীভাবে",
+   "Notes": "ki (what) + bhabe (way)"
+  },
+  {
+   "English": "sugar",
+   "Romanization": "chini",
+   "Bengali": "চিনি",
+   "Notes": "chini chara = without sugar"
+  },
+  {
+   "English": "before eating",
+   "Romanization": "khaoar age",
+   "Bengali": "খাওয়ার আগে",
+   "Notes": "khaoa (eating) + -r + age (before)"
+  },
+  {
+   "English": "after eating",
+   "Romanization": "khaoar pore",
+   "Bengali": "খাওয়ার পরে",
+   "Notes": "khaoa (eating) + -r + pore (after)"
+  }
+ ],
+ "sentences": [
+  {
    "English": "Come with me",
    "Romanization": "amar sathe esho",
    "Bengali": "আমার সাথে এসো",
@@ -76,12 +210,6 @@
    "Notes": "diye = through / along; rasta = road"
   },
   {
-   "English": "tea without sugar",
-   "Romanization": "chini chara cha",
-   "Bengali": "চিনি ছাড়া চা",
-   "Notes": "chara = without; comes after the noun; chini = sugar"
-  },
-  {
    "English": "I can't live without you",
    "Romanization": "ami tomake chara thakte parbo na",
    "Bengali": "আমি তোমাকে ছাড়া থাকতে পারবো না",
@@ -116,36 +244,6 @@
    "Romanization": "dan dike jao",
    "Bengali": "ডান দিকে যাও",
    "Notes": "dan = right; dike = towards, so 'go towards the right'"
-  },
-  {
-   "English": "road / street",
-   "Romanization": "rasta",
-   "Bengali": "রাস্তা",
-   "Notes": "ei rasta = this road"
-  },
-  {
-   "English": "market",
-   "Romanization": "bajar",
-   "Bengali": "বাজার",
-   "Notes": "pronounced with a j in Kolkata; bajar kora = to do the grocery shopping"
-  },
-  {
-   "English": "hospital",
-   "Romanization": "hashpatal",
-   "Bengali": "হাসপাতাল",
-   "Notes": "hashpatal-e = at/to the hospital"
-  },
-  {
-   "English": "car",
-   "Romanization": "gari",
-   "Bengali": "গাড়ি",
-   "Notes": "also any vehicle; rhymes with bari (house)"
-  },
-  {
-   "English": "to walk / go on foot",
-   "Romanization": "hete jaoa",
-   "Bengali": "হেঁটে যাওয়া",
-   "Notes": "hete = on foot (lit. 'having walked') + jaoa = to go"
   },
   {
    "English": "I'll walk there (go on foot)",

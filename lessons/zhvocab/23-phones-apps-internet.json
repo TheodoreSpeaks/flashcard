@@ -58,7 +58,9 @@
       "Pinyin": "réngōng zhìnéng",
       "Example": "人工智能会取代很多工作。 réngōng zhìnéng huì qǔdài hěn duō gōngzuò: AI will replace a lot of jobs",
       "Notes": "人工 = 人 person + 工 work (工人, 工作) = man-made, the opposite of 自然 natural. 智能 = 智 wisdom (智慧) + 能 ability (能力) = intelligence, as in 智能手机 smartphone. So man-made intelligence. Casually people just say AI (A-I)."
-    },
+    }
+  ],
+  "sentences": [
     {
       "English": "Someone logged into my account, so I changed my password right away.",
       "Hanzi": "有人登录了我的账号，我赶紧改了密码。",

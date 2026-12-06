@@ -42,6 +42,6 @@ fc help              # everything else
 ## Layout
 
 - `packs/<name>.json`: pack definition (fields, card layout, daily new-card limit, writing guide).
-- `lessons/<name>/NN-slug.json`: lessons with `title`, `focus`, `body` (markdown) and `cards`.
+- `lessons/<name>/NN-slug.json`: lessons with `title`, `focus`, `body` (markdown) and `cards`. An optional `sentences` list is part 2: those cards unlock once the lesson's words (`cards`) are 80% learned, at the same point as the next lesson, so sentences only use words you already know.
 
 A pack can define `reverse` (`front`, `back`, `prompt`) to give every word a second card. The two cards never come up on the same day, and only the main card counts toward unlocking lessons. After adding `reverse` to `packs/<pack>.json`, run `fc sync <pack>` to create the missing cards.

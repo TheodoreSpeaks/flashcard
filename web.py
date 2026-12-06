@@ -37,7 +37,9 @@ def pack_summary(name: str) -> dict:
         "new_per_day": meta["new_per_day"],
         "next_lesson": {"n": ready["n"], "title": ready["title"]} if ready else None,
         "lock_reason": fc.lock_reason(units) if locked and ready is None else None,
-        "lessons": [{k: u[k] for k in ("n", "title", "cards", "learned_ratio", "ratio", "opened", "done", "unlocked")}
+        "sentences_ready": [{"n": u["n"], "title": u["title"]} for u in fc.ready_sentences(units)] if units else [],
+        "lessons": [{k: u[k] for k in ("n", "title", "cards", "learned_ratio", "ratio", "opened", "done", "unlocked",
+                                       "sentences", "sentences_opened", "sentences_unlocked")}
                     for u in units],
     }
 
@@ -55,27 +57,31 @@ def review(name: str) -> dict:
             "due": q["due"], "new": q["new"], "waiting": q["waiting"], "new_per_day": meta["new_per_day"]}
 
 
-def lesson(name: str, n: int) -> dict:
+def pick(units: list[dict], n: int, part: str) -> int:
+    return fc.pick_lesson(units, n) if part == "cards" else fc.pick_sentences(units, n)
+
+
+def lesson(name: str, n: int, part: str) -> dict:
     db = fc.open_pack(name)
     meta = fc.read_meta(db)
     lessons = fc.load_lessons(name, meta)
     units = fc.unit_progress(db, meta, lessons)
-    n = fc.pick_lesson(units, n)
+    n = pick(units, n, part)
     les = lessons[n - 1]
-    status = fc.classify_cards(db, meta, les["cards"])
+    status = fc.classify_cards(db, meta, les[part])
     return {
-        "name": name, "n": n, "title": les["title"], "body": les["body"], "unit": units[n - 1],
-        "front": meta["front"], "back": meta["back"], "total": len(lessons),
-        "cards": [{"values": c, "kind": kind, "note": note} for c, (kind, note) in zip(les["cards"], status)],
+        "name": name, "n": n, "part": part, "title": les["title"], "body": les["body"], "unit": units[n - 1],
+        "front": meta["front"], "back": meta["back"], "total": len(lessons), "unit_ratio": fc.UNIT_RATIO,
+        "cards": [{"values": c, "kind": kind, "note": note} for c, (kind, note) in zip(les[part], status)],
     }
 
 
-def add_lesson(name: str, n: int, picked: list[int]) -> dict:
+def add_lesson(name: str, n: int, part: str, picked: list[int]) -> dict:
     db = fc.open_pack(name)
     meta = fc.read_meta(db)
     lessons = fc.load_lessons(name, meta)
-    n = fc.pick_lesson(fc.unit_progress(db, meta, lessons), n)
-    return {"added": fc.add_lesson_cards(db, meta, lessons[n - 1], picked)}
+    n = pick(fc.unit_progress(db, meta, lessons), n, part)
+    return {"added": fc.add_lesson_cards(db, meta, lessons[n - 1], picked, part)}
 
 
 def unlock(name: str, n: int) -> dict:
@@ -93,11 +99,14 @@ def answer(name: str, body: dict) -> dict:
 GET_ROUTES = [
     (r"/api/packs", lambda: [pack_summary(p) for p in installed_packs()]),
     (r"/api/review/([\w-]+)", review),
-    (r"/api/lesson/([\w-]+)/(\d+)", lambda name, n: lesson(name, int(n))),
+    (r"/api/lesson/([\w-]+)/(\d+)", lambda name, n: lesson(name, int(n), "cards")),
+    (r"/api/lesson/([\w-]+)/(\d+)/sentences", lambda name, n: lesson(name, int(n), "sentences")),
 ]
 POST_ROUTES = [
     (r"/api/answer/([\w-]+)", answer),
-    (r"/api/lesson/([\w-]+)/(\d+)", lambda name, n, body: add_lesson(name, int(n), body["picked"])),
+    (r"/api/lesson/([\w-]+)/(\d+)", lambda name, n, body: add_lesson(name, int(n), "cards", body["picked"])),
+    (r"/api/lesson/([\w-]+)/(\d+)/sentences",
+     lambda name, n, body: add_lesson(name, int(n), "sentences", body["picked"])),
     (r"/api/unlock/([\w-]+)/(\d+)", lambda name, n, body: unlock(name, int(n))),
 ]
 

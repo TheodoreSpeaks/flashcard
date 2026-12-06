@@ -44,6 +44,8 @@ KNOWN_IVL = 21  # cards added with --known start as mature reviews
 LEARNED_IVL = 6  # a card counts as learned once it reaches SM-2's second step (right a day after learning)
 MASTERY_IVL = 7  # a card counts as mastered at this interval (days): right after a ~week gap
 UNIT_RATIO = 0.8  # share of a lesson's cards that must be learned (to unlock the next) or mastered (✓)
+PARTS = ("cards", "sentences")  # a lesson's words, then (optionally) sentences built from them
+SENTENCE_TAG = "sentences"
 MAX_OPEN_UNITS = 2  # unmastered lessons allowed open at once, so new material can't race ahead
 
 BOLD, DIM, RESET = "\033[1m", "\033[2m", "\033[0m"
@@ -99,6 +101,7 @@ TEMPLATE_META = {
     },
     "unlocked_through": 1,
     "opened": [],
+    "sentences_opened": [],
 }
 
 
@@ -152,7 +155,8 @@ def open_pack(name: str) -> sqlite3.Connection:
 
 
 def validate_meta(meta: dict) -> None:
-    expected = {"name", "fields", "front", "back", "new_per_day", "guide", "unlocked_through", "opened"}
+    expected = {"name", "fields", "front", "back", "new_per_day", "guide", "unlocked_through", "opened",
+                "sentences_opened"}
     if set(meta) - {"reverse"} != expected:
         raise SystemExit(f"pack metadata keys must be {sorted(expected)} (plus optional 'reverse'), got {sorted(meta)}")
     fields = meta["fields"]
@@ -175,8 +179,9 @@ def validate_meta(meta: dict) -> None:
         raise SystemExit("'guide' must have exactly 'instructions' and 'level'")
     if not isinstance(meta["unlocked_through"], int) or meta["unlocked_through"] < 1:
         raise SystemExit("'unlocked_through' must be an integer ≥ 1")
-    if not all(isinstance(n, int) for n in meta["opened"]):
-        raise SystemExit("'opened' must be a list of lesson numbers")
+    for key in ("opened", "sentences_opened"):
+        if not all(isinstance(n, int) for n in meta[key]):
+            raise SystemExit(f"'{key}' must be a list of lesson numbers")
 
 
 def read_meta(db: sqlite3.Connection) -> dict:
@@ -192,6 +197,7 @@ def read_meta(db: sqlite3.Connection) -> dict:
         "guide": deck["guide"],
         "unlocked_through": deck["unlocked_through"],
         "opened": deck["opened"],
+        "sentences_opened": deck["sentences_opened"],
         **({"reverse": model["reverse"]} if "reverse" in model else {}),
         "_mid": model["id"],
         "_did": deck["id"],
@@ -216,6 +222,7 @@ def write_meta(db: sqlite3.Connection, meta: dict, mid: int, did: int) -> None:
         "guide": meta["guide"],
         "unlocked_through": meta["unlocked_through"],
         "opened": sorted(set(meta["opened"])),
+        "sentences_opened": sorted(set(meta["sentences_opened"])),
     }
     db.execute(
         "update col set models = ?, decks = ?, mod = ?",
@@ -504,11 +511,15 @@ def load_lessons(name: str, meta: dict) -> list[dict]:
         if not m:
             raise SystemExit(f"{path}: lesson files must be named NN-slug.json")
         data = json.loads(path.read_text())
-        if set(data) != {"title", "focus", "body", "cards"}:
-            raise SystemExit(f"{path}: lesson keys must be title, focus, body, cards; got {sorted(data)}")
-        for i, card in enumerate(data["cards"], 1):
-            validate_card(meta, card, f"{path.name} card {i}")
-        lessons.append({"n": int(m[1]), "path": path, **data})
+        if set(data) - {"sentences"} != {"title", "focus", "body", "cards"}:
+            raise SystemExit(f"{path}: lesson keys must be title, focus, body, cards (+ optional sentences); "
+                             f"got {sorted(data)}")
+        if "sentences" in data and not data["sentences"]:
+            raise SystemExit(f"{path}: 'sentences' is empty; drop the key instead")
+        for part in PARTS:
+            for i, card in enumerate(data.get(part, []), 1):
+                validate_card(meta, card, f"{path.name} {part} {i}")
+        lessons.append({"n": int(m[1]), "path": path, "sentences": [], **data})
     numbers = [lesson["n"] for lesson in lessons]
     if numbers != list(range(1, len(lessons) + 1)):
         raise SystemExit(f"lessons/{name}: lesson numbers must run 1..N with no gaps, got {numbers}")
@@ -521,8 +532,12 @@ def unit_progress(db: sqlite3.Connection, meta: dict, lessons: list[dict]) -> li
     Lessons unlock in order: the next opens when the newest unlocked lesson has been
     opened and is 80% learned, as long as that leaves at most MAX_OPEN_UNITS unmastered
     lessons open. `unlocked_through` in the pack metadata unlocks lessons early.
+
+    A lesson with a `sentences` part teaches its words first: the sentences unlock at the
+    same point as the next lesson (words 80% learned). Ratios count words only.
     """
-    units = [{"n": l["n"], "title": l["title"], "cards": 0, "learned": 0, "mastered": 0} for l in lessons]
+    units = [{"n": l["n"], "title": l["title"], "cards": 0, "learned": 0, "mastered": 0,
+              "sentences": len(l["sentences"]), "sentence_cards": 0} for l in lessons]
     # only the main card counts: reverse cards (e.g. handwriting) don't hold up unlocking
     for r in db.execute("select n.tags, c.ivl from cards c join notes n on n.id = c.nid where c.ord = 0"):
         n = unit_of(r["tags"])
@@ -530,6 +545,9 @@ def unit_progress(db: sqlite3.Connection, meta: dict, lessons: list[dict]) -> li
             continue
         if not 1 <= n <= len(units):
             raise SystemExit(f"card tagged unit::{n} but pack has {len(units)} lessons")
+        if SENTENCE_TAG in note_tags(r["tags"]):
+            units[n - 1]["sentence_cards"] += 1
+            continue
         units[n - 1]["cards"] += 1
         units[n - 1]["learned"] += r["ivl"] >= LEARNED_IVL
         units[n - 1]["mastered"] += r["ivl"] >= MASTERY_IVL
@@ -541,6 +559,10 @@ def unit_progress(db: sqlite3.Connection, meta: dict, lessons: list[dict]) -> li
         u["learned_ratio"] = u["learned"] / u["cards"] if u["cards"] else empty
         u["ratio"] = u["mastered"] / u["cards"] if u["cards"] else empty
         u["done"] = u["opened"] and u["ratio"] >= UNIT_RATIO
+        u["sentences_opened"] = u["n"] in meta["sentences_opened"]
+        # once opened, a dip in the words' ratio (lapses) doesn't lock the sentences again
+        u["sentences_unlocked"] = bool(u["sentences"]) and u["opened"] and (
+            u["sentences_opened"] or u["learned_ratio"] >= UNIT_RATIO)
     frontier = 1
     while frontier < len(units):
         newest = units[frontier - 1]
@@ -557,6 +579,11 @@ def unit_progress(db: sqlite3.Connection, meta: dict, lessons: list[dict]) -> li
 def next_lesson(units: list[dict]) -> dict | None:
     """The first unlocked lesson not opened yet."""
     return next((u for u in units if u["unlocked"] and not u["opened"]), None)
+
+
+def ready_sentences(units: list[dict]) -> list[dict]:
+    """Lessons whose sentences have unlocked but haven't been opened."""
+    return [u for u in units if u["sentences_unlocked"] and not u["sentences_opened"]]
 
 
 def unit_status(unit: dict) -> str:
@@ -680,16 +707,33 @@ def pick_lesson(units: list[dict], n: int | None) -> int:
     return ready["n"]
 
 
-def add_lesson_cards(db: sqlite3.Connection, meta: dict, lesson: dict, picked: list[int]) -> int:
-    """Mark a lesson read and add the picked cards (0-based indices); exact duplicates can't be picked."""
-    status = classify_cards(db, meta, lesson["cards"])
+def pick_sentences(units: list[dict], n: int) -> int:
+    """Lesson n, if its sentences part has unlocked."""
+    if not 1 <= n <= len(units):
+        raise SystemExit(f"lesson {n} doesn't exist; pack has {len(units)} lessons")
+    u = units[n - 1]
+    if not u["sentences"]:
+        raise SystemExit(f"lesson {n} has no sentences part")
+    if not u["sentences_unlocked"]:
+        raise SystemExit(f"lesson {n}'s sentences unlock once its words are {UNIT_RATIO:.0%} learned "
+                         f"(now {u['learned_ratio']:.0%}{'' if u['opened'] else '; lesson not opened yet'})")
+    return n
+
+
+def add_lesson_cards(db: sqlite3.Connection, meta: dict, lesson: dict, picked: list[int],
+                     part: str = "cards") -> int:
+    """Mark a lesson part read and add the picked cards (0-based indices); exact duplicates can't be picked."""
+    cards = lesson[part]
+    status = classify_cards(db, meta, cards)
     for i in picked:
-        if not 0 <= i < len(lesson["cards"]) or status[i][0] == "dup":
-            raise SystemExit(f"card {i + 1} of lesson {lesson['n']} can't be added")
-    if lesson["n"] not in meta["opened"]:
-        meta["opened"].append(lesson["n"])
+        if not 0 <= i < len(cards) or status[i][0] == "dup":
+            raise SystemExit(f"{part} {i + 1} of lesson {lesson['n']} can't be added")
+    opened = meta["opened" if part == "cards" else "sentences_opened"]
+    if lesson["n"] not in opened:
+        opened.append(lesson["n"])
         save_meta(db, meta)
-    added = sum(add_note(db, meta, lesson["cards"][i], [f"unit::{lesson['n']}"]) for i in picked)
+    tags = [f"unit::{lesson['n']}"] + ([SENTENCE_TAG] if part == "sentences" else [])
+    added = sum(add_note(db, meta, cards[i], tags) for i in picked)
     db.commit()
     return added
 
@@ -875,6 +919,7 @@ def cmd_stats(name: str) -> None:
         return
     units = unit_progress(db, meta, lessons)
     ready = next_lesson(units)
+    sentences = ready_sentences(units)
     print(f"\n  {BOLD}lessons{RESET}  {DIM}learned = right after 1 day · mastered = right after ~a week{RESET}")
     print(f"  {DIM}next lesson unlocks at {UNIT_RATIO:.0%} learned; ✓ at {UNIT_RATIO:.0%} mastered{RESET}")
     for u in units:
@@ -893,7 +938,13 @@ def cmd_stats(name: str) -> None:
                      f" {u['learned_ratio']:>4.0%} learned {u['ratio']:>4.0%} mastered")
         elif u["unlocked"] and not u["opened"]:
             line += " ready"
+        if u in sentences:
+            line += f"  {CYAN}+ sentences ready{RESET}"
+        elif u["sentences"] and not u["sentences_opened"] and u["unlocked"]:
+            line += f"  {DIM}(sentences later){RESET}"
         print(line if u["unlocked"] else f"{DIM}{line}{RESET}")
+    for u in sentences:
+        print(f"\n  lesson {u['n']}'s sentences are ready: fc lesson {name} {u['n']} --sentences")
     if ready is not None:
         print(f"\n  lesson {ready['n']} is ready: fc lesson {name}")
     elif not all(u["unlocked"] for u in units):
@@ -946,7 +997,7 @@ def cmd_sync(name: str, args: list[str]) -> None:
     updated = 0
     now = int(time.time())
     for lesson in load_lessons(name, meta):
-        for card in lesson["cards"]:
+        for card in lesson["cards"] + lesson["sentences"]:
             r = notes.get((lesson["n"], dup_key(meta, card)))
             if r is None:
                 continue
@@ -993,6 +1044,7 @@ USAGE = """usage (reviews and lessons open in your browser; ctrl-c stops the loc
   fc                              home: every pack, what's due, lessons
   fc <pack>                       review one pack
   fc lesson <pack> [n]            read the next unlocked lesson (or lesson n) and pick its cards
+  fc lesson <pack> n --sentences  add lesson n's sentences (unlock once its words are learned)
   fc stats <pack>                 deck + lesson progress
   fc add <pack> [--known]         type a card in field by field
   fc unlock <pack> <n>            unlock lessons 1..n early
@@ -1031,11 +1083,18 @@ def main(argv: list[str]) -> None:
         raise SystemExit(USAGE)
     name, args = rest[0], rest[1:]
     if head == "lesson":
-        if len(args) > 1 or (args and not args[0].isdigit()):
-            raise SystemExit("usage: fc lesson <pack> [n]")
+        sentences = "--sentences" in args
+        args = [a for a in args if a != "--sentences"]
+        if len(args) > 1 or (args and not args[0].isdigit()) or (sentences and not args):
+            raise SystemExit("usage: fc lesson <pack> [n [--sentences]]")
         db = open_pack(name)
         meta = read_meta(db)
-        n = pick_lesson(unit_progress(db, meta, load_lessons(name, meta)), int(args[0]) if args else None)
+        units = unit_progress(db, meta, load_lessons(name, meta))
+        if sentences:
+            return serve(f"/lesson/{name}/{pick_sentences(units, int(args[0]))}/sentences")
+        if not args and next_lesson(units) is None and ready_sentences(units):
+            return serve(f"/lesson/{name}/{ready_sentences(units)[0]['n']}/sentences")
+        n = pick_lesson(units, int(args[0]) if args else None)
         return serve(f"/lesson/{name}/{n}")
     {
         "install": lambda: cmd_install(name, args),

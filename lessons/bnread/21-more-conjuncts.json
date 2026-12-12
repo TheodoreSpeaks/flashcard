@@ -1,0 +1,156 @@
+{
+  "title": "More conjuncts: ণ্ট দ্ধ ম্ভ শ্চ ক্ক ম্প",
+  "focus": "New: ণ্ট দ্ধ ম্ভ শ্চ ক্ক ম্প",
+  "body": "# Lesson 21: More conjuncts: ণ্ট দ্ধ ম্ভ শ্চ ক্ক ম্প\n\nSix more clusters from everyday words: **ঘণ্টা** (hour), **বুদ্ধি** (idea), **সম্ভব** (possible), **নিশ্চয়ই** (of course), **ধাক্কা** (a push), **কম্পিউটার**. With these you've covered almost every conjunct in everyday Kolkata Bengali.\n\n| Script | Sound | Note |\n|---|---|---|\n| ণ্ট | nto (hard nt) | ণ next to ট: ঘণ্টা. |\n| দ্ধ | ddho (ddh) | দ over ধ: বুদ্ধি, যুদ্ধ. |\n| ম্ভ | mbho (mbh) | ম over ভ: সম্ভব. |\n| শ্চ | shcho (shch) | শ next to চ: নিশ্চয়ই, পশ্চিম. |\n| ক্ক | kko (kk) | Two ক stacked: ধাক্কা. |\n| ম্প | mpo (mp) | ম with a small প: কম্পিউটার. |\n\n## How they combine\n\n**ঘণ্টা** = ঘ + ণ্ট + া: gho-**nt**-a. **সম্ভব** = স + ম্ভ + ব: sho-**mbh**-ob. **নিশ্চয়ই** = নি + শ্চ + য় + ই: ni-**shch**-oi. **পশ্চিমবঙ্গ** = West Bengal: পশ্চিম (west) + বঙ্গ (Bengal).\n\n## Read these\n\nCover the right side, read the script aloud, then check.\n\n- ঘণ্টা → ghonta: hour\n- বুদ্ধি → buddhi: idea, brains\n- যুদ্ধ → juddho: war\n- সম্ভব → shombhob: possible\n- নিশ্চয়ই → nishchoi: of course\n- পশ্চিমবঙ্গ → poshchimbongo: West Bengal\n- ধাক্কা → dhakka: a push\n- কম্পিউটার → kompiutar: computer\n\n## Then: sentences\n\nOnce these words are learned, part 2 unlocks: sentences you already know by ear from the speaking pack, now in script. Read each one aloud before flipping.\n",
+  "cards": [
+    {
+      "Script": "ণ্ট",
+      "Sound": "nto, hard t (nt)",
+      "Meaning": "conjunct ṇ + hard t (ণ্ + ট)",
+      "Example": "ঘণ্টা ghonta: hour",
+      "Notes": "ণ pressed against ট."
+    },
+    {
+      "Script": "দ্ধ",
+      "Sound": "ddho (ddh)",
+      "Meaning": "conjunct d + dh (দ্ + ধ)",
+      "Example": "বুদ্ধি buddhi: idea",
+      "Notes": "দ on top, ধ tucked underneath."
+    },
+    {
+      "Script": "ম্ভ",
+      "Sound": "mbho (mbh)",
+      "Meaning": "conjunct m + bh (ম্ + ভ)",
+      "Example": "সম্ভব shombhob: possible",
+      "Notes": "ম on top, ভ underneath."
+    },
+    {
+      "Script": "শ্চ",
+      "Sound": "shcho (shch)",
+      "Meaning": "conjunct sh + ch (শ্ + চ)",
+      "Example": "নিশ্চয়ই nishchoi: of course",
+      "Notes": "শ squashed against চ."
+    },
+    {
+      "Script": "ক্ক",
+      "Sound": "kko (kk)",
+      "Meaning": "conjunct doubled k (ক্ + ক)",
+      "Example": "ধাক্কা dhakka: a push",
+      "Notes": "Two ক stacked into one shape."
+    },
+    {
+      "Script": "ম্প",
+      "Sound": "mpo (mp)",
+      "Meaning": "conjunct m + p (ম্ + প)",
+      "Example": "কম্পিউটার kompiutar: computer",
+      "Notes": "ম with a small প beside it."
+    },
+    {
+      "Script": "ঘণ্টা",
+      "Sound": "ghonta",
+      "Meaning": "hour; bell",
+      "Example": "এক ঘণ্টা ek ghonta: one hour",
+      "Notes": "ঘ gh + ণ্ট nt + া aa."
+    },
+    {
+      "Script": "বুদ্ধি",
+      "Sound": "buddhi",
+      "Meaning": "idea; brains, intelligence",
+      "Example": "ভালো বুদ্ধি bhalo buddhi: good idea",
+      "Notes": "বু bu + দ্ধ ddh + ি i."
+    },
+    {
+      "Script": "যুদ্ধ",
+      "Sound": "juddho",
+      "Meaning": "war",
+      "Example": "যুদ্ধের খবর juddher khobor: war news",
+      "Notes": "যু ju + দ্ধ ddh: final o spoken."
+    },
+    {
+      "Script": "সম্ভব",
+      "Sound": "shombhob",
+      "Meaning": "possible",
+      "Example": "অসম্ভব oshombhob: impossible",
+      "Notes": "স sh + ম্ভ mbh + ব b."
+    },
+    {
+      "Script": "নিশ্চয়ই",
+      "Sound": "nishchoi",
+      "Meaning": "of course, surely",
+      "Example": "নিশ্চয়ই আসব nishchoi ashbo: of course I'll come",
+      "Notes": "নি ni + শ্চ shch + য় y + ই i."
+    },
+    {
+      "Script": "পশ্চিমবঙ্গ",
+      "Sound": "poshchimbongo",
+      "Meaning": "West Bengal",
+      "Example": "পশ্চিম poshchim: west",
+      "Notes": "পশ্চিম (west) + বঙ্গ (Bengal)."
+    },
+    {
+      "Script": "ধাক্কা",
+      "Sound": "dhakka",
+      "Meaning": "a push, a shove",
+      "Example": "ধাক্কা দেওয়া dhakka dewa: to push",
+      "Notes": "ধা dha + ক্ক kk + া aa."
+    },
+    {
+      "Script": "কম্পিউটার",
+      "Sound": "kompiutar",
+      "Meaning": "computer",
+      "Example": "আমার কম্পিউটার amar kompiutar: my computer",
+      "Notes": "ক k + ম্প mp + ি i + উ u + টা ta + র r."
+    }
+  ],
+  "sentences": [
+    {
+      "Script": "এক ঘণ্টা লাগবে",
+      "Sound": "ek ghonta lagbe",
+      "Meaning": "It'll take an hour",
+      "Example": "",
+      "Notes": "লাগবে lagbe = will take."
+    },
+    {
+      "Script": "এটা সম্ভব না",
+      "Sound": "eta shombhob na",
+      "Meaning": "This isn't possible",
+      "Example": "",
+      "Notes": "না after the adjective."
+    },
+    {
+      "Script": "নিশ্চয়ই আসব",
+      "Sound": "nishchoi ashbo",
+      "Meaning": "Of course I'll come",
+      "Example": "",
+      "Notes": "আসব ashbo = I'll come."
+    },
+    {
+      "Script": "ভালো বুদ্ধি!",
+      "Sound": "bhalo buddhi!",
+      "Meaning": "Good idea!",
+      "Example": "",
+      "Notes": "buddhi = idea, brains."
+    },
+    {
+      "Script": "ধাক্কা দিও না",
+      "Sound": "dhakka dio na",
+      "Meaning": "Don't push",
+      "Example": "",
+      "Notes": "দিও না dio na = don't give (tumi)."
+    },
+    {
+      "Script": "কলকাতা পশ্চিমবঙ্গে",
+      "Sound": "kolkata poshchimbonge",
+      "Meaning": "Kolkata is in West Bengal",
+      "Example": "",
+      "Notes": "-ে = in."
+    },
+    {
+      "Script": "কম্পিউটারটা কাজ করছে না",
+      "Sound": "kompiutar-ta kaj korche na",
+      "Meaning": "The computer isn't working",
+      "Example": "",
+      "Notes": "কাজ করছে = is working."
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "title": "Kolkata signs and menus",
+  "focus": "New: none; real-world reading",
+  "body": "# Lesson 22: Kolkata signs and menus\n\nNo new characters: this lesson is reading practice with what you'd actually see walking around Kolkata: shop signs, notices, menus and the buses. Signs often use formal words you wouldn't say out loud, so the Notes give the everyday word too.\n\n| Script | Sound | Note |\n|---|---|---|\n| খোলা / বন্ধ | khola / bondho | Open / closed, on every shop shutter. |\n| প্রবেশ / বাহির | probesh / bahir | Entrance / exit (formal; you'd say dhoka / berono). |\n| নিষেধ | nishedh | Forbidden: ধূমপান নিষেধ = no smoking. |\n\n## How they combine\n\nSigns stack familiar pieces: **মিষ্টির দোকান** = sweet + 's + shop. **ভাড়া দেওয়া হবে** = rent + giving + will be = to let. Menus write prices in Bengali digits: **চা ১০** = tea, 10 rupees.\n\n## Read these\n\nCover the right side, read the script aloud, then check.\n\n- খোলা → khola: open\n- প্রবেশ → probesh: entrance\n- বাহির → bahir: exit\n- সাবধান → shabdhan: careful!\n- ভাড়া → bhara: fare, rent\n- মিষ্টির দোকান → mishtir dokan: sweet shop\n- মহিলা → mohila: ladies\n\n## Then: sentences\n\nOnce these words are learned, part 2 unlocks: sentences you already know by ear from the speaking pack, now in script. Read each one aloud before flipping.\n",
+  "cards": [
+    {
+      "Script": "খোলা",
+      "Sound": "khola",
+      "Meaning": "open (sign)",
+      "Example": "দোকান খোলা dokan khola: the shop's open",
+      "Notes": "খো kho + লা la. Opposite: বন্ধ."
+    },
+    {
+      "Script": "প্রবেশ",
+      "Sound": "probesh",
+      "Meaning": "entrance, entry (formal sign)",
+      "Example": "প্রবেশ পথ probesh poth: way in",
+      "Notes": "প্র pr (র-ফলা) + বে be + শ sh. In speech: dhokar rasta."
+    },
+    {
+      "Script": "বাহির",
+      "Sound": "bahir",
+      "Meaning": "exit (formal sign)",
+      "Example": "বাহির পথ bahir poth: way out",
+      "Notes": "বা ba + হি hi + র r. In speech: berono."
+    },
+    {
+      "Script": "সাবধান",
+      "Sound": "shabdhan",
+      "Meaning": "careful! caution",
+      "Example": "সাবধানে যেও shabdhane jeo: go carefully",
+      "Notes": "সা sha + ব b + ধা dha + ন n."
+    },
+    {
+      "Script": "নিষেধ",
+      "Sound": "nishedh",
+      "Meaning": "forbidden, not allowed (formal)",
+      "Example": "প্রবেশ নিষেধ probesh nishedh: no entry",
+      "Notes": "নি ni + ষে she + ধ dh."
+    },
+    {
+      "Script": "ভাড়া",
+      "Sound": "bhara",
+      "Meaning": "fare; rent",
+      "Example": "ভাড়া কত? bhara koto?: how much is the fare?",
+      "Notes": "ভা bha + ড়া ra."
+    },
+    {
+      "Script": "মিষ্টির দোকান",
+      "Sound": "mishtir dokan",
+      "Meaning": "sweet shop",
+      "Example": "",
+      "Notes": "মিষ্টি + র (of) + দোকান."
+    },
+    {
+      "Script": "মহিলা",
+      "Sound": "mohila",
+      "Meaning": "ladies, women (sign: ladies' seat, toilet)",
+      "Example": "মহিলা আসন mohila ashon: ladies' seat",
+      "Notes": "ম m + হি hi + লা la. On every Kolkata bus and metro."
+    },
+    {
+      "Script": "পুরুষ",
+      "Sound": "purush",
+      "Meaning": "men, gents (sign)",
+      "Example": "",
+      "Notes": "পু pu + রু ru + ষ sh."
+    },
+    {
+      "Script": "শৌচাগার",
+      "Sound": "shouchagar",
+      "Meaning": "toilet (formal sign)",
+      "Example": "",
+      "Notes": "শৌ shou + চা cha + গা ga + র r. In speech: bathroom / toilet."
+    }
+  ],
+  "sentences": [
+    {
+      "Script": "ধূমপান নিষেধ",
+      "Sound": "dhumpan nishedh",
+      "Meaning": "No smoking",
+      "Example": "",
+      "Notes": "ধূম (smoke) + পান (drinking) = smoking."
+    },
+    {
+      "Script": "প্রবেশ নিষেধ",
+      "Sound": "probesh nishedh",
+      "Meaning": "No entry",
+      "Example": "",
+      "Notes": "Formal sign language."
+    },
+    {
+      "Script": "দোকান রবিবার বন্ধ",
+      "Sound": "dokan robibar bondho",
+      "Meaning": "The shop is closed on Sundays",
+      "Example": "",
+      "Notes": "রবিবার robibar = Sunday."
+    },
+    {
+      "Script": "বাড়ি ভাড়া দেওয়া হবে",
+      "Sound": "bari bhara dewa hobe",
+      "Meaning": "House to let",
+      "Example": "",
+      "Notes": "lit. 'house rent will be given'."
+    },
+    {
+      "Script": "এখানে গাড়ি রাখবেন না",
+      "Sound": "ekhane gari rakhben na",
+      "Meaning": "No parking here",
+      "Example": "",
+      "Notes": "রাখবেন rakhben = (apni) will put. Signs use apni."
+    },
+    {
+      "Script": "চা ১০ টাকা",
+      "Sound": "cha dosh taka",
+      "Meaning": "Tea: 10 rupees",
+      "Example": "",
+      "Notes": "Menu prices in Bengali digits."
+    },
+    {
+      "Script": "সাবধানে রাস্তা পার হোন",
+      "Sound": "shabdhane rasta par hon",
+      "Meaning": "Cross the road carefully",
+      "Example": "",
+      "Notes": "পার হোন par hon = (apni) cross. হোন = apni command of hoa."
+    },
+    {
+      "Script": "মহিলাদের জন্য",
+      "Sound": "mohilader jonno",
+      "Meaning": "For ladies",
+      "Example": "",
+      "Notes": "জন্য jonno = for. On reserved bus seats."
+    }
+  ]
+}

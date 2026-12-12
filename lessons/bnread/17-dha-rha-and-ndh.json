@@ -1,0 +1,156 @@
+{
+  "title": "ঢ, ঢ়, ঞ and ন্ধ",
+  "focus": "New: ঢ ঢ় ন্ধ ঞ্চ ঞ্জ",
+  "body": "# Lesson 17: ঢ, ঢ়, ঞ and ন্ধ\n\nThe last three letters you'll meet in real words, plus ন্ধ, which is in two words you'll use all the time: **বন্ধু** (friend) and **বন্ধ** (closed). ঞ almost never appears alone, only in the clusters ঞ্চ and ঞ্জ.\n\n| Script | Sound | Note |\n|---|---|---|\n| ঢ | dho (hard dh) | ড with a hook at the bottom left; aspirated: ঢাকা. |\n| ঢ় | rho (rh) | ঢ with a dot below, like ড → ড়: গাঢ়. |\n| ন্ধ | ndho (ndh) | ন squeezed against ধ: বন্ধু, বন্ধ, গন্ধ. |\n| ঞ্চ | ncho (nch) | ঞ (a curly mark) over চ: পঞ্চাশ. |\n| ঞ্জ | njo (nj) | ঞ next to জ: অঞ্জলি. |\n\n## How they combine\n\n**বন্ধু** = ব + ন্ধ + ু: bo-**ndh**-u. **ঢাকা** = ঢা + কা: **dh**aka. **পঞ্চাশ** = প + ঞ্চ + া + শ: po-**nch**-ash. **সন্ধ্যা** has ন্ধ plus a য-ফলা and is said **shondhe**.\n\n## Read these\n\nCover the right side, read the script aloud, then check.\n\n- বন্ধু → bondhu: friend\n- বন্ধ → bondho: closed\n- গন্ধ → gondho: smell\n- সন্ধ্যা → shondhe: evening\n- পঞ্চাশ → ponchash: fifty\n- অঞ্জলি → onjoli: flower offering (Puja)\n- ঢাকা → dhaka: Dhaka\n- গাঢ় → garho: dark, deep\n\n## Then: sentences\n\nOnce these words are learned, part 2 unlocks: sentences you already know by ear from the speaking pack, now in script. Read each one aloud before flipping.\n",
+  "cards": [
+    {
+      "Script": "ঢ",
+      "Sound": "dho, hard d (dh)",
+      "Meaning": "consonant hard d, with a puff of air",
+      "Example": "ঢাকা dhaka: Dhaka",
+      "Notes": "Lookalike: ড (d) has no hook at the bottom; ঢ curls back at the bottom left."
+    },
+    {
+      "Script": "ঢ়",
+      "Sound": "rho (rh)",
+      "Meaning": "consonant flapped rh (ঢ + dot)",
+      "Example": "গাঢ় garho: dark, deep (colour)",
+      "Notes": "Same trick as ড → ড়: the dot turns it into a flap. Rare."
+    },
+    {
+      "Script": "ন্ধ",
+      "Sound": "ndho (ndh)",
+      "Meaning": "conjunct n + dh (ন্ + ধ)",
+      "Example": "বন্ধু bondhu: friend",
+      "Notes": "ন pressed up against ধ."
+    },
+    {
+      "Script": "ঞ্চ",
+      "Sound": "ncho (nch)",
+      "Meaning": "conjunct ñ + ch (ঞ্ + চ)",
+      "Example": "পঞ্চাশ ponchash: fifty",
+      "Notes": "ঞ is a nasal that only shows up before চ / জ; read it as n."
+    },
+    {
+      "Script": "ঞ্জ",
+      "Sound": "njo (nj)",
+      "Meaning": "conjunct ñ + j (ঞ্ + জ)",
+      "Example": "অঞ্জলি onjoli: Puja flower offering",
+      "Notes": "ঞ squashed against জ."
+    },
+    {
+      "Script": "বন্ধু",
+      "Sound": "bondhu",
+      "Meaning": "friend",
+      "Example": "আমার বন্ধু amar bondhu: my friend",
+      "Notes": "ব b + ন্ধ ndh + ু u."
+    },
+    {
+      "Script": "বন্ধ",
+      "Sound": "bondho",
+      "Meaning": "closed, shut; off",
+      "Example": "দোকান বন্ধ dokan bondho: the shop's closed",
+      "Notes": "ব b + ন্ধ ndh: final o spoken. bondho koro = close it / switch it off."
+    },
+    {
+      "Script": "গন্ধ",
+      "Sound": "gondho",
+      "Meaning": "smell",
+      "Example": "ভালো গন্ধ bhalo gondho: a nice smell",
+      "Notes": "গ g + ন্ধ ndh: final o spoken."
+    },
+    {
+      "Script": "সন্ধ্যা",
+      "Sound": "shondhe",
+      "Meaning": "evening",
+      "Example": "সন্ধ্যায় shondhay: in the evening",
+      "Notes": "স sh + ন্ধ ndh + য-ফলা + া aa. Spelled shondhya; Kolkata says shondhe."
+    },
+    {
+      "Script": "পঞ্চাশ",
+      "Sound": "ponchash",
+      "Meaning": "fifty",
+      "Example": "পঞ্চাশ টাকা ponchash taka: fifty rupees",
+      "Notes": "প p + ঞ্চ nch + া aa + শ sh."
+    },
+    {
+      "Script": "অঞ্জলি",
+      "Sound": "onjoli",
+      "Meaning": "flower offering at Puja",
+      "Example": "অঞ্জলি দেব onjoli debo: I'll give anjali",
+      "Notes": "অ o + ঞ্জ nj + ল l + ি i. On Durga Puja ashtami morning everyone gives onjoli."
+    },
+    {
+      "Script": "ঢাকা",
+      "Sound": "dhaka",
+      "Meaning": "Dhaka (capital of Bangladesh)",
+      "Example": "ঢাকা থেকে dhaka theke: from Dhaka",
+      "Notes": "ঢা dha + কা ka."
+    },
+    {
+      "Script": "ঢোকো",
+      "Sound": "dhoko",
+      "Meaning": "come in, go in (tumi command)",
+      "Example": "ভেতরে ঢোকো bhetore dhoko: come inside",
+      "Notes": "ঢ dh + ো o + ক k + ো o. ঢোকা = to enter."
+    },
+    {
+      "Script": "গাঢ়",
+      "Sound": "garho",
+      "Meaning": "dark, deep (colour)",
+      "Example": "গাঢ় নীল garho nil: dark blue",
+      "Notes": "গ g + া aa + ঢ় rh."
+    }
+  ],
+  "sentences": [
+    {
+      "Script": "ও আমার বন্ধু",
+      "Sound": "o amar bondhu",
+      "Meaning": "He/she is my friend",
+      "Example": "",
+      "Notes": "No verb needed."
+    },
+    {
+      "Script": "দোকানটা বন্ধ",
+      "Sound": "dokan-ta bondho",
+      "Meaning": "The shop is closed",
+      "Example": "",
+      "Notes": "Common sign word: বন্ধ."
+    },
+    {
+      "Script": "দরজাটা বন্ধ করো",
+      "Sound": "dorja-ta bondho koro",
+      "Meaning": "Close the door",
+      "Example": "",
+      "Notes": "bondho kora = to close / switch off."
+    },
+    {
+      "Script": "কী সুন্দর গন্ধ!",
+      "Sound": "ki shundor gondho!",
+      "Meaning": "What a lovely smell!",
+      "Example": "",
+      "Notes": "কী ki = what (a)."
+    },
+    {
+      "Script": "সন্ধ্যায় দেখা হবে",
+      "Sound": "shondhay dekha hobe",
+      "Meaning": "See you in the evening",
+      "Example": "",
+      "Notes": "dekha hobe = (we) will meet."
+    },
+    {
+      "Script": "পঞ্চাশ টাকা দাও",
+      "Sound": "ponchash taka dao",
+      "Meaning": "Give me fifty rupees",
+      "Example": "",
+      "Notes": "দাও dao = give."
+    },
+    {
+      "Script": "ভেতরে ঢোকো",
+      "Sound": "bhetore dhoko",
+      "Meaning": "Come inside",
+      "Example": "",
+      "Notes": "ভেতরে bhetore = inside."
+    }
+  ]
+}

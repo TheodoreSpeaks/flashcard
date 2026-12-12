@@ -1,0 +1,170 @@
+{
+  "title": "স-conjuncts: স্ত স্ক স্ট স্প স্থ স্ব",
+  "focus": "New: স্ত স্ক স্ট স্প স্থ স্ব",
+  "body": "# Lesson 16: স-conjuncts: স্ত স্ক স্ট স্প স্থ স্ব\n\nWhen স comes before another consonant it shrinks and sits on top or to the left. These clusters are all over street signs and English loanwords (স্কুল, স্টেশন). Note স here says **s**, not sh: before t, k, p it's a real s.\n\n| Script | Sound | Note |\n|---|---|---|\n| স্ত | sto (st) | স over a small ত: রাস্তা, আস্তে, ব্যস্ত. |\n| স্ক | sko (sk) | স next to a small ক: স্কুল, বিস্কুট. |\n| স্ট | sto (st, hard t) | স + ট, for English loans: স্টেশন. Compare ষ্ট (lesson 12). |\n| স্প | spo (sp) | স next to a small প: হাসপাতাল. |\n| স্থ | stho (sth) | স over থ: অবস্থা. |\n| স্ব | sh (ব silent) | স with a small ব below; at the start of a word the ব is silent: স্বামী = shami. |\n\n## How they combine\n\n**রাস্তা** = র + া + স্ত + া: ra-**st**-a. **হাসপাতাল** = হা + স্প + া + তা + ল: ha-**sp**-a-tal (said hashpatal). **স্বামী**: স্ব at the start is just sh, the ব-ফলা is silent.\n\n## Read these\n\nCover the right side, read the script aloud, then check.\n\n- রাস্তা → rasta: road\n- আস্তে → aste: slowly\n- স্কুল → skul: school\n- স্টেশন → steshon: station\n- হাসপাতাল → hashpatal: hospital\n- ব্যস্ত → byasto: busy\n- অবস্থা → obostha: situation\n- স্বামী → shami: husband\n\n## Then: sentences\n\nOnce these words are learned, part 2 unlocks: sentences you already know by ear from the speaking pack, now in script. Read each one aloud before flipping.\n",
+  "cards": [
+    {
+      "Script": "স্ত",
+      "Sound": "sto (st)",
+      "Meaning": "conjunct s + soft t (স্ + ত)",
+      "Example": "রাস্তা rasta: road",
+      "Notes": "স on top, ত hung below."
+    },
+    {
+      "Script": "স্ক",
+      "Sound": "sko (sk)",
+      "Meaning": "conjunct s + k (স্ + ক)",
+      "Example": "স্কুল skul: school",
+      "Notes": "Mostly in English loans."
+    },
+    {
+      "Script": "স্ট",
+      "Sound": "sto, hard t (st)",
+      "Meaning": "conjunct s + hard t (স্ + ট)",
+      "Example": "স্টেশন steshon: station",
+      "Notes": "Lookalike: ষ্ট (lesson 12, দুষ্টু). স্ট is mostly in English words."
+    },
+    {
+      "Script": "স্প",
+      "Sound": "spo (sp)",
+      "Meaning": "conjunct s + p (স্ + প)",
+      "Example": "হাসপাতাল hashpatal: hospital",
+      "Notes": "স with প tucked beside it."
+    },
+    {
+      "Script": "স্থ",
+      "Sound": "stho (sth)",
+      "Meaning": "conjunct s + th (স্ + থ)",
+      "Example": "অবস্থা obostha: situation, state",
+      "Notes": "স on top of থ."
+    },
+    {
+      "Script": "স্ব",
+      "Sound": "sh (ব silent at the start)",
+      "Meaning": "স + ব-ফলা (স্ + ব)",
+      "Example": "স্বামী shami: husband",
+      "Notes": "ব-ফলা: a small ব under a letter. At a word start it's silent; in the middle it doubles the letter (lesson 20)."
+    },
+    {
+      "Script": "রাস্তা",
+      "Sound": "rasta",
+      "Meaning": "road, street",
+      "Example": "এই রাস্তা ei rasta: this road",
+      "Notes": "র r + া aa + স্ত st + া aa."
+    },
+    {
+      "Script": "আস্তে",
+      "Sound": "aste",
+      "Meaning": "slowly, softly",
+      "Example": "আস্তে বলো aste bolo: speak softly",
+      "Notes": "আ a + স্ত st + ে e."
+    },
+    {
+      "Script": "স্কুল",
+      "Sound": "skul",
+      "Meaning": "school",
+      "Example": "স্কুলে skule: at / to school",
+      "Notes": "স্ক sk + ু u + ল l."
+    },
+    {
+      "Script": "স্টেশন",
+      "Sound": "steshon",
+      "Meaning": "station",
+      "Example": "স্টেশনে steshone: at the station",
+      "Notes": "স্ট st + ে e + শ sh + ন n."
+    },
+    {
+      "Script": "হাসপাতাল",
+      "Sound": "hashpatal",
+      "Meaning": "hospital",
+      "Example": "হাসপাতালে hashpatale: at the hospital",
+      "Notes": "হা ha + স্প sp + া aa + তা ta + ল l. Spelled with s-p, said hashpatal."
+    },
+    {
+      "Script": "বিস্কুট",
+      "Sound": "biskut",
+      "Meaning": "biscuit",
+      "Example": "চা-বিস্কুট cha-biskut: tea and biscuits",
+      "Notes": "বি bi + স্ক sk + ু u + ট t."
+    },
+    {
+      "Script": "ব্যস্ত",
+      "Sound": "byasto",
+      "Meaning": "busy",
+      "Example": "খুব ব্যস্ত khub byasto: very busy",
+      "Notes": "ব্য bya (য-ফলা turns o into a) + স্ত st: final o spoken after a conjunct."
+    },
+    {
+      "Script": "অবস্থা",
+      "Sound": "obostha",
+      "Meaning": "situation, condition",
+      "Example": "কী অবস্থা! ki obostha!: what a state!",
+      "Notes": "অ o + ব b + স্থ sth + া aa."
+    },
+    {
+      "Script": "স্বামী",
+      "Sound": "shami",
+      "Meaning": "husband",
+      "Example": "ওর স্বামী or shami: her husband",
+      "Notes": "স্ব sh (ব silent) + া aa + ম m + ী i."
+    }
+  ],
+  "sentences": [
+    {
+      "Script": "এই রাস্তা দিয়ে যাও",
+      "Sound": "ei rasta diye jao",
+      "Meaning": "Go along this road",
+      "Example": "",
+      "Notes": "দিয়ে diye = along, through."
+    },
+    {
+      "Script": "আস্তে আস্তে বলো",
+      "Sound": "aste aste bolo",
+      "Meaning": "Say it slowly",
+      "Example": "",
+      "Notes": "Doubled আস্তে = slowly, bit by bit."
+    },
+    {
+      "Script": "স্টেশন থেকে কত দূর?",
+      "Sound": "steshon theke koto dur?",
+      "Meaning": "How far is it from the station?",
+      "Example": "",
+      "Notes": "থেকে theke = from."
+    },
+    {
+      "Script": "আমি এখন খুব ব্যস্ত",
+      "Sound": "ami ekhon khub byasto",
+      "Meaning": "I'm really busy right now",
+      "Example": "",
+      "Notes": "এখন ekhon = now."
+    },
+    {
+      "Script": "হাসপাতালটা কোথায়?",
+      "Sound": "hashpatal-ta kothay?",
+      "Meaning": "Where's the hospital?",
+      "Example": "",
+      "Notes": "কোথায় kothay = where."
+    },
+    {
+      "Script": "ও রোজ স্কুলে যায়",
+      "Sound": "o roj skule jay",
+      "Meaning": "He/she goes to school every day",
+      "Example": "",
+      "Notes": "রোজ roj = every day."
+    },
+    {
+      "Script": "বিস্কুট খাবে?",
+      "Sound": "biskut khabe?",
+      "Meaning": "Want a biscuit?",
+      "Example": "",
+      "Notes": "খাবে khabe = will (you) eat."
+    },
+    {
+      "Script": "ওর স্বামী ডাক্তার",
+      "Sound": "or shami daktar",
+      "Meaning": "Her husband is a doctor",
+      "Example": "",
+      "Notes": "No verb needed: 'her husband doctor'."
+    }
+  ]
+}

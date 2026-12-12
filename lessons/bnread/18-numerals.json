@@ -1,0 +1,170 @@
+{
+  "title": "Bengali numerals ০-৯",
+  "focus": "New: ০ ১ ২ ৩ ৪ ৫ ৬ ৭ ৮ ৯",
+  "body": "# Lesson 18: Bengali numerals ০-৯\n\nPrices, bus numbers, clocks and dates in Kolkata are often written in Bengali digits. They work exactly like 0-9, just different shapes. Watch the traps: **৪ is 4** (not 8) and **৭ is 7** (not 9).\n\n| Script | Sound | Note |\n|---|---|---|\n| ০ | shunno (0) | A plain circle, same as 0. |\n| ১ | ek (1) | Like a 9 with a tail turning left. |\n| ২ | dui (2) | Like a backwards S hanging off a bar. |\n| ৩ | tin (3) | Like ও without the top. |\n| ৪ | char (4) | TRAP: looks like 8. |\n| ৫ | panch (5) | A loop with a hook. |\n| ৬ | chhoy (6) | Like a y with a curl. |\n| ৭ | shat (7) | TRAP: looks like 9. |\n| ৮ | at (8) | Like a v leaning on a stick. |\n| ৯ | noy (9) | A 2-like body with a long tail. |\n\n## How they combine\n\nMulti-digit numbers read just like ours: **১০** = 10, **২৫০** = 250, **১৯৪৭** = 1947. ৳ is the Bangladeshi taka; in Kolkata prices use ₹ or just the word টাকা. After a number, **টা** marks the hour: **৭টায়** = at 7.\n\n## Read these\n\nCover the right side, read the script aloud, then check.\n\n- ১০ টাকা → dosh taka: ten rupees\n- ১০০ → eksho: a hundred\n- ২৫০ টাকা → arai sho taka: 250 rupees\n- ৭টায় → shat-tay: at seven\n- ১৫ তারিখ → ponero tarikh: the 15th\n- ৪৫ মিনিট → poytallish minit: 45 minutes\n\n## Then: sentences\n\nOnce these words are learned, part 2 unlocks: sentences you already know by ear from the speaking pack, now in script. Read each one aloud before flipping.\n",
+  "cards": [
+    {
+      "Script": "০",
+      "Sound": "0: shunno",
+      "Meaning": "digit 0",
+      "Example": "১০ dosh: ten",
+      "Notes": "Same as our 0."
+    },
+    {
+      "Script": "১",
+      "Sound": "1: ek",
+      "Meaning": "digit 1",
+      "Example": "১০০ eksho: a hundred",
+      "Notes": "A 9-ish shape with a leftward tail."
+    },
+    {
+      "Script": "২",
+      "Sound": "2: dui",
+      "Meaning": "digit 2",
+      "Example": "২টো duto: two (things)",
+      "Notes": "A backwards-S hanging from a bar."
+    },
+    {
+      "Script": "৩",
+      "Sound": "3: tin",
+      "Meaning": "digit 3",
+      "Example": "৩টে tinte: three (things)",
+      "Notes": "Like ও (o) without its top stroke."
+    },
+    {
+      "Script": "৪",
+      "Sound": "4: char",
+      "Meaning": "digit 4",
+      "Example": "৪টায় char-tay: at four",
+      "Notes": "TRAP: looks like our 8. It's 4."
+    },
+    {
+      "Script": "৫",
+      "Sound": "5: panch",
+      "Meaning": "digit 5",
+      "Example": "৫০ ponchash: fifty",
+      "Notes": "A loop with a hook on top."
+    },
+    {
+      "Script": "৬",
+      "Sound": "6: chhoy",
+      "Meaning": "digit 6",
+      "Example": "৬টা chhoyta: six",
+      "Notes": "Like a y with a curl at the bottom."
+    },
+    {
+      "Script": "৭",
+      "Sound": "7: shat",
+      "Meaning": "digit 7",
+      "Example": "৭টায় shat-tay: at seven",
+      "Notes": "TRAP: looks like our 9. It's 7."
+    },
+    {
+      "Script": "৮",
+      "Sound": "8: at",
+      "Meaning": "digit 8",
+      "Example": "৮টা atta: eight",
+      "Notes": "Like a v leaning on a stick."
+    },
+    {
+      "Script": "৯",
+      "Sound": "9: noy",
+      "Meaning": "digit 9",
+      "Example": "৯ নম্বর noy nombor: number 9",
+      "Notes": "A 2-like body with a long tail."
+    },
+    {
+      "Script": "১০ টাকা",
+      "Sound": "dosh taka",
+      "Meaning": "ten rupees",
+      "Example": "",
+      "Notes": "১ + ০ = 10."
+    },
+    {
+      "Script": "১০০",
+      "Sound": "eksho",
+      "Meaning": "a hundred",
+      "Example": "১০০ টাকা eksho taka: 100 rupees",
+      "Notes": "sho = hundred."
+    },
+    {
+      "Script": "২৫০ টাকা",
+      "Sound": "arai sho taka",
+      "Meaning": "250 rupees",
+      "Example": "",
+      "Notes": "arai = two and a half: arai sho = 250."
+    },
+    {
+      "Script": "৭টায়",
+      "Sound": "shat-tay",
+      "Meaning": "at seven (o'clock)",
+      "Example": "",
+      "Notes": "number + টায় = at ... o'clock."
+    },
+    {
+      "Script": "১৫ তারিখ",
+      "Sound": "ponero tarikh",
+      "Meaning": "the 15th (date)",
+      "Example": "",
+      "Notes": "তারিখ tarikh = date."
+    },
+    {
+      "Script": "৪৫ মিনিট",
+      "Sound": "poytallish minit",
+      "Meaning": "45 minutes",
+      "Example": "",
+      "Notes": "৪ = 4 (not 8!) + ৫ = 5."
+    }
+  ],
+  "sentences": [
+    {
+      "Script": "এটার দাম কত?",
+      "Sound": "etar dam koto?",
+      "Meaning": "How much is this?",
+      "Example": "",
+      "Notes": "দাম dam = price."
+    },
+    {
+      "Script": "দাম ৩৫০ টাকা",
+      "Sound": "dam sharhe tinsho taka",
+      "Meaning": "It costs 350 rupees",
+      "Example": "",
+      "Notes": "sharhe = plus a half: sharhe tinsho = 3½ hundred = 350."
+    },
+    {
+      "Script": "আমি ৭টায় আসব",
+      "Sound": "ami shat-tay ashbo",
+      "Meaning": "I'll come at seven",
+      "Example": "",
+      "Notes": "৭ is 7, not 9."
+    },
+    {
+      "Script": "ট্রেনটা ৮টায় ছাড়বে",
+      "Sound": "tren-ta at-tay charbe",
+      "Meaning": "The train leaves at eight",
+      "Example": "",
+      "Notes": "ছাড়বে charbe = will leave (depart)."
+    },
+    {
+      "Script": "৫টা মিষ্টি দাও",
+      "Sound": "panchta mishti dao",
+      "Meaning": "Give me five sweets",
+      "Example": "",
+      "Notes": "টা after a number = counting things."
+    },
+    {
+      "Script": "আমার বয়স ৩০",
+      "Sound": "amar boyosh tirish",
+      "Meaning": "I'm thirty",
+      "Example": "",
+      "Notes": "বয়স boyosh = age."
+    },
+    {
+      "Script": "২৪ তারিখে দেখা হবে",
+      "Sound": "chobbish tarikhe dekha hobe",
+      "Meaning": "See you on the 24th",
+      "Example": "",
+      "Notes": "২ + ৪ = 24 (৪ is 4!)."
+    }
+  ]
+}

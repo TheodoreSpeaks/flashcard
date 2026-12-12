@@ -1,0 +1,163 @@
+{
+  "title": "ঙ and the reph র্",
+  "focus": "New: ঙ ঙ্গ ঙ্ক র্ (reph)",
+  "body": "# Lesson 15: ঙ and the reph র্\n\nঙ is the ng sound, the one in **বাঙালি**. The reph is how র is written when it comes right before another consonant: it shrinks into a little hook sitting **on top** of the next letter, but you say the r **first**.\n\n| Script | Sound | Note |\n|---|---|---|\n| ঙ | ng | Like a ড with a little tail loop; never starts a word. |\n| ঙ্গ | ngg (ng) | ঙ with a গ hung below it; in সঙ্গে, বাঙালির, পশ্চিমবঙ্গ. |\n| ঙ্ক | nk | ঙ with a ক below it: লঙ্কা, অঙ্ক. |\n| র্ | r (reph) | Hook on top of the next letter: দর্জি = দ + র্ + জি. Said before that letter. |\n\n## How they combine\n\nব + া + ঙ + া + ল + ি = **bangali**. Reph: in **দর্জি** the hook sits on জ, so read d-o-**r**-j-i. In **কার্ড** it sits on ড: k-a-**r**-d. The reph always sits on top of the letter it comes before, and any vowel sign belongs to that letter, not the reph.\n\n## Read these\n\nCover the right side, read the script aloud, then check.\n\n- বাঙালি → bangali: Bengali (person)\n- রঙ → rong: colour\n- লঙ্কা → lonka: chilli\n- দর্জি → dorji: tailor\n- সর্দি → shordi: a cold\n- পার্ক → park: park\n- পর্যন্ত → porjonto: until\n\n## Then: sentences\n\nOnce these words are learned, part 2 unlocks: sentences you already know by ear from the speaking pack, now in script. Read each one aloud before flipping.\n",
+  "cards": [
+    {
+      "Script": "ঙ",
+      "Sound": "ng",
+      "Meaning": "consonant ng (nasal, never at a word start)",
+      "Example": "রঙ rong: colour",
+      "Notes": "Lookalike: ড (d) has no loop at the right; ঙ curls back into a little tail."
+    },
+    {
+      "Script": "ঙ্গ",
+      "Sound": "ngg (ng)",
+      "Meaning": "conjunct ng + g (ঙ্ + গ)",
+      "Example": "সঙ্গে shonge: with",
+      "Notes": "ঙ on top, a small গ hung underneath. Kolkata speech often softens it to just ng."
+    },
+    {
+      "Script": "ঙ্ক",
+      "Sound": "nk",
+      "Meaning": "conjunct ng + k (ঙ্ + ক)",
+      "Example": "লঙ্কা lonka: chilli",
+      "Notes": "ঙ with a small ক underneath."
+    },
+    {
+      "Script": "র্ক",
+      "Sound": "rk (reph on ক)",
+      "Meaning": "reph: র before a consonant, written as a hook on top of it",
+      "Example": "কার্ড kard: card",
+      "Notes": "The hook sits ON the next letter but is said BEFORE it: k-a-r-d."
+    },
+    {
+      "Script": "বাঙালি",
+      "Sound": "bangali",
+      "Meaning": "Bengali (a person)",
+      "Example": "আমি বাঙালি নই ami bangali noi: I'm not Bengali",
+      "Notes": "ব b + া aa + ঙ ng + া aa + ল l + ি i."
+    },
+    {
+      "Script": "রঙ",
+      "Sound": "rong",
+      "Meaning": "colour",
+      "Example": "কী রঙ? ki rong?: what colour?",
+      "Notes": "র r + ঙ ng: final o silent."
+    },
+    {
+      "Script": "সঙ্গে",
+      "Sound": "shonge",
+      "Meaning": "with (someone)",
+      "Example": "আমার সঙ্গে amar shonge: with me",
+      "Notes": "স sh + ঙ্গ ng(g) + ে e. Same meaning as sathe; you'll hear both."
+    },
+    {
+      "Script": "লঙ্কা",
+      "Sound": "lonka",
+      "Meaning": "chilli",
+      "Example": "লঙ্কা ছাড়া lonka chara: without chilli",
+      "Notes": "ল l + ঙ্ক nk + া aa."
+    },
+    {
+      "Script": "অঙ্ক",
+      "Sound": "onko",
+      "Meaning": "maths, sum",
+      "Example": "অঙ্ক করো onko koro: do the sums",
+      "Notes": "অ o + ঙ্ক nk: final o spoken after a conjunct."
+    },
+    {
+      "Script": "দর্জি",
+      "Sound": "dorji",
+      "Meaning": "tailor",
+      "Example": "দর্জির দোকান dorjir dokan: tailor's shop",
+      "Notes": "দ d + reph r + জ j + ি i: reph sits on জ."
+    },
+    {
+      "Script": "সর্দি",
+      "Sound": "shordi",
+      "Meaning": "a cold (illness)",
+      "Example": "সর্দি লেগেছে shordi legeche: caught a cold",
+      "Notes": "স sh + reph r + দ d + ি i."
+    },
+    {
+      "Script": "পার্ক",
+      "Sound": "park",
+      "Meaning": "park",
+      "Example": "পার্কে চলো parke cholo: let's go to the park",
+      "Notes": "প p + া aa + reph r + ক k."
+    },
+    {
+      "Script": "পর্যন্ত",
+      "Sound": "porjonto",
+      "Meaning": "until, up to",
+      "Example": "কাল পর্যন্ত kal porjonto: until tomorrow",
+      "Notes": "প p + reph r + য j + ন্ত nt: the reph sits on য here."
+    },
+    {
+      "Script": "অর্থ",
+      "Sound": "ortho",
+      "Meaning": "meaning (formal); money",
+      "Example": "এর অর্থ কী? er ortho ki?: what does it mean?",
+      "Notes": "অ o + reph r + থ th. In speech mane is the everyday word for 'meaning'."
+    }
+  ],
+  "sentences": [
+    {
+      "Script": "আমার সঙ্গে এসো",
+      "Sound": "amar shonge esho",
+      "Meaning": "Come with me",
+      "Example": "",
+      "Notes": "সঙ্গে = sathe: amar sathe esho means the same."
+    },
+    {
+      "Script": "তুমি কি বাঙালি?",
+      "Sound": "tumi ki bangali?",
+      "Meaning": "Are you Bengali?",
+      "Example": "",
+      "Notes": "ki after the subject makes a yes/no question."
+    },
+    {
+      "Script": "আমার সর্দি হয়েছে",
+      "Sound": "amar shordi hoyeche",
+      "Meaning": "I've got a cold",
+      "Example": "",
+      "Notes": "হয়েছে hoyeche = has happened."
+    },
+    {
+      "Script": "এই রঙটা খুব সুন্দর",
+      "Sound": "ei rong-ta khub shundor",
+      "Meaning": "This colour is really pretty",
+      "Example": "",
+      "Notes": "রঙ + টা = rong-ta."
+    },
+    {
+      "Script": "লঙ্কা ছাড়া দাও",
+      "Sound": "lonka chara dao",
+      "Meaning": "(Give it) without chilli, please",
+      "Example": "",
+      "Notes": "ছাড়া chara = without."
+    },
+    {
+      "Script": "আমি পার্কে যাচ্ছি",
+      "Sound": "ami parke jacchi",
+      "Meaning": "I'm going to the park",
+      "Example": "",
+      "Notes": "পার্ক + ে = to the park."
+    },
+    {
+      "Script": "অঙ্কটা খুব শক্ত",
+      "Sound": "onko-ta khub shokto",
+      "Meaning": "The maths is really hard",
+      "Example": "",
+      "Notes": "শক্ত shokto = hard (lesson 13)."
+    },
+    {
+      "Script": "কাল পর্যন্ত থাকব",
+      "Sound": "kal porjonto thakbo",
+      "Meaning": "I'll stay until tomorrow",
+      "Example": "",
+      "Notes": "থাকব thakbo = I'll stay."
+    }
+  ]
+}

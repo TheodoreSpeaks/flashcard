@@ -1,0 +1,149 @@
+{
+  "title": "Tricky conjuncts: জ্ঞ, ব-ফলা, ম-ফলা, প্ত, ক্স",
+  "focus": "New: জ্ঞ ্ব ্ম প্ত ক্স",
+  "body": "# Lesson 20: Tricky conjuncts: জ্ঞ, ব-ফলা, ম-ফলা, প্ত, ক্স\n\nThese don't sound like their parts. **জ্ঞ** (j + ñ) is said **gg** or **gy**. A **ব-ফলা** or **ম-ফলা** in the middle of a word usually just **doubles** the letter it hangs from: বিশ্বাস = bish**sh**ash, আত্মীয় = a**tt**iyo.\n\n| Script | Sound | Note |\n|---|---|---|\n| জ্ঞ | ggo / gyo | Looks like জ hugging a ঞ; never said j-n. |\n| ্ব | ব-ফলা: doubles the letter | A small triangle-ish ব under a letter: বিশ্বাস = bishshash. |\n| ্ম | ম-ফলা: doubles (sometimes m) | A small ম tail: আত্মীয় = attiyo, but জন্মদিন = jonmodin. |\n| প্ত | pto (pt) | প with a small ত: সপ্তাহ. |\n| ক্স | kso (ks) | ক + স: বাক্স. |\n\n## How they combine\n\n**বিজ্ঞান** = বি + জ্ঞ + া + ন: bi-**gg**-an. **বিশ্বাস**: শ + ব-ফলা = **shsh**. **আত্মীয়**: ত + ম-ফলা = **tt**. After ন, ম-ফলা keeps its m: **জন্মদিন** = jon-**m**o-din.\n\n## Read these\n\nCover the right side, read the script aloud, then check.\n\n- জ্ঞান → gyan: knowledge\n- বিজ্ঞান → biggan: science\n- বিশ্বাস → bishshash: trust, belief\n- বিশ্ব → bishsho: world\n- আত্মীয় → attiyo: relative\n- জন্মদিন → jonmodin: birthday\n- সপ্তাহ → shoptaho: week\n- বাক্স → baksho: box\n\n## Then: sentences\n\nOnce these words are learned, part 2 unlocks: sentences you already know by ear from the speaking pack, now in script. Read each one aloud before flipping.\n",
+  "cards": [
+    {
+      "Script": "জ্ঞ",
+      "Sound": "ggo / gyo",
+      "Meaning": "conjunct j + ñ (জ্ + ঞ), said gg / gy",
+      "Example": "জ্ঞান gyan: knowledge",
+      "Notes": "Spelled j-ñ, never said that way. Word-initially gy, in the middle gg."
+    },
+    {
+      "Script": "শ্ব",
+      "Sound": "shsho (ব-ফলা doubles)",
+      "Meaning": "ব-ফলা: a small ব under a letter",
+      "Example": "বিশ্বাস bishshash: trust",
+      "Notes": "In the middle of a word ব-ফলা is silent and doubles the letter above: শ্ব = shsh."
+    },
+    {
+      "Script": "ত্ম",
+      "Sound": "tto, ম-ফলা doubles",
+      "Meaning": "ম-ফলা: a small ম under a letter",
+      "Example": "আত্মীয় attiyo: relative",
+      "Notes": "Usually doubles the letter above (ত্ম = tt); after ন / গ it keeps the m: জন্ম jonmo."
+    },
+    {
+      "Script": "প্ত",
+      "Sound": "pto (pt)",
+      "Meaning": "conjunct p + soft t (প্ + ত)",
+      "Example": "সপ্তাহ shoptaho: week",
+      "Notes": "প with a small ত beside it."
+    },
+    {
+      "Script": "ক্স",
+      "Sound": "kso (ks)",
+      "Meaning": "conjunct k + s (ক্ + স)",
+      "Example": "বাক্স baksho: box",
+      "Notes": "ক squashed against স."
+    },
+    {
+      "Script": "জ্ঞান",
+      "Sound": "gyan",
+      "Meaning": "knowledge; consciousness",
+      "Example": "জ্ঞান হারানো gyan harano: to faint",
+      "Notes": "জ্ঞ gy + া aa + ন n."
+    },
+    {
+      "Script": "বিজ্ঞান",
+      "Sound": "biggan",
+      "Meaning": "science",
+      "Example": "বিজ্ঞানের ক্লাস bigganer klash: science class",
+      "Notes": "বি bi + জ্ঞ gg + া aa + ন n."
+    },
+    {
+      "Script": "বিশ্বাস",
+      "Sound": "bishshash",
+      "Meaning": "trust, belief",
+      "Example": "বিশ্বাস করো? bishshash koro?: do you believe it?",
+      "Notes": "বি bi + শ্ব shsh + া aa + স sh."
+    },
+    {
+      "Script": "বিশ্ব",
+      "Sound": "bishsho",
+      "Meaning": "the world",
+      "Example": "বিশ্বকাপ bishshokap: World Cup",
+      "Notes": "বি bi + শ্ব shsh: final o spoken."
+    },
+    {
+      "Script": "আত্মীয়",
+      "Sound": "attiyo",
+      "Meaning": "relative (family)",
+      "Example": "আত্মীয়রা attiyora: the relatives",
+      "Notes": "আ a + ত্ম tt + ী i + য় yo."
+    },
+    {
+      "Script": "জন্মদিন",
+      "Sound": "jonmodin",
+      "Meaning": "birthday",
+      "Example": "তোমার জন্মদিন কবে? tomar jonmodin kobe?: when's your birthday?",
+      "Notes": "জ j + ন্ম nm + দ d + ি i + ন n. ম-ফলা after ন keeps the m."
+    },
+    {
+      "Script": "সপ্তাহ",
+      "Sound": "shoptaho",
+      "Meaning": "week",
+      "Example": "এই সপ্তাহে ei shoptahe: this week",
+      "Notes": "স sh + প্ত pt + া aa + হ h."
+    },
+    {
+      "Script": "বাক্স",
+      "Sound": "baksho",
+      "Meaning": "box",
+      "Example": "বাক্সটা baksho-ta: the box",
+      "Notes": "বা ba + ক্স ks: final o spoken."
+    }
+  ],
+  "sentences": [
+    {
+      "Script": "শুভ জন্মদিন!",
+      "Sound": "shubho jonmodin!",
+      "Meaning": "Happy birthday!",
+      "Example": "",
+      "Notes": "শুভ shubho = auspicious, happy."
+    },
+    {
+      "Script": "আমি তোমাকে বিশ্বাস করি",
+      "Sound": "ami tomake bishshash kori",
+      "Meaning": "I trust you",
+      "Example": "",
+      "Notes": "bishshash kora = to trust, believe."
+    },
+    {
+      "Script": "বিশ্বাস হচ্ছে না!",
+      "Sound": "bishshash hocche na!",
+      "Meaning": "I can't believe it!",
+      "Example": "",
+      "Notes": "lit. 'belief isn't happening'."
+    },
+    {
+      "Script": "এক সপ্তাহ পরে দেখা হবে",
+      "Sound": "ek shoptaho pore dekha hobe",
+      "Meaning": "See you in a week",
+      "Example": "",
+      "Notes": "পরে pore = after."
+    },
+    {
+      "Script": "আজ অনেক আত্মীয় আসবে",
+      "Sound": "aj onek attiyo ashbe",
+      "Meaning": "Lots of relatives are coming today",
+      "Example": "",
+      "Notes": "অনেক onek = many."
+    },
+    {
+      "Script": "বাক্সটা কোথায় রাখব?",
+      "Sound": "baksho-ta kothay rakhbo?",
+      "Meaning": "Where should I put the box?",
+      "Example": "",
+      "Notes": "রাখব rakhbo = I'll put."
+    },
+    {
+      "Script": "ও বিজ্ঞান পড়ে",
+      "Sound": "o biggan pore",
+      "Meaning": "He/she studies science",
+      "Example": "",
+      "Notes": "পড়ে pore = studies, reads."
+    }
+  ]
+}

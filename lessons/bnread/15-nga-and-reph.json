@@ -1,14 +1,14 @@
 {
   "title": "ঙ and the reph র্",
   "focus": "New: ঙ ঙ্গ ঙ্ক র্ (reph)",
-  "body": "# Lesson 15: ঙ and the reph র্\n\nঙ is the ng sound, the one in **বাঙালি**. The reph is how র is written when it comes right before another consonant: it shrinks into a little hook sitting **on top** of the next letter, but you say the r **first**.\n\n| Script | Sound | Note |\n|---|---|---|\n| ঙ | ng | Like a ড with a little tail loop; never starts a word. |\n| ঙ্গ | ngg (ng) | ঙ with a গ hung below it; in সঙ্গে, বাঙালির, পশ্চিমবঙ্গ. |\n| ঙ্ক | nk | ঙ with a ক below it: লঙ্কা, অঙ্ক. |\n| র্ | r (reph) | Hook on top of the next letter: দর্জি = দ + র্ + জি. Said before that letter. |\n\n## How they combine\n\nব + া + ঙ + া + ল + ি = **bangali**. Reph: in **দর্জি** the hook sits on জ, so read d-o-**r**-j-i. In **কার্ড** it sits on ড: k-a-**r**-d. The reph always sits on top of the letter it comes before, and any vowel sign belongs to that letter, not the reph.\n\n## Read these\n\nCover the right side, read the script aloud, then check.\n\n- বাঙালি → bangali: Bengali (person)\n- রঙ → rong: colour\n- লঙ্কা → lonka: chilli\n- দর্জি → dorji: tailor\n- সর্দি → shordi: a cold\n- পার্ক → park: park\n- পর্যন্ত → porjonto: until\n\n## Then: sentences\n\nOnce these words are learned, part 2 unlocks: sentences you already know by ear from the speaking pack, now in script. Read each one aloud before flipping.\n",
+  "body": "# Lesson 15: ঙ and the reph র্\n\nঙ is the ng sound, the one in **বাঙালি**. You already know ং (lesson 9) for ng, and they sound the same. The difference: ং is a mark that sits at the end of a syllable and can't take a vowel sign. When a vowel comes right after the ng, you need the full letter ঙ: **বাংলা** (bang-la) but **বাঙালি** (ba-nga-li). At the end of a word you'll see both: **রং** and **রঙ** are both fine spellings of rong. The reph is how র is written when it comes right before another consonant: it shrinks into a little hook sitting **on top** of the next letter, but you say the r **first**.\n\n| Script | Sound | Note |\n|---|---|---|\n| ঙ | ng | Like a ড with a little tail loop; never starts a word. |\n| ঙ্গ | ngg (ng) | ঙ with a গ hung below it; in সঙ্গে, বাঙালির, পশ্চিমবঙ্গ. |\n| ঙ্ক | nk | ঙ with a ক below it: লঙ্কা, অঙ্ক. |\n| র্ | r (reph) | Hook on top of the next letter: দর্জি = দ + র্ + জি. Said before that letter. |\n\n## How they combine\n\nব + া + ঙ + া + ল + ি = **bangali**. Reph: in **দর্জি** the hook sits on জ, so read d-o-**r**-j-i. In **কার্ড** it sits on ড: k-a-**r**-d. The reph always sits on top of the letter it comes before, and any vowel sign belongs to that letter, not the reph.\n\n## Read these\n\nCover the right side, read the script aloud, then check.\n\n- বাঙালি → bangali: Bengali (person)\n- রঙ → rong: colour\n- লঙ্কা → lonka: chilli\n- দর্জি → dorji: tailor\n- সর্দি → shordi: a cold\n- পার্ক → park: park\n- পর্যন্ত → porjonto: until\n\n## Then: sentences\n\nOnce these words are learned, part 2 unlocks: sentences you already know by ear from the speaking pack, now in script. Read each one aloud before flipping.\n",
   "cards": [
     {
       "Script": "ঙ",
       "Sound": "ng",
       "Meaning": "consonant ng (nasal, never at a word start)",
       "Example": "রঙ rong: colour",
-      "Notes": "Lookalike: ড (d) has no loop at the right; ঙ curls back into a little tail."
+      "Notes": "Same sound as ং (lesson 9), but ং can't carry a vowel sign, so ng + vowel needs ঙ: বাংলা but বাঙালি. Lookalike: ড has no tail loop."
     },
     {
       "Script": "ঙ্গ",
@@ -43,7 +43,7 @@
       "Sound": "rong",
       "Meaning": "colour",
       "Example": "কী রঙ? ki rong?: what colour?",
-      "Notes": "র r + ঙ ng: final o silent."
+      "Notes": "র r + ঙ ng. Also spelled রং: same word."
     },
     {
       "Script": "সঙ্গে",

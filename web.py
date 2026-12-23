@@ -53,7 +53,7 @@ def review(name: str) -> dict:
         row = db.execute("select c.ord, n.flds from cards c join notes n on n.id = c.nid where c.id = ?",
                          (cid,)).fetchone()
         cards.append({"id": cid, "values": fc.note_fields(meta, row["flds"]), **fc.card_sides(meta, row["ord"])})
-    return {"name": name, "cards": cards,
+    return {"name": name, "cards": cards, "audio": "audio" in meta,
             "due": q["due"], "new": q["new"], "waiting": q["waiting"], "new_per_day": meta["new_per_day"]}
 
 
@@ -138,6 +138,16 @@ class Handler(BaseHTTPRequestHandler):
         self.json(404, {"error": f"no route {self.command} {path}"})
 
     def do_GET(self) -> None:
+        m = re.fullmatch(r"/audio/([\w-]+)/(\d+)", self.path.split("?")[0])
+        if m:
+            try:
+                db = fc.open_pack(m[1])
+                return self.send(200, fc.audio_file(db, fc.read_meta(db), int(m[2])).read_bytes(), "audio/wav")
+            except SystemExit as e:
+                return self.json(400, {"error": str(e)})
+            except Exception:
+                traceback.print_exc()
+                return self.json(500, {"error": traceback.format_exc()})
         if not self.path.startswith("/api/"):
             return self.send(200, PAGE.read_bytes(), "text/html; charset=utf-8")
         self.route(GET_ROUTES)

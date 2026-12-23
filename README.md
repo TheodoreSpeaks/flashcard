@@ -33,7 +33,7 @@ fc help              # everything else
 
 | pack | what |
 |---|---|
-| `bengali` | spoken Kolkata Bengali, romanized, informal (tumi) |
+| `bengali` | spoken Kolkata Bengali, romanized, informal (tumi). Cards speak the Bengali (macOS Piya voice); from lesson 13 each note also gets a listening card (hear it, say what it means) |
 | `chinese` | HSK 1–3 in frequency order. Each word has a reading card (characters → pinyin/meaning) and a writing card (pinyin/meaning → write it on paper); untick words you can already read |
 | `zhvocab` | adult Mandarin vocab (English → Chinese) |
 | `bnread` | reading Bengali script, a few letters at a time, then words |
@@ -45,3 +45,5 @@ fc help              # everything else
 - `lessons/<name>/NN-slug.json`: lessons with `title`, `focus`, `body` (markdown) and `cards`. An optional `sentences` list is part 2: those cards unlock once the lesson's words (`cards`) are 80% learned, at the same point as the next lesson, so sentences only use words you already know.
 
 A pack can define `reverse` (`front`, `back`, `prompt`) to give every word a second card. The two cards never come up on the same day, and only the main card counts toward unlocking lessons. After adding `reverse` to `packs/<pack>.json`, run `fc sync <pack>` to create the missing cards.
+
+A pack can define `audio` (`field`, `voice`): that field is spoken by a macOS `say` voice (bengali uses Piya), played when you flip a card and replayed with `r`. Audio is made on first play and cached in `media/<pack>/`, so it works offline. Add `"listen": true` to `reverse` to make the second card a listening card: you hear the audio field with no text and recall the meaning. `reverse.from_unit` gives reverse cards only to notes from that lesson on (bengali: lesson 13).

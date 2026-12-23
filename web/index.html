@@ -55,6 +55,8 @@ details summary { cursor: pointer; color: var(--muted); font-size: 14px; margin-
 .rate b { font-size: 18px; } .rate span { font-size: 12px; color: var(--muted); }
 .rate button.r1, .rate button.r2 { border-color: color-mix(in srgb, var(--bad) 45%, var(--line)); }
 .rate button.r4, .rate button.r5 { border-color: color-mix(in srgb, var(--good) 45%, var(--line)); }
+.speak { font-size: 46px; width: 110px; height: 110px; border-radius: 99px; padding: 0; margin: 10px auto 0; display: block; }
+.say { font-size: 15px; padding: 2px 10px; margin-left: 8px; vertical-align: middle; }
 .flip { width: 100%; margin-top: 18px; padding: 14px; }
 .toast { height: 24px; text-align: center; margin-top: 10px; font-size: 14px; font-weight: 600; }
 .kbd { font: 12px ui-monospace, monospace; border: 1px solid var(--line); border-radius: 5px; padding: 0 5px; color: var(--muted); }
@@ -184,18 +186,34 @@ function reviewPack(name, multi) {
     const queue = data.cards.slice();
     let card, flipped, shown, answered = 0, missed = 0, toast = "";
     const field = (f, cls) => card.values[f] ? `<div class="${cls}">${esc(card.values[f])}</div>` : "";
+    // packs with 'audio' speak a field: listening cards play it as the front, other cards once flipped
+    let audio = null;
+    const play = () => {
+      if (!data.audio || !(card.listen || flipped)) return;
+      if (!audio || audio.dataset.card !== String(card.id)) {
+        audio = new Audio(`/audio/${name}/${card.id}`);
+        audio.dataset.card = String(card.id);
+        audio.onerror = () => fetch(audio.src).then(r => r.json()).then(d => showError(new Error(d.error)));
+      }
+      audio.currentTime = 0;
+      audio.play();
+    };
+    window.play = play;
     function next() {
       if (!queue.length) { onKey = null; return resolve({name, answered, missed}); }
-      card = queue.shift(); flipped = false; shown = Date.now(); draw();
+      card = queue.shift(); flipped = false; shown = Date.now(); draw(); if (card.listen) play();
     }
     function draw() {
       const front0 = card.values[card.front[0]];
+      const say = data.audio && (card.listen || flipped) ? `<button class="say" onclick="play()" title="replay (r)">🔊</button>` : "";
       app.innerHTML = `
         <div class="topbar"><a href="#/">← home</a><span>${esc(name)}${multi ? "" : ""} · ${queue.length + 1} left</span></div>
         <div class="card">
           ${card.prompt ? `<div class="prompt">${esc(card.prompt)}</div>` : ""}
-          <div class="front ${front0.length > 28 ? "long" : ""}">${esc(front0)}</div>
-          ${card.front.slice(1).map(f => field(f, "front2")).join("")}
+          ${card.listen
+            ? (flipped ? `<div class="faint small">${say} <span class="kbd">r</span> replay</div>` : `<button class="speak" onclick="play()" title="replay (r)">🔊</button><div class="faint small" style="margin-top:10px"><span class="kbd">r</span> replay</div>`)
+            : `<div class="front ${front0.length > 28 ? "long" : ""}">${esc(front0)}${flipped ? say : ""}</div>
+               ${card.front.slice(1).map(f => field(f, "front2")).join("")}`}
           ${flipped ? `<div class="back">${card.back.map((f, i) => field(f, i === 0 ? "b0" : i === 1 ? "b1" : "bn")).join("")}</div>` : ""}
         </div>
         ${flipped
@@ -204,7 +222,7 @@ function reviewPack(name, multi) {
           : `<button class="primary flip" onclick="flip()">Show answer <span class="kbd" style="color:inherit;border-color:rgba(255,255,255,.4)">space</span></button>`}
         <div class="toast">${toast}</div>`;
     }
-    window.flip = () => { flipped = true; toast = ""; draw(); };
+    window.flip = () => { flipped = true; toast = ""; draw(); if (!card.listen) play(); };
     window.rate = async q => {
       if (!flipped) return;
       flipped = null;
@@ -218,6 +236,7 @@ function reviewPack(name, multi) {
     };
     onKey = e => {
       if (e.key === "Escape") { location.hash = "#/"; return; }
+      if (e.key === "r" && flipped !== null) { play(); return; }
       if (flipped === false && (e.key === " " || e.key === "Enter")) { e.preventDefault(); flip(); }
       else if (flipped && /^[1-5]$/.test(e.key)) rate(Number(e.key));
     };

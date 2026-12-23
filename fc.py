@@ -37,6 +37,7 @@ import readline  # noqa: F401  (line editing for input())
 ROOT = Path(__file__).resolve().parent
 PACKS_DIR = ROOT / "packs"
 LESSONS_DIR = ROOT / "lessons"
+MEDIA_DIR = ROOT / "media"  # cached text-to-speech audio, one folder per pack
 COMMANDS = {"install", "uninstall", "sync", "new", "edit", "lesson", "unlock", "import", "cards", "add", "stats", "list", "help"}
 DAY_ROLLOVER_HOURS = 4  # like Anki: a "day" starts at 4am
 REQUEUE_GAP = 5  # failed cards come back this many cards later
@@ -46,6 +47,7 @@ MASTERY_IVL = 7  # a card counts as mastered at this interval (days): right afte
 UNIT_RATIO = 0.8  # share of a lesson's cards that must be learned (to unlock the next) or mastered (✓)
 PARTS = ("cards", "sentences")  # a lesson's words, then (optionally) sentences built from them
 SENTENCE_TAG = "sentences"
+REVERSE_KEYS = {"front", "back", "prompt", "listen", "from_unit"}
 MAX_OPEN_UNITS = 2  # unmastered lessons allowed open at once, so new material can't race ahead
 
 BOLD, DIM, RESET = "\033[1m", "\033[2m", "\033[0m"
@@ -157,8 +159,9 @@ def open_pack(name: str) -> sqlite3.Connection:
 def validate_meta(meta: dict) -> None:
     expected = {"name", "fields", "front", "back", "new_per_day", "guide", "unlocked_through", "opened",
                 "sentences_opened"}
-    if set(meta) - {"reverse"} != expected:
-        raise SystemExit(f"pack metadata keys must be {sorted(expected)} (plus optional 'reverse'), got {sorted(meta)}")
+    if set(meta) - {"reverse", "audio"} != expected:
+        raise SystemExit(f"pack metadata keys must be {sorted(expected)} (plus optional 'reverse', 'audio'), "
+                         f"got {sorted(meta)}")
     fields = meta["fields"]
     if len(fields) < 2 or len(set(fields)) != len(fields):
         raise SystemExit("'fields' needs at least 2 unique names")
@@ -168,13 +171,23 @@ def validate_meta(meta: dict) -> None:
         unknown = set(meta[side]) - set(fields)
         if unknown:
             raise SystemExit(f"'{side}' references unknown fields: {sorted(unknown)}")
+    if "audio" in meta:
+        audio = meta["audio"]
+        if not isinstance(audio, dict) or set(audio) != {"field", "voice"} or audio["field"] not in fields:
+            raise SystemExit(f"'audio' must be {{'field': <a pack field>, 'voice': <macOS say voice>}}, got {audio}")
     if "reverse" in meta:
         rev = meta["reverse"]
-        if not isinstance(rev, dict) or set(rev) != {"front", "back", "prompt"}:
-            raise SystemExit("'reverse' must have exactly 'front', 'back' and 'prompt'")
+        if not isinstance(rev, dict) or not {"front", "back", "prompt"} <= set(rev) <= REVERSE_KEYS:
+            raise SystemExit(f"'reverse' needs 'front', 'back' and 'prompt' (optional 'listen', 'from_unit'), got {rev}")
         for side in ("front", "back"):
             if not rev[side] or set(rev[side]) - set(fields):
                 raise SystemExit(f"'reverse.{side}' must list known fields, got {rev[side]}")
+        if "listen" in rev and (rev["listen"] is not True or "audio" not in meta
+                                or rev["front"] != [meta["audio"]["field"]]):
+            raise SystemExit("'reverse.listen' must be true, needs 'audio', and 'reverse.front' must be "
+                             "[the audio field]: the front is heard, not shown")
+        if "from_unit" in rev and (not isinstance(rev["from_unit"], int) or rev["from_unit"] < 1):
+            raise SystemExit("'reverse.from_unit' must be a lesson number ≥ 1")
     if set(meta["guide"]) != {"instructions", "level"}:
         raise SystemExit("'guide' must have exactly 'instructions' and 'level'")
     if not isinstance(meta["unlocked_through"], int) or meta["unlocked_through"] < 1:
@@ -199,6 +212,7 @@ def read_meta(db: sqlite3.Connection) -> dict:
         "opened": deck["opened"],
         "sentences_opened": deck["sentences_opened"],
         **({"reverse": model["reverse"]} if "reverse" in model else {}),
+        **({"audio": model["audio"]} if "audio" in model else {}),
         "_mid": model["id"],
         "_did": deck["id"],
     }
@@ -214,6 +228,7 @@ def write_meta(db: sqlite3.Connection, meta: dict, mid: int, did: int) -> None:
         "front": meta["front"],
         "back": meta["back"],
         **({"reverse": meta["reverse"]} if "reverse" in meta else {}),
+        **({"audio": meta["audio"]} if "audio" in meta else {}),
     }
     deck = {
         "id": did,
@@ -318,16 +333,48 @@ def validate_card(meta: dict, card: dict, where: str) -> None:
 
 
 def card_ords(meta: dict) -> list[int]:
-    """Cards per note: ord 0 shows front -> back; ord 1 (packs with 'reverse') the reverse sides."""
+    """Cards a pack defines: ord 0 shows front -> back; ord 1 (packs with 'reverse') the reverse sides."""
     return [0, 1] if "reverse" in meta else [0]
+
+
+def note_ords(meta: dict, tags: str) -> list[int]:
+    """Cards one note gets: 'reverse.from_unit' limits reverse cards to lessons from that one on."""
+    first = meta.get("reverse", {}).get("from_unit")
+    if first is None:
+        return card_ords(meta)
+    unit = unit_of(tags)
+    return [0, 1] if unit is not None and unit >= first else [0]
 
 
 def card_sides(meta: dict, ord_: int) -> dict:
     if ord_ == 0:
-        return {"front": meta["front"], "back": meta["back"], "prompt": ""}
+        return {"front": meta["front"], "back": meta["back"], "prompt": "", "listen": False}
     if ord_ == 1 and "reverse" in meta:
-        return meta["reverse"]
+        rev = meta["reverse"]
+        return {"front": rev["front"], "back": rev["back"], "prompt": rev["prompt"], "listen": rev.get("listen", False)}
     raise SystemExit(f"card ord {ord_} isn't defined for pack '{meta['name']}'")
+
+
+def audio_file(db: sqlite3.Connection, meta: dict, card_id: int) -> Path:
+    """The card's audio field spoken by the pack's macOS voice, as a cached WAV."""
+    if "audio" not in meta:
+        raise SystemExit(f"pack '{meta['name']}' has no 'audio' defined")
+    row = db.execute("select n.flds from cards c join notes n on n.id = c.nid where c.id = ?", (card_id,)).fetchone()
+    if row is None:
+        raise SystemExit(f"no card {card_id}")
+    text = note_fields(meta, row["flds"])[meta["audio"]["field"]].strip()
+    if not text:
+        raise SystemExit(f"card {card_id} has an empty '{meta['audio']['field']}' field to speak")
+    voice = meta["audio"]["voice"]
+    digest = hashlib.sha1((voice + "\x1f" + text).encode()).hexdigest()
+    path = MEDIA_DIR / meta["name"] / f"{digest}.wav"
+    if not path.exists():
+        path.parent.mkdir(parents=True, exist_ok=True)
+        tmp = path.with_suffix(f".{secrets.token_hex(4)}.tmp.wav")
+        subprocess.run(["say", "-v", voice, "--file-format=WAVE", "--data-format=LEI16@22050", "-o", str(tmp), text],
+                       check=True)
+        os.replace(tmp, path)
+    return path
 
 
 def next_new_position(db: sqlite3.Connection) -> int:
@@ -353,7 +400,8 @@ def add_reverse_cards(db: sqlite3.Connection, meta: dict) -> int:
     if "reverse" not in meta:
         raise SystemExit(f"pack '{meta['name']}' has no 'reverse' cards defined")
     nids = [r["id"] for r in db.execute(
-        "select id from notes where id not in (select nid from cards where ord = 1) order by id")]
+        "select id, tags from notes where id not in (select nid from cards where ord = 1) order by id")
+        if 1 in note_ords(meta, r["tags"])]
     position = next_new_position(db)
     for i, nid in enumerate(nids):
         insert_card(db, meta, nid, 1, known=False, position=position + i)
@@ -381,7 +429,7 @@ def add_note(db: sqlite3.Connection, meta: dict, values: dict, tags: list[str], 
     )
     # sibling cards share a queue position; review_queue keeps them on different days
     position = next_new_position(db)
-    for ord_ in card_ords(meta):
+    for ord_ in note_ords(meta, f" {' '.join(tags)} "):
         insert_card(db, meta, nid, ord_, known, position)
     return True
 
@@ -1019,6 +1067,11 @@ def cmd_sync(name: str, args: list[str]) -> None:
         if definition.get("reverse") != meta.get("reverse"):
             meta["reverse"] = definition["reverse"]
             notes_msg += "; reverse cards updated"
+        if "audio" in meta and "audio" not in definition:
+            raise SystemExit(f"{shared} dropped 'audio'; turning audio off isn't supported")
+        if definition.get("audio") != meta.get("audio"):
+            meta["audio"] = definition["audio"]
+            notes_msg += "; audio updated"
         save_meta(db, meta)
         if "reverse" in meta:
             added = add_reverse_cards(db, meta)

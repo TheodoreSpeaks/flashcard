@@ -21,5 +21,23 @@
   },
   "unlocked_through": 1,
   "opened": [],
-  "sentences_opened": []
+  "sentences_opened": [],
+  "audio": {
+    "field": "Bengali",
+    "voice": "Piya"
+  },
+  "reverse": {
+    "front": [
+      "Bengali"
+    ],
+    "back": [
+      "English",
+      "Romanization",
+      "Bengali",
+      "Notes"
+    ],
+    "prompt": "listen: what does it mean?",
+    "listen": true,
+    "from_unit": 13
+  }
 }

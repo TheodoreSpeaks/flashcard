@@ -2,4 +2,3 @@
 packs/*.anki2
 __pycache__/
 backups/
-media/

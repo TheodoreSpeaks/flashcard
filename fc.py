@@ -37,7 +37,6 @@ import readline  # noqa: F401  (line editing for input())
 ROOT = Path(__file__).resolve().parent
 PACKS_DIR = ROOT / "packs"
 LESSONS_DIR = ROOT / "lessons"
-MEDIA_DIR = ROOT / "media"  # cached text-to-speech audio, one folder per pack
 COMMANDS = {"install", "uninstall", "sync", "new", "edit", "lesson", "unlock", "import", "cards", "add", "stats", "list", "help"}
 DAY_ROLLOVER_HOURS = 4  # like Anki: a "day" starts at 4am
 REQUEUE_GAP = 5  # failed cards come back this many cards later
@@ -360,8 +359,8 @@ def card_sides(meta: dict, ord_: int) -> dict:
     raise SystemExit(f"card ord {ord_} isn't defined for pack '{meta['name']}'")
 
 
-def audio_file(db: sqlite3.Connection, meta: dict, card_id: int) -> Path:
-    """The card's audio field spoken by the pack's voice, made on first use and cached in media/<pack>/."""
+def card_audio(db: sqlite3.Connection, meta: dict, card_id: int) -> tuple[bytes, str]:
+    """The card's audio field spoken by the pack's voice, made fresh each time: (bytes, file extension)."""
     if "audio" not in meta:
         raise SystemExit(f"pack '{meta['name']}' has no 'audio' defined")
     row = db.execute("select n.flds from cards c join notes n on n.id = c.nid where c.id = ?", (card_id,)).fetchone()
@@ -372,23 +371,19 @@ def audio_file(db: sqlite3.Connection, meta: dict, card_id: int) -> Path:
         raise SystemExit(f"card {card_id} has an empty '{meta['audio']['field']}' field to speak")
     engine, voice = meta["audio"]["engine"], meta["audio"]["voice"]
     ext = TTS_ENGINES[engine]
-    digest = hashlib.sha1("\x1f".join((engine, voice, text)).encode()).hexdigest()
-    path = MEDIA_DIR / meta["name"] / f"{digest}.{ext}"
-    if not path.exists():
-        path.parent.mkdir(parents=True, exist_ok=True)
-        tmp = path.with_suffix(f".{secrets.token_hex(4)}.tmp.{ext}")
+    with tempfile.TemporaryDirectory() as tmp:
+        out = Path(tmp) / f"audio.{ext}"
         if engine == "say":
-            cmd = ["say", "-v", voice, "--file-format=WAVE", "--data-format=LEI16@22050", "-o", str(tmp), text]
+            cmd = ["say", "-v", voice, "--file-format=WAVE", "--data-format=LEI16@22050", "-o", str(out), text]
         else:
-            cmd = ["uvx", EDGE_TTS, "--voice", voice, "--text", text, "--write-media", str(tmp)]
+            cmd = ["uvx", EDGE_TTS, "--voice", voice, "--text", text, "--write-media", str(out)]
         try:
             subprocess.run(cmd, check=True, capture_output=True, text=True)
         except FileNotFoundError:
             raise SystemExit(f"'{cmd[0]}' isn't installed; it's needed to make {engine} audio")
         except subprocess.CalledProcessError as e:
             raise SystemExit(f"{engine} failed to speak {text!r} (exit {e.returncode}): {e.stderr.strip()}")
-        os.replace(tmp, path)
-    return path
+        return out.read_bytes(), ext
 
 
 def next_new_position(db: sqlite3.Connection) -> int:

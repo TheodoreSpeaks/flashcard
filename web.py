@@ -142,7 +142,8 @@ class Handler(BaseHTTPRequestHandler):
         if m:
             try:
                 db = fc.open_pack(m[1])
-                return self.send(200, fc.audio_file(db, fc.read_meta(db), int(m[2])).read_bytes(), "audio/wav")
+                path = fc.audio_file(db, fc.read_meta(db), int(m[2]))
+                return self.send(200, path.read_bytes(), {".wav": "audio/wav", ".mp3": "audio/mpeg"}[path.suffix])
             except SystemExit as e:
                 return self.json(400, {"error": str(e)})
             except Exception:

@@ -23,8 +23,9 @@
   "opened": [],
   "sentences_opened": [],
   "audio": {
+    "engine": "edge-tts",
     "field": "Bengali",
-    "voice": "Piya"
+    "voice": "bn-IN-TanishaaNeural"
   },
   "reverse": {
     "front": [

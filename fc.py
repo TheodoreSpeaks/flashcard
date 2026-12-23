@@ -48,7 +48,10 @@ UNIT_RATIO = 0.8  # share of a lesson's cards that must be learned (to unlock th
 PARTS = ("cards", "sentences")  # a lesson's words, then (optionally) sentences built from them
 SENTENCE_TAG = "sentences"
 REVERSE_KEYS = {"front", "back", "prompt", "listen", "from_unit"}
-MAX_OPEN_UNITS = 2  # unmastered lessons allowed open at once, so new material can't race ahead
+MAX_OPEN_UNITS = 2
+# text-to-speech: macOS `say` (offline), or Microsoft's neural voices via edge-tts (online, run with uvx)
+TTS_ENGINES = {"say": "wav", "edge-tts": "mp3"}
+EDGE_TTS = "edge-tts==7.4.2"  # unmastered lessons allowed open at once, so new material can't race ahead
 
 BOLD, DIM, RESET = "\033[1m", "\033[2m", "\033[0m"
 GREEN, YELLOW, RED, CYAN = "\033[32m", "\033[33m", "\033[31m", "\033[36m"
@@ -173,8 +176,10 @@ def validate_meta(meta: dict) -> None:
             raise SystemExit(f"'{side}' references unknown fields: {sorted(unknown)}")
     if "audio" in meta:
         audio = meta["audio"]
-        if not isinstance(audio, dict) or set(audio) != {"field", "voice"} or audio["field"] not in fields:
-            raise SystemExit(f"'audio' must be {{'field': <a pack field>, 'voice': <macOS say voice>}}, got {audio}")
+        if (not isinstance(audio, dict) or set(audio) != {"engine", "field", "voice"} or audio["field"] not in fields
+                or audio["engine"] not in TTS_ENGINES):
+            raise SystemExit(f"'audio' must be {{'engine': one of {sorted(TTS_ENGINES)}, 'field': <a pack field>, "
+                             f"'voice': <that engine's voice>}}, got {audio}")
     if "reverse" in meta:
         rev = meta["reverse"]
         if not isinstance(rev, dict) or not {"front", "back", "prompt"} <= set(rev) <= REVERSE_KEYS:
@@ -356,7 +361,7 @@ def card_sides(meta: dict, ord_: int) -> dict:
 
 
 def audio_file(db: sqlite3.Connection, meta: dict, card_id: int) -> Path:
-    """The card's audio field spoken by the pack's macOS voice, as a cached WAV."""
+    """The card's audio field spoken by the pack's voice, made on first use and cached in media/<pack>/."""
     if "audio" not in meta:
         raise SystemExit(f"pack '{meta['name']}' has no 'audio' defined")
     row = db.execute("select n.flds from cards c join notes n on n.id = c.nid where c.id = ?", (card_id,)).fetchone()
@@ -365,14 +370,23 @@ def audio_file(db: sqlite3.Connection, meta: dict, card_id: int) -> Path:
     text = note_fields(meta, row["flds"])[meta["audio"]["field"]].strip()
     if not text:
         raise SystemExit(f"card {card_id} has an empty '{meta['audio']['field']}' field to speak")
-    voice = meta["audio"]["voice"]
-    digest = hashlib.sha1((voice + "\x1f" + text).encode()).hexdigest()
-    path = MEDIA_DIR / meta["name"] / f"{digest}.wav"
+    engine, voice = meta["audio"]["engine"], meta["audio"]["voice"]
+    ext = TTS_ENGINES[engine]
+    digest = hashlib.sha1("\x1f".join((engine, voice, text)).encode()).hexdigest()
+    path = MEDIA_DIR / meta["name"] / f"{digest}.{ext}"
     if not path.exists():
         path.parent.mkdir(parents=True, exist_ok=True)
-        tmp = path.with_suffix(f".{secrets.token_hex(4)}.tmp.wav")
-        subprocess.run(["say", "-v", voice, "--file-format=WAVE", "--data-format=LEI16@22050", "-o", str(tmp), text],
-                       check=True)
+        tmp = path.with_suffix(f".{secrets.token_hex(4)}.tmp.{ext}")
+        if engine == "say":
+            cmd = ["say", "-v", voice, "--file-format=WAVE", "--data-format=LEI16@22050", "-o", str(tmp), text]
+        else:
+            cmd = ["uvx", EDGE_TTS, "--voice", voice, "--text", text, "--write-media", str(tmp)]
+        try:
+            subprocess.run(cmd, check=True, capture_output=True, text=True)
+        except FileNotFoundError:
+            raise SystemExit(f"'{cmd[0]}' isn't installed; it's needed to make {engine} audio")
+        except subprocess.CalledProcessError as e:
+            raise SystemExit(f"{engine} failed to speak {text!r} (exit {e.returncode}): {e.stderr.strip()}")
         os.replace(tmp, path)
     return path
 

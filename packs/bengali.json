@@ -25,7 +25,8 @@
   "audio": {
     "engine": "edge-tts",
     "field": "Bengali",
-    "voice": "bn-IN-TanishaaNeural"
+    "voice": "bn-IN-TanishaaNeural",
+    "narrator": "en-IN-PrabhatNeural"
   },
   "reverse": {
     "front": [

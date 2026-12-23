@@ -29,6 +29,7 @@ import sys
 import tempfile
 import time
 import unicodedata
+from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta
 from pathlib import Path
 
@@ -50,7 +51,10 @@ REVERSE_KEYS = {"front", "back", "prompt", "listen", "from_unit"}
 MAX_OPEN_UNITS = 2
 # text-to-speech: macOS `say` (offline), or Microsoft's neural voices via edge-tts (online, run with uvx)
 TTS_ENGINES = {"say": "wav", "edge-tts": "mp3"}
-EDGE_TTS = "edge-tts==7.4.2"  # unmastered lessons allowed open at once, so new material can't race ahead
+EDGE_TTS = "edge-tts==7.4.2"
+AUDIO_KEYS = {"engine", "field", "voice", "narrator"}
+STORY_LINE_KEYS = {"text", "reading", "english"}  # text is spoken; reading (e.g. romanization) and english are shown
+PCM_RATE = 24000  # story episodes are assembled as 16-bit mono PCM at edge-tts's sample rate  # unmastered lessons allowed open at once, so new material can't race ahead
 
 BOLD, DIM, RESET = "\033[1m", "\033[2m", "\033[0m"
 GREEN, YELLOW, RED, CYAN = "\033[32m", "\033[33m", "\033[31m", "\033[36m"
@@ -175,10 +179,13 @@ def validate_meta(meta: dict) -> None:
             raise SystemExit(f"'{side}' references unknown fields: {sorted(unknown)}")
     if "audio" in meta:
         audio = meta["audio"]
-        if (not isinstance(audio, dict) or set(audio) != {"engine", "field", "voice"} or audio["field"] not in fields
-                or audio["engine"] not in TTS_ENGINES):
+        if (not isinstance(audio, dict) or not {"engine", "field", "voice"} <= set(audio) <= AUDIO_KEYS
+                or audio["field"] not in fields or audio["engine"] not in TTS_ENGINES):
             raise SystemExit(f"'audio' must be {{'engine': one of {sorted(TTS_ENGINES)}, 'field': <a pack field>, "
-                             f"'voice': <that engine's voice>}}, got {audio}")
+                             f"'voice': <that engine's voice>, optional 'narrator': <English voice for stories>}}, "
+                             f"got {audio}")
+        if "narrator" in audio and audio["engine"] != "edge-tts":
+            raise SystemExit("'audio.narrator' (story episodes) needs the edge-tts engine")
     if "reverse" in meta:
         rev = meta["reverse"]
         if not isinstance(rev, dict) or not {"front", "back", "prompt"} <= set(rev) <= REVERSE_KEYS:
@@ -568,19 +575,32 @@ def load_lessons(name: str, meta: dict) -> list[dict]:
         if not m:
             raise SystemExit(f"{path}: lesson files must be named NN-slug.json")
         data = json.loads(path.read_text())
-        if set(data) - {"sentences"} != {"title", "focus", "body", "cards"}:
-            raise SystemExit(f"{path}: lesson keys must be title, focus, body, cards (+ optional sentences); "
+        if set(data) - {"sentences", "story"} != {"title", "focus", "body", "cards"}:
+            raise SystemExit(f"{path}: lesson keys must be title, focus, body, cards (+ optional sentences, story); "
                              f"got {sorted(data)}")
+        if "story" in data:
+            validate_story(meta, data["story"], path.name)
         if "sentences" in data and not data["sentences"]:
             raise SystemExit(f"{path}: 'sentences' is empty; drop the key instead")
         for part in PARTS:
             for i, card in enumerate(data.get(part, []), 1):
                 validate_card(meta, card, f"{path.name} {part} {i}")
-        lessons.append({"n": int(m[1]), "path": path, "sentences": [], **data})
+        lessons.append({"n": int(m[1]), "path": path, "sentences": [], "story": None, **data})
     numbers = [lesson["n"] for lesson in lessons]
     if numbers != list(range(1, len(lessons) + 1)):
         raise SystemExit(f"lessons/{name}: lesson numbers must run 1..N with no gaps, got {numbers}")
     return lessons
+
+
+def validate_story(meta: dict, story, where: str) -> None:
+    if not isinstance(story, dict) or set(story) != {"title", "lines"} or not story["lines"]:
+        raise SystemExit(f"{where}: 'story' must be {{'title', 'lines': [...]}} with at least one line")
+    if "narrator" not in meta.get("audio", {}):
+        raise SystemExit(f"{where}: stories need 'audio' with a 'narrator' voice in the pack metadata")
+    for i, line in enumerate(story["lines"], 1):
+        if (not isinstance(line, dict) or set(line) != STORY_LINE_KEYS
+                or not all(isinstance(v, str) and v.strip() for v in line.values())):
+            raise SystemExit(f"{where} story line {i}: needs non-empty {sorted(STORY_LINE_KEYS)}, got {line}")
 
 
 def unit_progress(db: sqlite3.Connection, meta: dict, lessons: list[dict]) -> list[dict]:
@@ -591,10 +611,12 @@ def unit_progress(db: sqlite3.Connection, meta: dict, lessons: list[dict]) -> li
     lessons open. `unlocked_through` in the pack metadata unlocks lessons early.
 
     A lesson with a `sentences` part teaches its words first: the sentences unlock at the
-    same point as the next lesson (words 80% learned). Ratios count words only.
+    same point as the next lesson (words 80% learned). Ratios count words only. A `story`
+    (a listening episode) unlocks at that same point and never holds anything up.
     """
     units = [{"n": l["n"], "title": l["title"], "cards": 0, "learned": 0, "mastered": 0,
-              "sentences": len(l["sentences"]), "sentence_cards": 0} for l in lessons]
+              "sentences": len(l["sentences"]), "sentence_cards": 0,
+              "story": l["story"]["title"] if l["story"] else None} for l in lessons]
     # only the main card counts: reverse cards (e.g. handwriting) don't hold up unlocking
     for r in db.execute("select n.tags, c.ivl from cards c join notes n on n.id = c.nid where c.ord = 0"):
         n = unit_of(r["tags"])
@@ -620,6 +642,10 @@ def unit_progress(db: sqlite3.Connection, meta: dict, lessons: list[dict]) -> li
         # once opened, a dip in the words' ratio (lapses) doesn't lock the sentences again
         u["sentences_unlocked"] = bool(u["sentences"]) and u["opened"] and (
             u["sentences_opened"] or u["learned_ratio"] >= UNIT_RATIO)
+    for u, after in itertools.zip_longest(units, units[1:]):
+        # a story unlocks with the sentences (words 80% learned), and stays open once you've moved on
+        u["story_unlocked"] = bool(u["story"]) and u["opened"] and (
+            u["learned_ratio"] >= UNIT_RATIO or u["sentences_opened"] or bool(after and after["opened"]))
     frontier = 1
     while frontier < len(units):
         newest = units[frontier - 1]
@@ -762,6 +788,99 @@ def pick_lesson(units: list[dict], n: int | None) -> int:
         raise SystemExit(f"no new lesson yet: lesson {len([u for u in units if u['unlocked']]) + 1} "
                          f"unlocks when you {lock_reason(units)}")
     return ready["n"]
+
+
+def pick_story(units: list[dict], n: int) -> int:
+    """Lesson n, if its story has unlocked."""
+    if not 1 <= n <= len(units):
+        raise SystemExit(f"lesson {n} doesn't exist; pack has {len(units)} lessons")
+    u = units[n - 1]
+    if not u["story"]:
+        raise SystemExit(f"lesson {n} has no story")
+    if not u["story_unlocked"]:
+        raise SystemExit(f"lesson {n}'s story unlocks once its words are {UNIT_RATIO:.0%} learned "
+                         f"(now {u['learned_ratio']:.0%}{'' if u['opened'] else '; lesson not opened yet'})")
+    return n
+
+
+# Runs inside `uvx --with edge-tts python`: synthesizes a JSON list of {text, voice, rate, out} jobs in parallel.
+TTS_BATCH = """
+import asyncio, json, sys
+import edge_tts
+
+async def main(jobs):
+    sem = asyncio.Semaphore(8)
+    async def one(job):
+        async with sem:
+            await edge_tts.Communicate(job["text"], job["voice"], rate=job["rate"]).save(job["out"])
+    await asyncio.gather(*(one(j) for j in jobs))
+
+asyncio.run(main(json.load(sys.stdin)))
+"""
+
+
+def run(cmd: list[str], what: str, stdin: bytes | None = None) -> bytes:
+    try:
+        return subprocess.run(cmd, input=stdin, check=True, capture_output=True).stdout
+    except FileNotFoundError:
+        raise SystemExit(f"'{cmd[0]}' isn't installed; it's needed to {what}")
+    except subprocess.CalledProcessError as e:
+        raise SystemExit(f"{what} failed (exit {e.returncode}): {e.stderr.decode().strip()}")
+
+
+def story_episode(meta: dict, lesson: dict) -> dict:
+    """A lesson's story as one listening episode: the whole story slow, then line by line
+    (line, pause to think, English, line again at full speed), then the whole story at full speed.
+
+    Returns the mp3 plus timings so the page can follow along: chapters and, per spoken line,
+    its start/end in seconds.
+    """
+    story, audio = lesson["story"], meta["audio"]
+    bn, en = audio["voice"], audio["narrator"]
+    script = [("say", f"Lesson {lesson['n']} story: {story['title']}. First, the whole story, read slowly. "
+                      "Don't worry if you miss some words.", en, "+0%", None), ("pause", 1.5)]
+    chapters = [("Slow", 0)]
+    for i, line in enumerate(story["lines"]):
+        script += [("say", line["text"], bn, "-25%", ("slow", i)), ("pause", 1.2)]
+    chapters.append(("Line by line", len(script)))
+    script += [("say", "Now line by line. After each sentence, a pause: think of what it means. "
+                       "Then the English, and the sentence once more.", en, "+0%", None), ("pause", 1.5)]
+    for i, line in enumerate(story["lines"]):
+        script += [("say", line["text"], bn, "-25%", ("lines", i)), ("pause", 3),
+                   ("say", line["english"], en, "+0%", None), ("pause", 0.8),
+                   ("say", line["text"], bn, "+0%", ("lines", i)), ("pause", 1.8)]
+    chapters.append(("Normal speed", len(script)))
+    script += [("say", "Finally, the whole story at normal speed.", en, "+0%", None), ("pause", 1.5)]
+    for i, line in enumerate(story["lines"]):
+        script += [("say", line["text"], bn, "+0%", ("normal", i)), ("pause", 0.7)]
+    script += [("pause", 1), ("say", "That's the end of the story.", en, "+0%", None)]
+
+    with tempfile.TemporaryDirectory() as tmp:
+        clips = {}
+        for step in script:
+            if step[0] == "say" and step[1:4] not in clips:
+                clips[step[1:4]] = str(Path(tmp) / f"{len(clips)}.mp3")
+        jobs = [{"text": t, "voice": v, "rate": r, "out": out} for (t, v, r), out in clips.items()]
+        run(["uvx", "--with", EDGE_TTS, "python", "-c", TTS_BATCH], "make the story audio with edge-tts",
+            json.dumps(jobs).encode())
+        decode = lambda out: run(["ffmpeg", "-loglevel", "error", "-i", out, "-f", "s16le", "-ac", "1",
+                                  "-ar", str(PCM_RATE), "-"], "decode story audio with ffmpeg")
+        with ThreadPoolExecutor(8) as pool:
+            pcm = dict(zip(clips, pool.map(decode, clips.values())))
+    parts, at, segments, starts = [], 0, [], []
+    for step in script:
+        starts.append(at / PCM_RATE)
+        chunk = pcm[step[1:4]] if step[0] == "say" else b"\0\0" * round(step[1] * PCM_RATE)
+        if step[0] == "say" and step[4]:
+            segments.append({"part": step[4][0], "line": step[4][1], "start": at / PCM_RATE,
+                             "end": (at + len(chunk) // 2) / PCM_RATE})
+        parts.append(chunk)
+        at += len(chunk) // 2
+    mp3 = run(["ffmpeg", "-loglevel", "error", "-f", "s16le", "-ac", "1", "-ar", str(PCM_RATE), "-i", "-",
+               "-codec:a", "libmp3lame", "-b:a", "64k", "-f", "mp3", "-"], "encode the story with ffmpeg",
+              b"".join(parts))
+    return {"mp3": mp3, "duration": at / PCM_RATE, "segments": segments,
+            "chapters": [{"title": t, "start": starts[i]} for t, i in chapters]}
 
 
 def pick_sentences(units: list[dict], n: int) -> int:

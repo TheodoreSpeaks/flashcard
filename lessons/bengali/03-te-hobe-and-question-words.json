@@ -123,5 +123,75 @@
       "Bengali": "বেড়ালটা কোথায়?",
       "Notes": "beral-ta (the cat) + kothay (where); no 'is' needed"
     }
-  ]
+  ],
+  "story": {
+    "title": "I have to go",
+    "lines": [
+      {
+        "text": "তুমি কোথায় যেতে চাও?",
+        "reading": "tumi kothay jete chao?",
+        "english": "Where do you want to go?"
+      },
+      {
+        "text": "আমাকে চা কিনতে হবে।",
+        "reading": "amake cha kinte hobe.",
+        "english": "I have to buy tea."
+      },
+      {
+        "text": "চা-টা কত?",
+        "reading": "cha-ta koto?",
+        "english": "How much is the tea?"
+      },
+      {
+        "text": "তোমাকে কখন যেতে হবে?",
+        "reading": "tomake kokhon jete hobe?",
+        "english": "When do you have to go?"
+      },
+      {
+        "text": "এখন। আমাকে এখন যেতে হবে।",
+        "reading": "ekhon. amake ekhon jete hobe.",
+        "english": "Now. I have to go now."
+      },
+      {
+        "text": "কিন্তু খাবারটা গরম! তোমাকে খেতে হবে।",
+        "reading": "kintu khabar-ta gorom! tomake khete hobe.",
+        "english": "But the food is hot! You have to eat."
+      },
+      {
+        "text": "আমাকে এখন কেন খেতে হবে?",
+        "reading": "amake ekhon keno khete hobe?",
+        "english": "Why do I have to eat now?"
+      },
+      {
+        "text": "খাবারটা কেমন?",
+        "reading": "khabar-ta kemon?",
+        "english": "How's the food?"
+      },
+      {
+        "text": "খাবারটা খুব ভালো!",
+        "reading": "khabar-ta khub bhalo!",
+        "english": "The food is very good!"
+      },
+      {
+        "text": "আর বেড়ালটা কোথায়?",
+        "reading": "aar beral-ta kothay?",
+        "english": "And where's the cat?"
+      },
+      {
+        "text": "বেড়ালটা খেতে চায়!",
+        "reading": "beral-ta khete chay!",
+        "english": "The cat wants to eat!"
+      },
+      {
+        "text": "আমাকে কী করতে হবে?",
+        "reading": "amake ki korte hobe?",
+        "english": "What do I have to do?"
+      },
+      {
+        "text": "তুমি খাও, আমি যাই।",
+        "reading": "tumi khao, ami jai.",
+        "english": "You eat, I'm off."
+      }
+    ]
+  }
 }

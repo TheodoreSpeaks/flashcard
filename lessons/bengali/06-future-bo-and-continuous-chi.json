@@ -129,5 +129,75 @@
       "Bengali": "অলি এখন খাচ্ছে, আমি পরে খাবো",
       "Notes": "khacche = is eating; pore = later; khabo = I will eat"
     }
-  ]
+  ],
+  "story": {
+    "title": "A rainy afternoon",
+    "lines": [
+      {
+        "text": "বৃষ্টি হচ্ছে।",
+        "reading": "brishti hocche.",
+        "english": "It's raining."
+      },
+      {
+        "text": "অলি ঘুমোচ্ছে।",
+        "reading": "Ollie ghumocche.",
+        "english": "Ollie is sleeping."
+      },
+      {
+        "text": "আমি বই পড়ছি।",
+        "reading": "ami boi porchi.",
+        "english": "I'm reading a book."
+      },
+      {
+        "text": "\"তুমি কী করছো?\"",
+        "reading": "\"tumi ki korcho?\"",
+        "english": "\"What are you doing?\""
+      },
+      {
+        "text": "\"আমি চা খাচ্ছি।\"",
+        "reading": "\"ami cha khacchi.\"",
+        "english": "\"I'm drinking tea.\""
+      },
+      {
+        "text": "\"তুমি কাল কোথায় যাবে?\"",
+        "reading": "\"tumi kal kothay jabe?\"",
+        "english": "\"Where will you go tomorrow?\""
+      },
+      {
+        "text": "\"আমি কাল কলকাতা যাবো।\"",
+        "reading": "\"ami kal Kolkata jabo.\"",
+        "english": "\"I'll go to Kolkata tomorrow.\""
+      },
+      {
+        "text": "\"তুমি কী খাবে?\"",
+        "reading": "\"tumi ki khabe?\"",
+        "english": "\"What will you eat?\""
+      },
+      {
+        "text": "\"আমি ভাত খাবো আর চা কিনবো।\"",
+        "reading": "\"ami bhat khabo aar cha kinbo.\"",
+        "english": "\"I'll eat rice and buy tea.\""
+      },
+      {
+        "text": "\"আমি তোমাকে চা দেবো।\"",
+        "reading": "\"ami tomake cha debo.\"",
+        "english": "\"I'll give you tea.\""
+      },
+      {
+        "text": "এখন অলি খাচ্ছে!",
+        "reading": "ekhon Ollie khacche!",
+        "english": "Now Ollie is eating!"
+      },
+      {
+        "text": "অলি খাচ্ছে, আমি পরে খাবো।",
+        "reading": "Ollie khacche, ami pore khabo.",
+        "english": "Ollie is eating, I'll eat later."
+      },
+      {
+        "text": "\"কাল দেখা হবে!\"",
+        "reading": "\"kal dekha hobe!\"",
+        "english": "\"See you tomorrow!\""
+      }
+    ]
+  }
 }

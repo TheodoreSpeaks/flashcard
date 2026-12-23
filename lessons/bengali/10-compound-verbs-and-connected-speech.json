@@ -129,5 +129,75 @@
       "Bengali": "একটু জল নিয়ে এসো",
       "Notes": "lit. 'having taken water, come'; niye esho = bring"
     }
-  ]
+  ],
+  "story": {
+    "title": "Tea time",
+    "lines": [
+      {
+        "text": "আমি বাড়ি গিয়ে চা খাবো।",
+        "reading": "ami bari giye cha khabo.",
+        "english": "I'll go home and have tea."
+      },
+      {
+        "text": "\"এসে বসো।\"",
+        "reading": "\"eshe bosho.\"",
+        "english": "\"Come and sit.\""
+      },
+      {
+        "text": "\"আমাকে একটা চা করে দাও।\"",
+        "reading": "\"amake ekta cha kore dao.\"",
+        "english": "\"Make me a cup of tea.\""
+      },
+      {
+        "text": "\"একটু জল নিয়ে এসো।\"",
+        "reading": "\"ektu jol niye esho.\"",
+        "english": "\"Bring a little water.\""
+      },
+      {
+        "text": "\"কিন্তু অলি কোথায়?\"",
+        "reading": "\"kintu Ollie kothay?\"",
+        "english": "\"But where's Ollie?\""
+      },
+      {
+        "text": "\"গিয়ে দেখো!\"",
+        "reading": "\"giye dekho!\"",
+        "english": "\"Go and see!\""
+      },
+      {
+        "text": "অলি সব খাবার খেয়ে ফেলেছে!",
+        "reading": "Ollie sob khabar kheye pheleche!",
+        "english": "Ollie has eaten up all the food!"
+      },
+      {
+        "text": "ও খেয়ে ঘুমিয়ে পড়লো।",
+        "reading": "o kheye ghumiye porlo.",
+        "english": "He ate and fell asleep."
+      },
+      {
+        "text": "\"আমি ভুলে গেছি!\"",
+        "reading": "\"ami bhule gechi!\"",
+        "english": "\"I forgot!\""
+      },
+      {
+        "text": "\"ঠিক আছে। আমি চা খেয়ে বই পড়বো।\"",
+        "reading": "\"thik ache. ami cha kheye boi porbo.\"",
+        "english": "\"Okay. I'll have tea and then read a book.\""
+      },
+      {
+        "text": "\"তুমিও বসে পড়ো।\"",
+        "reading": "\"tumi-o boshe poro.\"",
+        "english": "\"You sit down too.\""
+      },
+      {
+        "text": "\"একবার অলিকে দেখে নাও।\"",
+        "reading": "\"ekbar Ollie-ke dekhe nao.\"",
+        "english": "\"Take a look at Ollie.\""
+      },
+      {
+        "text": "অলি বিছানায় ঘুমিয়ে পড়েছে।",
+        "reading": "Ollie bichanay ghumiye poreche.",
+        "english": "Ollie has fallen asleep on the bed."
+      }
+    ]
+  }
 }

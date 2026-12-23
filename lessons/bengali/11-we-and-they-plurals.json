@@ -177,5 +177,75 @@
    "Bengali": "কেউ আসেনি",
    "Notes": "keu + -ni = nobody has; like o asheni"
   }
- ]
+ ],
+ "story": {
+  "title": "Friends are coming",
+  "lines": [
+   {
+    "text": "আজ আমার বন্ধুরা আসছে।",
+    "reading": "aaj amar bondhu-ra ashche.",
+    "english": "My friends are coming today."
+   },
+   {
+    "text": "আমরা সবাই চা খাবো।",
+    "reading": "amra sobai cha khabo.",
+    "english": "We'll all have tea."
+   },
+   {
+    "text": "\"তোমরা কখন আসবে?\"",
+    "reading": "\"tomra kokhon ashbe?\"",
+    "english": "\"When will you all come?\""
+   },
+   {
+    "text": "ওরা বললো, \"আমরা এখন আসছি!\"",
+    "reading": "ora bollo, \"amra ekhon ashchi!\"",
+    "english": "They said, \"We're coming now!\""
+   },
+   {
+    "text": "অনেক লোক এসেছে।",
+    "reading": "anek lok esheche.",
+    "english": "Lots of people have come."
+   },
+   {
+    "text": "ছেলেরা খেলছে, মেয়েরা বই পড়ছে।",
+    "reading": "chele-ra khelche, meye-ra boi porche.",
+    "english": "The boys are playing, the girls are reading."
+   },
+   {
+    "text": "একটা বাচ্চা অলিকে দেখলো।",
+    "reading": "ekta baccha Ollie-ke dekhlo.",
+    "english": "A kid saw Ollie."
+   },
+   {
+    "text": "\"ওর নাম কী?\"",
+    "reading": "\"or naam ki?\"",
+    "english": "\"What's his name?\""
+   },
+   {
+    "text": "আমি বললাম, \"অলি। অলি আমাদের বেড়াল।\"",
+    "reading": "ami bollam, \"Ollie. Ollie amader beral.\"",
+    "english": "I said, \"Ollie. Ollie is our cat.\""
+   },
+   {
+    "text": "\"তোমরা খেয়েছো?\"",
+    "reading": "\"tomra kheyecho?\"",
+    "english": "\"Have you all eaten?\""
+   },
+   {
+    "text": "ওরা বললো, \"না, আমরা খাইনি!\"",
+    "reading": "ora bollo, \"na, amra khaini!\"",
+    "english": "They said, \"No, we haven't eaten!\""
+   },
+   {
+    "text": "আমরা সবাই খেলাম।",
+    "reading": "amra sobai khelam.",
+    "english": "We all ate."
+   },
+   {
+    "text": "ওরা কাল আবার আসবে।",
+    "reading": "ora kal abar ashbe.",
+    "english": "They'll come again tomorrow."
+   }
+  ]
+ }
 }

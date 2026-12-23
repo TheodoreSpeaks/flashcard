@@ -123,5 +123,70 @@
       "Bengali": "যদি অলির খিদে পায়, তাহলে ওকে খাবার দাও",
       "Notes": "lit. 'if Ollie's hunger gets, then to-him food give'; oke = (to) him/her"
     }
-  ]
+  ],
+  "story": {
+    "title": "If it rains tomorrow",
+    "lines": [
+      {
+        "text": "কাল আমি কলকাতা যাবো।",
+        "reading": "kal ami Kolkata jabo.",
+        "english": "Tomorrow I'll go to Kolkata."
+      },
+      {
+        "text": "কিন্তু কাল বৃষ্টি হলে, আমি যাবো না।",
+        "reading": "kintu kal brishti hole, ami jabo na.",
+        "english": "But if it rains tomorrow, I won't go."
+      },
+      {
+        "text": "বৃষ্টি হলে কী হবে?",
+        "reading": "brishti hole ki hobe?",
+        "english": "What will happen if it rains?"
+      },
+      {
+        "text": "বৃষ্টি হলে আমি বাড়িতে থাকবো।",
+        "reading": "brishti hole ami barite thakbo.",
+        "english": "If it rains, I'll stay home."
+      },
+      {
+        "text": "\"যদি তুমি যাও, তাহলে আমিও যাবো।\"",
+        "reading": "\"jodi tumi jao, tahole ami-o jabo.\"",
+        "english": "\"If you go, I'll go too.\""
+      },
+      {
+        "text": "\"তুমি না গেলে, আমিও যাবো না।\"",
+        "reading": "\"tumi na gele, ami-o jabo na.\"",
+        "english": "\"If you don't go, I won't go either.\""
+      },
+      {
+        "text": "\"আর অলি?\"",
+        "reading": "\"aar Ollie?\"",
+        "english": "\"And Ollie?\""
+      },
+      {
+        "text": "\"যদি অলির খিদে পায়, তাহলে ওকে খাবার দাও।\"",
+        "reading": "\"jodi Ollie-r khide pay, tahole oke khabar dao.\"",
+        "english": "\"If Ollie is hungry, give him food.\""
+      },
+      {
+        "text": "\"অলি খেলে ঘুমোবে।\"",
+        "reading": "\"Ollie khele ghumobe.\"",
+        "english": "\"Once Ollie eats, he'll sleep.\""
+      },
+      {
+        "text": "\"সময় পেলে, আমি তোমাকে ফোন করবো।\"",
+        "reading": "\"somoy pele, ami tomake phone korbo.\"",
+        "english": "\"If I get time, I'll call you.\""
+      },
+      {
+        "text": "\"তুমি আস্তে আস্তে বললে, আমি বুঝতে পারি।\"",
+        "reading": "\"tumi aste aste bolle, ami bujhte pari.\"",
+        "english": "\"If you speak slowly, I can understand.\""
+      },
+      {
+        "text": "\"তুমি এলে, আমরা চা খাবো।\"",
+        "reading": "\"tumi ele, amra cha khabo.\"",
+        "english": "\"When you come, we'll have tea.\""
+      }
+    ]
+  }
 }

@@ -5,6 +5,7 @@ lives in fc.py. Errors come back as {"error": ...} with a 4xx/5xx status and the
 shows them as-is.
 """
 
+import base64
 import json
 import re
 import traceback
@@ -39,7 +40,8 @@ def pack_summary(name: str) -> dict:
         "lock_reason": fc.lock_reason(units) if locked and ready is None else None,
         "sentences_ready": [{"n": u["n"], "title": u["title"]} for u in fc.ready_sentences(units)] if units else [],
         "lessons": [{k: u[k] for k in ("n", "title", "cards", "learned_ratio", "ratio", "opened", "done", "unlocked",
-                                       "sentences", "sentences_opened", "sentences_unlocked")}
+                                       "sentences", "sentences_opened", "sentences_unlocked", "story",
+                                       "story_unlocked")}
                     for u in units],
     }
 
@@ -84,6 +86,17 @@ def add_lesson(name: str, n: int, part: str, picked: list[int]) -> dict:
     return {"added": fc.add_lesson_cards(db, meta, lessons[n - 1], picked, part)}
 
 
+def story(name: str, n: int) -> dict:
+    db = fc.open_pack(name)
+    meta = fc.read_meta(db)
+    lessons = fc.load_lessons(name, meta)
+    les = lessons[fc.pick_story(fc.unit_progress(db, meta, lessons), n) - 1]
+    ep = fc.story_episode(meta, les)
+    return {"name": name, "n": les["n"], "lesson_title": les["title"], "title": les["story"]["title"],
+            "lines": les["story"]["lines"], "duration": ep["duration"], "chapters": ep["chapters"],
+            "segments": ep["segments"], "mp3": base64.b64encode(ep["mp3"]).decode()}
+
+
 def unlock(name: str, n: int) -> dict:
     fc.unlock_through(fc.open_pack(name), name, n)
     return {"unlocked_through": n}
@@ -101,6 +114,7 @@ GET_ROUTES = [
     (r"/api/review/([\w-]+)", review),
     (r"/api/lesson/([\w-]+)/(\d+)", lambda name, n: lesson(name, int(n), "cards")),
     (r"/api/lesson/([\w-]+)/(\d+)/sentences", lambda name, n: lesson(name, int(n), "sentences")),
+    (r"/api/story/([\w-]+)/(\d+)", lambda name, n: story(name, int(n))),
 ]
 POST_ROUTES = [
     (r"/api/answer/([\w-]+)", answer),

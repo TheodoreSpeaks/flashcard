@@ -123,5 +123,70 @@
    "Bengali": "অলি ভাত খেলো আর ঘুমোলো",
    "Notes": "both verbs take -lo for he/she; aar = and; more natural for one-after-the-other: Ollie bhat kheye ghumolo (having eaten, slept)"
   }
- ]
+ ],
+ "story": {
+  "title": "What did you do yesterday?",
+  "lines": [
+   {
+    "text": "তুমি কাল কী করলে?",
+    "reading": "tumi kal ki korle?",
+    "english": "What did you do yesterday?"
+   },
+   {
+    "text": "আমি কাল কলকাতা গেলাম।",
+    "reading": "ami kal Kolkata gelam.",
+    "english": "I went to Kolkata yesterday."
+   },
+   {
+    "text": "তুমি কেন গেলে?",
+    "reading": "tumi keno gele?",
+    "english": "Why did you go?"
+   },
+   {
+    "text": "আমি চা কিনলাম।",
+    "reading": "ami cha kinlam.",
+    "english": "I bought tea."
+   },
+   {
+    "text": "তুমি কী খেলে?",
+    "reading": "tumi ki khele?",
+    "english": "What did you eat?"
+   },
+   {
+    "text": "আমি ভাত খেলাম আর চা খেলাম।",
+    "reading": "ami bhat khelam aar cha khelam.",
+    "english": "I ate rice and drank tea."
+   },
+   {
+    "text": "আর অলি? অলি কী করলো?",
+    "reading": "aar Ollie? Ollie ki korlo?",
+    "english": "And Ollie? What did Ollie do?"
+   },
+   {
+    "text": "অলি ভাত খেলো আর ঘুমোলো।",
+    "reading": "Ollie bhat khelo aar ghumolo.",
+    "english": "Ollie ate rice and slept."
+   },
+   {
+    "text": "কুকুরটা কোথায় গেলো?",
+    "reading": "kukur-ta kothay gelo?",
+    "english": "Where did the dog go?"
+   },
+   {
+    "text": "কুকুরটা খুব ঘুমোলো।",
+    "reading": "kukur-ta khub ghumolo.",
+    "english": "The dog slept a lot."
+   },
+   {
+    "text": "আমি বললাম, \"অলি খুব ভালো বেড়াল।\"",
+    "reading": "ami bollam, \"Ollie khub bhalo beral.\"",
+    "english": "I said, \"Ollie is a very good cat.\""
+   },
+   {
+    "text": "অলি শুনলো!",
+    "reading": "Ollie shunlo!",
+    "english": "Ollie heard!"
+   }
+  ]
+ }
 }

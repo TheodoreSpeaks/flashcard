@@ -74,6 +74,15 @@ details summary { cursor: pointer; color: var(--muted); font-size: 14px; margin-
 .pick .x { font-size: 13px; color: var(--muted); }
 .pick.dup { opacity: .5; }
 .warn { color: var(--warn); font-size: 13px; }
+/* story */
+.player { width: 100%; margin-top: 14px; }
+.chapters { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+.chapters button.on { border-color: var(--accent); color: var(--accent); font-weight: 600; }
+.line { padding: 8px 10px; border-radius: 10px; cursor: pointer; }
+.line:hover { background: var(--accent-soft); }
+.line.now { background: var(--accent-soft); }
+.line .t { font-family: var(--script); font-size: 19px; }
+.line .r { color: var(--accent); font-size: 15px; } .line .e { color: var(--muted); font-size: 14px; }
 .sticky { position: sticky; bottom: 0; background: var(--bg); padding: 12px 0; border-top: 1px solid var(--line); margin-top: 8px; }
 </style>
 </head>
@@ -148,7 +157,8 @@ function packPanel(p) {
     <div class="lesson ${u.unlocked ? "" : "locked"}">
       <span>${marks(u)}</span><span class="faint">${u.n}</span>
       <span>${u.unlocked ? `<a href="#/lesson/${p.name}/${u.n}">${esc(u.title)}</a>` : `${esc(u.title)} <button class="small" onclick="unlockTo('${p.name}', ${u.n})">unlock</button>`}
-        ${u.sentences_unlocked ? ` <a class="small" href="#/lesson/${p.name}/${u.n}/sentences">+ sentences</a>` : u.sentences && u.unlocked ? ` <span class="small faint">+ sentences later</span>` : ""}</span>
+        ${u.sentences_unlocked ? ` <a class="small" href="#/lesson/${p.name}/${u.n}/sentences">+ sentences</a>` : u.sentences && u.unlocked ? ` <span class="small faint">+ sentences later</span>` : ""}
+        ${u.story_unlocked ? ` <a class="small" href="#/story/${p.name}/${u.n}">📻 story</a>` : u.story && u.unlocked ? ` <span class="small faint">📻 story later</span>` : ""}</span>
       <span class="small muted">${u.cards ? `<span class="bar"><i style="width:${Math.round(u.ratio * 100)}%"></i></span> ${Math.round(u.learned_ratio * 100)}% learned` : ""}</span>
     </div>`).join("");
   return `<div class="panel">
@@ -288,6 +298,9 @@ async function lesson(name, n, part) {
       ${picks}
     </div>
     ${part2}
+    ${!L.unit.story ? ""
+      : L.unit.story_unlocked ? `<div class="panel"><a href="#/story/${name}/${L.n}"><b>📻 Story: ${esc(L.unit.story)}</b>: listen to these words in a story →</a></div>`
+      : `<div class="panel small muted"><b>📻 Story: ${esc(L.unit.story)}</b> unlocks once the words are ${pct}% learned${L.unit.opened ? ` (now ${Math.round(L.unit.learned_ratio * 100)}%)` : ""}.</div>`}
     <div class="sticky row spread"><span class="muted small" id="count"></span><button class="primary" id="add">Add cards</button></div>`;
   const boxes = [...app.querySelectorAll("input[type=checkbox]")];
   const count = () => boxes.filter(b => b.checked).length;
@@ -309,6 +322,53 @@ async function lesson(name, n, part) {
   };
 }
 
+// ---------- story ----------
+async function story(name, n) {
+  onKey = null;
+  app.innerHTML = `<div class="topbar"><a href="#/">← home</a><span>${esc(name)} · lesson ${n} story</span></div>
+    <div class="panel muted">Making the episode… (about 10 seconds)</div>`;
+  const S = await api(`/api/story/${name}/${n}`);
+  const bytes = Uint8Array.from(atob(S.mp3), c => c.charCodeAt(0));
+  const url = URL.createObjectURL(new Blob([bytes], {type: "audio/mpeg"}));
+  const mins = t => `${Math.floor(t / 60)}:${String(Math.floor(t % 60)).padStart(2, "0")}`;
+  app.innerHTML = `
+    <div class="topbar"><a href="#/">← home</a><span>${esc(name)} · <a href="#/lesson/${name}/${S.n}">lesson ${S.n}</a> · ${mins(S.duration)}</span></div>
+    <h1 style="margin-top:14px">📻 ${esc(S.title)}</h1>
+    <div class="muted small">${esc(S.lesson_title)}</div>
+    <audio class="player" controls src="${url}"></audio>
+    <div class="chapters">${S.chapters.map((c, i) => `<button data-c="${i}">${esc(c.title)} <span class="faint small">${mins(c.start)}</span></button>`).join("")}</div>
+    <div class="small faint" style="margin-top:8px"><span class="kbd">space</span> play/pause · <span class="kbd">←</span><span class="kbd">→</span> 5s · tap a line to hear it again</div>
+    <details class="panel" id="transcript"><summary>Transcript (try without it first)</summary>
+      ${S.lines.map((l, i) => `<div class="line" data-i="${i}"><div class="t">${esc(l.text)}</div><div class="r">${esc(l.reading)}</div><div class="e">${esc(l.english)}</div></div>`).join("")}
+    </details>`;
+  const audio = app.querySelector("audio");
+  const chapterButtons = [...app.querySelectorAll("[data-c]")];
+  const lineEls = [...app.querySelectorAll(".line")];
+  const seek = t => { audio.currentTime = t; audio.play(); };
+  chapterButtons.forEach(b => b.onclick = () => seek(S.chapters[Number(b.dataset.c)].start));
+  // tapping a line replays it from the line-by-line part (slow, English, then full speed)
+  lineEls.forEach(el => el.onclick = () => seek(S.segments.find(s => s.part === "lines" && s.line === Number(el.dataset.i)).start));
+  let current = -1;
+  audio.ontimeupdate = () => {
+    const t = audio.currentTime;
+    chapterButtons.forEach((b, i) => b.classList.toggle("on", t >= S.chapters[i].start && (i + 1 === S.chapters.length || t < S.chapters[i + 1].start)));
+    const seg = S.segments.find(s => t >= s.start && t < s.end);
+    const i = seg ? seg.line : -1;
+    if (i === current) return;
+    current = i;
+    lineEls.forEach((el, j) => el.classList.toggle("now", j === i));
+    if (i >= 0 && document.getElementById("transcript").open) lineEls[i].scrollIntoView({block: "nearest", behavior: "smooth"});
+  };
+  onKey = e => {
+    if (e.key === "Escape") { location.hash = "#/"; return; }
+    if (e.target === audio) return;  // the player handles its own keys when focused
+    if (e.key === " ") { e.preventDefault(); audio.paused ? audio.play() : audio.pause(); }
+    else if (e.key === "ArrowLeft") audio.currentTime = Math.max(0, audio.currentTime - 5);
+    else if (e.key === "ArrowRight") audio.currentTime = Math.min(S.duration, audio.currentTime + 5);
+  };
+  window.addEventListener("hashchange", () => { audio.pause(); URL.revokeObjectURL(url); }, {once: true});
+}
+
 // ---------- router ----------
 async function route() {
   window.scrollTo(0, 0);
@@ -316,6 +376,7 @@ async function route() {
   try {
     if (parts[0] === "review") await review(parts[1]);
     else if (parts[0] === "lesson") await lesson(parts[1], parts[2], parts[3]);
+    else if (parts[0] === "story") await story(parts[1], parts[2]);
     else await home();
   } catch (e) { showError(e); }
 }

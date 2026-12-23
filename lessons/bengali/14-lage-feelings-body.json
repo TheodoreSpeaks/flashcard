@@ -257,5 +257,80 @@
    "Bengali": "অলি আমার পিঠে ঘুমোচ্ছে",
    "Notes": "pith + -e = on the back; ghumocche = is sleeping"
   }
- ]
+ ],
+ "story": {
+  "title": "A bad day",
+  "lines": [
+   {
+    "text": "আজ আমার শরীর ভালো নেই।",
+    "reading": "aaj amar shorir bhalo nei.",
+    "english": "I'm not feeling well today."
+   },
+   {
+    "text": "আমার মাথা ব্যথা করছে।",
+    "reading": "amar matha byatha korche.",
+    "english": "I have a headache."
+   },
+   {
+    "text": "আমার ক্লান্ত লাগছে।",
+    "reading": "amar klanto lagche.",
+    "english": "I'm feeling tired."
+   },
+   {
+    "text": "আমার ঠান্ডা লাগছে, আর আমার তেষ্টা পেয়েছে।",
+    "reading": "amar thanda lagche, aar amar teshta peyeche.",
+    "english": "I'm cold, and I'm thirsty."
+   },
+   {
+    "text": "আমার হবু বউ বললো, \"কী হয়েছে?\"",
+    "reading": "amar hobu bou bollo, \"ki hoyeche?\"",
+    "english": "My fiancée said, \"What's wrong?\""
+   },
+   {
+    "text": "আমি বললাম, \"আমার মন খারাপ।\"",
+    "reading": "ami bollam, \"amar mon kharap.\"",
+    "english": "I said, \"I'm feeling down.\""
+   },
+   {
+    "text": "ও আমাকে জল আর চা দিলো।",
+    "reading": "o amake jol aar cha dilo.",
+    "english": "She gave me water and tea."
+   },
+   {
+    "text": "তারপর অলি এলো।",
+    "reading": "tarpor Ollie elo.",
+    "english": "Then Ollie came."
+   },
+   {
+    "text": "অলি আমার পিঠে ঘুমিয়ে পড়লো।",
+    "reading": "Ollie amar pithe ghumiye porlo.",
+    "english": "Ollie fell asleep on my back."
+   },
+   {
+    "text": "আমার একটু ভালো লাগছে।",
+    "reading": "amar ektu bhalo lagche.",
+    "english": "I'm feeling a little better."
+   },
+   {
+    "text": "কিন্তু অলির আবার খিদে পেয়েছে।",
+    "reading": "kintu Ollie-r abar khide peyeche.",
+    "english": "But Ollie is hungry again."
+   },
+   {
+    "text": "ও আমার চুল খাচ্ছে!",
+    "reading": "o amar chul khacche!",
+    "english": "He's eating my hair!"
+   },
+   {
+    "text": "আমি বললাম, \"অলি, তুমি খুব দুষ্টু!\"",
+    "reading": "ami bollam, \"Ollie, tumi khub dushtu!\"",
+    "english": "I said, \"Ollie, you're so naughty!\""
+   },
+   {
+    "text": "কিন্তু এখন আমার মন ভালো।",
+    "reading": "kintu ekhon amar mon bhalo.",
+    "english": "But now I'm in a good mood."
+   }
+  ]
+ }
 }

@@ -281,5 +281,150 @@
    "Bengali": "বাজারটা কি দূরে?",
    "Notes": "dure = far away; ki at the start makes a yes/no question"
   }
- ]
+ ],
+ "story": {
+  "title": "Ollie and the fish",
+  "lines": [
+   {
+    "text": "আজ শনিবার।",
+    "reading": "aaj Shonibar.",
+    "english": "Today is Saturday."
+   },
+   {
+    "text": "আমি কলকাতায় আছি।",
+    "reading": "ami Kolkatay achi.",
+    "english": "I'm in Kolkata."
+   },
+   {
+    "text": "আজ খুব গরম, কিন্তু বৃষ্টি হচ্ছে।",
+    "reading": "aaj khub gorom, kintu brishti hocche.",
+    "english": "It's very hot today, but it's raining."
+   },
+   {
+    "text": "অলি জানালায় বসে আছে।",
+    "reading": "Ollie janalay boshe ache.",
+    "english": "Ollie is sitting at the window."
+   },
+   {
+    "text": "ও বৃষ্টি দেখছে।",
+    "reading": "o brishti dekhche.",
+    "english": "He's watching the rain."
+   },
+   {
+    "text": "আমি বই পড়ছি আর চা খাচ্ছি।",
+    "reading": "ami boi porchi aar cha khacchi.",
+    "english": "I'm reading a book and drinking tea."
+   },
+   {
+    "text": "চা-টা গরম, চিনি ছাড়া।",
+    "reading": "cha-ta gorom, chini chara.",
+    "english": "The tea is hot, without sugar."
+   },
+   {
+    "text": "অলির খিদে পেয়েছে।",
+    "reading": "Ollie-r khide peyeche.",
+    "english": "Ollie is hungry."
+   },
+   {
+    "text": "ও রান্নাঘরে গেলো।",
+    "reading": "o rannaghore gelo.",
+    "english": "He went to the kitchen."
+   },
+   {
+    "text": "রান্নাঘরে মাছ আছে, টেবিলের উপরে।",
+    "reading": "rannaghore mach ache, tebiler opore.",
+    "english": "There's fish in the kitchen, on the table."
+   },
+   {
+    "text": "অলি খুব দুষ্টু!",
+    "reading": "Ollie khub dushtu!",
+    "english": "Ollie is very naughty!"
+   },
+   {
+    "text": "অলি সব মাছ খেয়ে ফেলেছে!",
+    "reading": "Ollie sob mach kheye pheleche!",
+    "english": "Ollie has eaten up all the fish!"
+   },
+   {
+    "text": "কাকিমা রান্নাঘরে এলো।",
+    "reading": "kakima rannaghore elo.",
+    "english": "Kakima came into the kitchen."
+   },
+   {
+    "text": "কাকিমা বললো, \"মাছ কোথায়?\"",
+    "reading": "kakima bollo, \"mach kothay?\"",
+    "english": "Kakima said, \"Where's the fish?\""
+   },
+   {
+    "text": "আমি বললাম, \"জানি না!\"",
+    "reading": "ami bollam, \"jani na!\"",
+    "english": "I said, \"I don't know!\""
+   },
+   {
+    "text": "কিন্তু অলির মুখে মাছ!",
+    "reading": "kintu Ollie-r mukhe mach!",
+    "english": "But there's fish in Ollie's mouth!"
+   },
+   {
+    "text": "কাকিমা বললো, \"অলি, তুমি খুব দুষ্টু বেড়াল!\"",
+    "reading": "kakima bollo, \"Ollie, tumi khub dushtu beral!\"",
+    "english": "Kakima said, \"Ollie, you're a very naughty cat!\""
+   },
+   {
+    "text": "আমার লজ্জা লাগছে।",
+    "reading": "amar lojja lagche.",
+    "english": "I'm embarrassed."
+   },
+   {
+    "text": "আমি বললাম, \"কাকিমা, আমি বাজারে গিয়ে মাছ কিনবো।\"",
+    "reading": "ami bollam, \"kakima, ami bajare giye mach kinbo.\"",
+    "english": "I said, \"Kakima, I'll go to the market and buy fish.\""
+   },
+   {
+    "text": "কাকিমা বললো, \"এখন না, বৃষ্টি হচ্ছে। পরে যাবে।\"",
+    "reading": "kakima bollo, \"ekhon na, brishti hocche. pore jabe.\"",
+    "english": "Kakima said, \"Not now, it's raining. You'll go later.\""
+   },
+   {
+    "text": "\"এসো, বসো, চা খাও।\"",
+    "reading": "\"esho, bosho, cha khao.\"",
+    "english": "\"Come, sit, have some tea.\""
+   },
+   {
+    "text": "আমরা সবাই রান্নাঘরে বসে চা খেলাম।",
+    "reading": "amra sobai rannaghore boshe cha khelam.",
+    "english": "We all sat in the kitchen and had tea."
+   },
+   {
+    "text": "আমার হবু বউও এলো।",
+    "reading": "amar hobu bou-o elo.",
+    "english": "My fiancée came too."
+   },
+   {
+    "text": "ও বললো, \"অলি কোথায়?\"",
+    "reading": "o bollo, \"Ollie kothay?\"",
+    "english": "She said, \"Where's Ollie?\""
+   },
+   {
+    "text": "অলি বিছানায় ঘুমিয়ে পড়েছে।",
+    "reading": "Ollie bichanay ghumiye poreche.",
+    "english": "Ollie has fallen asleep on the bed."
+   },
+   {
+    "text": "কাল বৃষ্টি না হলে, আমরা বাজারে যাবো।",
+    "reading": "kal brishti na hole, amra bajare jabo.",
+    "english": "If it doesn't rain tomorrow, we'll go to the market."
+   },
+   {
+    "text": "আর অলির জন্যও মাছ কিনবো!",
+    "reading": "aar Ollie-r jonno-o mach kinbo!",
+    "english": "And we'll buy fish for Ollie too!"
+   },
+   {
+    "text": "অলি দুষ্টু, কিন্তু আমরা ওকে ভালোবাসি।",
+    "reading": "Ollie dushtu, kintu amra oke bhalobashi.",
+    "english": "Ollie is naughty, but we love him."
+   }
+  ]
+ }
 }

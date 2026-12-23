@@ -129,5 +129,70 @@
       "Bengali": "অলি দুষ্টু না, ও লক্ষ্মী বেড়াল",
       "Notes": "dushtu na = not naughty; o = he/she"
     }
-  ]
+  ],
+  "story": {
+    "title": "Nobody's home",
+    "lines": [
+      {
+        "text": "আমি বাড়ি গেলাম।",
+        "reading": "ami bari gelam.",
+        "english": "I went home."
+      },
+      {
+        "text": "কিন্তু এখানে কেউ নেই।",
+        "reading": "kintu ekhane keu nei.",
+        "english": "But there's nobody here."
+      },
+      {
+        "text": "অলি বাড়িতে নেই!",
+        "reading": "Ollie barite nei!",
+        "english": "Ollie isn't home!"
+      },
+      {
+        "text": "অলি কোথায়?",
+        "reading": "Ollie kothay?",
+        "english": "Where's Ollie?"
+      },
+      {
+        "text": "জানি না। আমি দেখিনি।",
+        "reading": "jani na. ami dekhini.",
+        "english": "I don't know. I didn't see."
+      },
+      {
+        "text": "অলি খায়নি।",
+        "reading": "Ollie khayni.",
+        "english": "Ollie hasn't eaten."
+      },
+      {
+        "text": "জল নেই। খাবার নেই।",
+        "reading": "jol nei. khabar nei.",
+        "english": "There's no water. There's no food."
+      },
+      {
+        "text": "এটা ভালো না!",
+        "reading": "eta bhalo na!",
+        "english": "This isn't good!"
+      },
+      {
+        "text": "অলি আসেনি।",
+        "reading": "Ollie asheni.",
+        "english": "Ollie hasn't come."
+      },
+      {
+        "text": "কিন্তু এটা কী? অলি এখানে!",
+        "reading": "kintu eta ki? Ollie ekhane!",
+        "english": "But what's this? Ollie's here!"
+      },
+      {
+        "text": "ও ঘুমোচ্ছে।",
+        "reading": "o ghumocche.",
+        "english": "He's sleeping."
+      },
+      {
+        "text": "অলি দুষ্টু না, ও লক্ষ্মী বেড়াল।",
+        "reading": "Ollie dushtu na, o lokkhi beral.",
+        "english": "Ollie isn't naughty, he's a good cat."
+      }
+    ]
+  }
 }

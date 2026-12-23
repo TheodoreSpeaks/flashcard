@@ -123,5 +123,75 @@
       "Bengali": "বাড়িটা খুব সুন্দর",
       "Notes": "the-house very beautiful; shundor = beautiful/lovely."
     }
-  ]
+  ],
+  "story": {
+    "title": "A cold day",
+    "lines": [
+      {
+        "text": "আজ খুব ঠান্ডা।",
+        "reading": "aaj khub thanda.",
+        "english": "It's very cold today."
+      },
+      {
+        "text": "এটা একটা বাড়ি।",
+        "reading": "eta ekta bari.",
+        "english": "This is a house."
+      },
+      {
+        "text": "বাড়িটা বড় আর খুব সুন্দর।",
+        "reading": "bari-ta boro aar khub shundor.",
+        "english": "The house is big and very beautiful."
+      },
+      {
+        "text": "এটা একটা বেড়াল।",
+        "reading": "eta ekta beral.",
+        "english": "This is a cat."
+      },
+      {
+        "text": "বেড়ালটা ছোট।",
+        "reading": "beral-ta choto.",
+        "english": "The cat is small."
+      },
+      {
+        "text": "বেড়ালটা খুব ভালো।",
+        "reading": "beral-ta khub bhalo.",
+        "english": "The cat is very good."
+      },
+      {
+        "text": "এটা একটা কুকুর।",
+        "reading": "eta ekta kukur.",
+        "english": "This is a dog."
+      },
+      {
+        "text": "কুকুরটা বড়, কিন্তু খুব ভালো।",
+        "reading": "kukur-ta boro, kintu khub bhalo.",
+        "english": "The dog is big, but very good."
+      },
+      {
+        "text": "এটা চা। চা-টা গরম।",
+        "reading": "eta cha. cha-ta gorom.",
+        "english": "This is tea. The tea is hot."
+      },
+      {
+        "text": "এটা জল। জলটা ঠান্ডা।",
+        "reading": "eta jol. jol-ta thanda.",
+        "english": "This is water. The water is cold."
+      },
+      {
+        "text": "এটা ভাত। ভাতটা গরম আর খুব ভালো।",
+        "reading": "eta bhat. bhat-ta gorom aar khub bhalo.",
+        "english": "This is rice. The rice is hot and very good."
+      },
+      {
+        "text": "আজ ঠান্ডা, কিন্তু চা-টা গরম।",
+        "reading": "aaj thanda, kintu cha-ta gorom.",
+        "english": "It's cold today, but the tea is hot."
+      },
+      {
+        "text": "এটা খুব ভালো!",
+        "reading": "eta khub bhalo!",
+        "english": "This is very good!"
+      }
+    ]
+  }
 }

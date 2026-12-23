@@ -183,5 +183,75 @@
    "Bengali": "অলি জানালায় বসে আছে",
    "Notes": "boshe ache = is sitting (lit. 'having sat, is')"
   }
- ]
+ ],
+ "story": {
+  "title": "At her mama's house",
+  "lines": [
+   {
+    "text": "আজ আমরা ওর মামার বাড়ি যাবো।",
+    "reading": "aaj amra or mamar bari jabo.",
+    "english": "Today we'll go to her mama's house."
+   },
+   {
+    "text": "আমি মিষ্টি নিয়ে যাচ্ছি।",
+    "reading": "ami mishti niye jacchi.",
+    "english": "I'm bringing sweets."
+   },
+   {
+    "text": "মামি বললো, \"ভেতরে এসো!\"",
+    "reading": "mami bollo, \"bhetore esho!\"",
+    "english": "Mami said, \"Come in!\""
+   },
+   {
+    "text": "আমি বললাম, \"নমস্কার। সবাই কেমন আছে?\"",
+    "reading": "ami bollam, \"nomoshkar. sobai kemon ache?\"",
+    "english": "I said, \"Hello. How is everyone?\""
+   },
+   {
+    "text": "ওখানে ওর দাদু-দিদাও আছে।",
+    "reading": "okhane or dadu-dida-o ache.",
+    "english": "Her dadu and dida are there too."
+   },
+   {
+    "text": "আমি ওকে বললাম, \"কী বলে ডাকবো?\"",
+    "reading": "ami oke bollam, \"ki bole dakbo?\"",
+    "english": "I said to her, \"What should I call them?\""
+   },
+   {
+    "text": "ও বললো, \"দাদু আর দিদা বলো।\"",
+    "reading": "o bollo, \"dadu aar dida bolo.\"",
+    "english": "She said, \"Say dadu and dida.\""
+   },
+   {
+    "text": "আমি বললাম, \"দিদা, আমি মিষ্টি নিয়ে এসেছি।\"",
+    "reading": "ami bollam, \"dida, ami mishti niye eshechi.\"",
+    "english": "I said, \"Dida, I've brought sweets.\""
+   },
+   {
+    "text": "মামি রান্নাঘরে রান্না করছে।",
+    "reading": "mami rannaghore ranna korche.",
+    "english": "Mami is cooking in the kitchen."
+   },
+   {
+    "text": "আমরা সবাই খেলাম।",
+    "reading": "amra sobai khelam.",
+    "english": "We all ate."
+   },
+   {
+    "text": "আমি বললাম, \"মামি, রান্নাটা দারুণ হয়েছে!\"",
+    "reading": "ami bollam, \"mami, ranna-ta darun hoyeche!\"",
+    "english": "I said, \"Mami, the cooking is wonderful!\""
+   },
+   {
+    "text": "দিদা বললো, \"ও আমাদের হবু জামাই!\"",
+    "reading": "dida bollo, \"o amader hobu jamai!\"",
+    "english": "Dida said, \"He's our son-in-law to be!\""
+   },
+   {
+    "text": "মামি বললো, \"আবার এসো!\"",
+    "reading": "mami bollo, \"abar esho!\"",
+    "english": "Mami said, \"Come again!\""
+   }
+  ]
+ }
 }

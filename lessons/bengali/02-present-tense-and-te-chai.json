@@ -117,5 +117,70 @@
       "Bengali": "আমি যেতে চাই আর তুমি খেতে চাও",
       "Notes": "chai (ami) vs chao (tumi); jete and khete stay the same"
     }
-  ]
+  ],
+  "story": {
+    "title": "A lazy morning",
+    "lines": [
+      {
+        "text": "আজ খুব ঠান্ডা।",
+        "reading": "aaj khub thanda.",
+        "english": "It's very cold today."
+      },
+      {
+        "text": "আমি চা খাই।",
+        "reading": "ami cha khai.",
+        "english": "I drink tea."
+      },
+      {
+        "text": "তুমি জল খাও।",
+        "reading": "tumi jol khao.",
+        "english": "You drink water."
+      },
+      {
+        "text": "বেড়ালটা ভাত খায়।",
+        "reading": "beral-ta bhat khay.",
+        "english": "The cat eats rice."
+      },
+      {
+        "text": "কুকুরটা খুব ঘুমায়।",
+        "reading": "kukur-ta khub ghumay.",
+        "english": "The dog sleeps a lot."
+      },
+      {
+        "text": "আমি বই পড়তে চাই।",
+        "reading": "ami boi porte chai.",
+        "english": "I want to read a book."
+      },
+      {
+        "text": "তুমি যেতে চাও।",
+        "reading": "tumi jete chao.",
+        "english": "You want to go."
+      },
+      {
+        "text": "কিন্তু আজ ঠান্ডা!",
+        "reading": "kintu aaj thanda!",
+        "english": "But it's cold today!"
+      },
+      {
+        "text": "বেড়ালটা ঘুমোতে চায়।",
+        "reading": "beral-ta ghumote chay.",
+        "english": "The cat wants to sleep."
+      },
+      {
+        "text": "আমি খেতে চাই, কিন্তু খাবারটা গরম।",
+        "reading": "ami khete chai, kintu khabar-ta gorom.",
+        "english": "I want to eat, but the food is hot."
+      },
+      {
+        "text": "তুমি চা খেতে চাও?",
+        "reading": "tumi cha khete chao?",
+        "english": "Do you want to drink tea?"
+      },
+      {
+        "text": "চা-টা গরম আর খুব ভালো।",
+        "reading": "cha-ta gorom aar khub bhalo.",
+        "english": "The tea is hot and very good."
+      }
+    ]
+  }
 }

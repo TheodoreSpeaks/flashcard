@@ -183,5 +183,85 @@
    "Bengali": "আমার কাছে টাকা নেই",
    "Notes": "amar kache = with me / on me; nei = there isn't"
   }
- ]
+ ],
+ "story": {
+  "title": "Saturday at the shop",
+  "lines": [
+   {
+    "text": "আজ শনিবার।",
+    "reading": "aaj Shonibar.",
+    "english": "Today is Saturday."
+   },
+   {
+    "text": "কটা বাজে? দশটা বাজে।",
+    "reading": "kota baje? doshta baje.",
+    "english": "What time is it? It's ten o'clock."
+   },
+   {
+    "text": "আমি দোকানে যাচ্ছি।",
+    "reading": "ami dokane jacchi.",
+    "english": "I'm going to the shop."
+   },
+   {
+    "text": "দোকানে অনেক মিষ্টি আছে।",
+    "reading": "dokane anek mishti ache.",
+    "english": "There are lots of sweets in the shop."
+   },
+   {
+    "text": "\"এটার দাম কত?\"",
+    "reading": "\"etar dam koto?\"",
+    "english": "\"How much is this?\""
+   },
+   {
+    "text": "\"একশো টাকা।\"",
+    "reading": "\"eksho taka.\"",
+    "english": "\"A hundred rupees.\""
+   },
+   {
+    "text": "\"এটা সস্তা! আমি দুটো কিনবো।\"",
+    "reading": "\"eta sosta! ami duto kinbo.\"",
+    "english": "\"This is cheap! I'll buy two.\""
+   },
+   {
+    "text": "\"আর এই বইটা?\" \"এক হাজার টাকা।\"",
+    "reading": "\"aar ei boi-ta?\" \"ek hajar taka.\"",
+    "english": "\"And this book?\" \"A thousand rupees.\""
+   },
+   {
+    "text": "\"এক হাজার টাকা? খুব দামি!\"",
+    "reading": "\"ek hajar taka? khub dami!\"",
+    "english": "\"A thousand rupees? That's too expensive!\""
+   },
+   {
+    "text": "আমি পাঁচশো টাকা দিলাম।",
+    "reading": "ami pachsho taka dilam.",
+    "english": "I gave five hundred rupees."
+   },
+   {
+    "text": "দোকানের লোক বললো, \"খুচরো আছে?\"",
+    "reading": "dokaner lok bollo, \"khuchro ache?\"",
+    "english": "The shop man said, \"Do you have change?\""
+   },
+   {
+    "text": "\"না, আমার কাছে খুচরো নেই!\"",
+    "reading": "\"na, amar kache khuchro nei!\"",
+    "english": "\"No, I don't have change on me!\""
+   },
+   {
+    "text": "\"পাঁচ মিনিট দাঁড়াও।\"",
+    "reading": "\"pach minit darao.\"",
+    "english": "\"Wait five minutes.\""
+   },
+   {
+    "text": "আমি বাড়ি এলাম। সাড়ে চারটে বাজে।",
+    "reading": "ami bari elam. sare charte baje.",
+    "english": "I came home. It's half past four."
+   },
+   {
+    "text": "অলি সারা দুপুর ঘুমায়।",
+    "reading": "Ollie sara dupur ghumay.",
+    "english": "Ollie sleeps the whole afternoon."
+   }
+  ]
+ }
 }

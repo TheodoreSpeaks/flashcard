@@ -123,5 +123,75 @@
       "Bengali": "আমি বলেছি",
       "Notes": "bola → bolechi = I have said; simple past would be ami bollam"
     }
-  ]
+  ],
+  "story": {
+    "title": "You've come!",
+    "lines": [
+      {
+        "text": "\"তুমি এসেছ!\"",
+        "reading": "\"tumi eshecho!\"",
+        "english": "\"You've come!\""
+      },
+      {
+        "text": "\"খাওয়া হয়েছে?\"",
+        "reading": "\"khaoa hoyeche?\"",
+        "english": "\"Have you eaten?\""
+      },
+      {
+        "text": "\"হ্যাঁ, খেয়েছি।\"",
+        "reading": "\"hya, kheyechi.\"",
+        "english": "\"Yes, I've eaten.\""
+      },
+      {
+        "text": "\"অলি কোথায়?\"",
+        "reading": "\"Ollie kothay?\"",
+        "english": "\"Where's Ollie?\""
+      },
+      {
+        "text": "\"অলি ঘুমিয়েছে।\"",
+        "reading": "\"Ollie ghumiyeche.\"",
+        "english": "\"Ollie has fallen asleep.\""
+      },
+      {
+        "text": "\"ও খেয়েছে?\"",
+        "reading": "\"o kheyeche?\"",
+        "english": "\"Has he eaten?\""
+      },
+      {
+        "text": "\"হ্যাঁ, ও খেয়েছে। কিন্তু কুকুরটার খিদে পেয়েছে।\"",
+        "reading": "\"hya, o kheyeche. kintu kukur-tar khide peyeche.\"",
+        "english": "\"Yes, he's eaten. But the dog is hungry.\""
+      },
+      {
+        "text": "\"চা হয়েছে!\"",
+        "reading": "\"cha hoyeche!\"",
+        "english": "\"The tea's ready!\""
+      },
+      {
+        "text": "\"তুমি বইটা পড়েছ?\"",
+        "reading": "\"tumi boi-ta porecho?\"",
+        "english": "\"Have you read the book?\""
+      },
+      {
+        "text": "\"হ্যাঁ, আমি বইটা পড়েছি। বইটা খুব ভালো।\"",
+        "reading": "\"hya, ami boi-ta porechi. boi-ta khub bhalo.\"",
+        "english": "\"Yes, I've read the book. The book is very good.\""
+      },
+      {
+        "text": "\"আমি একটু বাংলা শিখেছি।\"",
+        "reading": "\"ami ektu bangla shikhechi.\"",
+        "english": "\"I've learned a little Bengali.\""
+      },
+      {
+        "text": "\"বুঝেছ?\"",
+        "reading": "\"bujhecho?\"",
+        "english": "\"Did you get it?\""
+      },
+      {
+        "text": "\"বুঝেছি!\"",
+        "reading": "\"bujhechi!\"",
+        "english": "\"Got it!\""
+      }
+    ]
+  }
 }

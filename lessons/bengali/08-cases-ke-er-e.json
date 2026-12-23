@@ -129,5 +129,75 @@
       "Bengali": "বেড়ালটা বাড়িতে খাচ্ছে",
       "Notes": "bari + -te = at home; khacche = is eating"
     }
-  ]
+  ],
+  "story": {
+    "title": "Ollie meets my friend",
+    "lines": [
+      {
+        "text": "আমি কলকাতায় থাকি।",
+        "reading": "ami Kolkatay thaki.",
+        "english": "I live in Kolkata."
+      },
+      {
+        "text": "আমার একটা বেড়াল আছে।",
+        "reading": "amar ekta beral ache.",
+        "english": "I have a cat."
+      },
+      {
+        "text": "ওর নাম অলি।",
+        "reading": "or naam Ollie.",
+        "english": "His name is Ollie."
+      },
+      {
+        "text": "অলি বিছানায় ঘুমোচ্ছে।",
+        "reading": "Ollie bichanay ghumocche.",
+        "english": "Ollie is sleeping on the bed."
+      },
+      {
+        "text": "আমার বন্ধু আমাকে ফোন করলো।",
+        "reading": "amar bondhu amake phone korlo.",
+        "english": "My friend called me."
+      },
+      {
+        "text": "ও বললো, \"তোমার বাড়ি কোথায়?\"",
+        "reading": "o bollo, \"tomar bari kothay?\"",
+        "english": "He said, \"Where's your house?\""
+      },
+      {
+        "text": "আমি বললাম, \"আমার বাড়ি এখানে।\"",
+        "reading": "ami bollam, \"amar bari ekhane.\"",
+        "english": "I said, \"My house is here.\""
+      },
+      {
+        "text": "আমার বন্ধু এলো।",
+        "reading": "amar bondhu elo.",
+        "english": "My friend came."
+      },
+      {
+        "text": "ও অলিকে দেখলো।",
+        "reading": "o Ollie-ke dekhlo.",
+        "english": "He saw Ollie."
+      },
+      {
+        "text": "অলির খিদে পেয়েছে।",
+        "reading": "Ollie-r khide peyeche.",
+        "english": "Ollie is hungry."
+      },
+      {
+        "text": "আমি বললাম, \"অলিকে খাবার দাও।\"",
+        "reading": "ami bollam, \"Ollie-ke khabar dao.\"",
+        "english": "I said, \"Give Ollie food.\""
+      },
+      {
+        "text": "আমার বন্ধু অলিকে খাবার দিলো।",
+        "reading": "amar bondhu Ollie-ke khabar dilo.",
+        "english": "My friend gave Ollie food."
+      },
+      {
+        "text": "অলি আমার বন্ধুকে খুব ভালোবাসে।",
+        "reading": "Ollie amar bondhu-ke khub bhalobashe.",
+        "english": "Ollie really loves my friend."
+      }
+    ]
+  }
 }

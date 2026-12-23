@@ -186,7 +186,7 @@ function reviewPack(name, multi) {
     const queue = data.cards.slice();
     let card, flipped, shown, answered = 0, missed = 0, toast = "";
     const field = (f, cls) => card.values[f] ? `<div class="${cls}">${esc(card.values[f])}</div>` : "";
-    // packs with 'audio' speak a field: listening cards play it as the front, other cards once flipped
+    // packs with 'audio' speak a field: listening cards play it as the front; other cards only on 🔊 / r once flipped
     let audio = null;
     const play = () => {
       if (!data.audio || !(card.listen || flipped)) return;
@@ -222,7 +222,7 @@ function reviewPack(name, multi) {
           : `<button class="primary flip" onclick="flip()">Show answer <span class="kbd" style="color:inherit;border-color:rgba(255,255,255,.4)">space</span></button>`}
         <div class="toast">${toast}</div>`;
     }
-    window.flip = () => { flipped = true; toast = ""; draw(); if (!card.listen) play(); };
+    window.flip = () => { flipped = true; toast = ""; draw(); };
     window.rate = async q => {
       if (!flipped) return;
       flipped = null;

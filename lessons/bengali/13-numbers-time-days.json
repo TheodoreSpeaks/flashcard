@@ -4,16 +4,64 @@
  "body": "# Numbers, time and days\n\n**Numbers 1–10:** **ek, dui, tin, char, pach, choy, sat, aat, noy, dosh**. Bigger round numbers: **kuri** (20), **ponchash** (50), **eksho** (100), **ek hajar** (1000).\n\n**Counters.** When you count *things*, add **-ta** (or its variants) to the number: **ekta** (one), **duto** (two), **tinte** (three), **charte** (four), **pachta** (five). When you count *people*, use **-jon**: **ekjon, dujon, tinjon**. You already know **ekta kukur** (a dog); it's the same -ta.\n\n**Asking how many.** **koto?** is how much (money, amount): **koto dam?** **kota?** is how many (countable things): **kota beral?** For people, **kojon?** (how many people).\n\n**Telling the time.** The verb is **baje** (it strikes). **kota baje?** = what time is it? Answer with the counter: **pachta baje** (it's five o'clock). Add **-y** for \"at\": **pachtay** (at five), **kotay?** (at what time?). **sare** = half past: **sare charte** (4:30).\n\n| Word | Meaning |\n|---|---|\n| **kal** | yesterday / tomorrow (the tense tells you which) |\n| **porshu** | day before yesterday / day after tomorrow (by tense) |\n| **torshu** | three days ago / three days from now (by tense) |\n| **shokal** | morning (shokale = in the morning) |\n| **dupur** | midday, early afternoon |\n| **bikel** | late afternoon |\n| **shondhe** | evening (shondhebela = in the evening) |\n| **raat** | night (raate = at night) |\n| **minit / ghonta** | minute / hour |\n| **din / hapta / mash / bochor** | day / week / month / year (hapta is everyday; shoptaho is formal) |\n\n**Days of the week:** **Sombar** (Mon), **Mongolbar** (Tue), **Budhbar** (Wed), **Brihoshpotibar** (Thu), **Shukrobar** (Fri), **Shonibar** (Sat), **Robibar** (Sun). **bar** = day of the week, so **aaj ki bar?** = what day is it today? No word for \"on\" is needed: **Shonibar ashbo** = I'll come on Saturday.\n\n## Examples\n\n- **duto beral**: two cats\n- **tinjon lok**: three people\n- **kota baje?**: what time is it?\n- **sare charte baje**: it's half past four\n- **tumi kotay ashbe?**: what time will you come?\n- **ami porshu jabo**: I'll go the day after tomorrow\n- **o porshu elo**: he/she came the day before yesterday\n- **ek ghonta lagbe**: it'll take an hour\n- **etar dam koto?**: how much is this?\n\n## Common mistakes\n\n- ❌ **dui beral**. With a noun, use the counter form: ✅ **duto beral**, ✅ **dujon bondhu**.\n- ❌ **koto beral?** for \"how many cats\". Use ✅ **kota beral?** Keep **koto** for amounts and prices.\n- Don't use -ta for people when counting: ✅ **tinjon lok**, not tinte lok.\n\n## Words\n\nMoney and shopping: **taka** (money, rupees), **dam** (price), **sosta** (cheap), **dami** (expensive), **khuchro** (change, small notes), **koto dam?** (how much does it cost?).\n",
  "cards": [
   {
-   "English": "Numbers 1 to 5",
-   "Romanization": "ek, dui, tin, char, pach",
-   "Bengali": "এক, দুই, তিন, চার, পাঁচ",
-   "Notes": "pach has a nasal sound (পাঁচ); ek sounds close to 'ak'"
+   "English": "one",
+   "Romanization": "ek",
+   "Bengali": "এক",
+   "Notes": "sounds close to 'ak'; ekta = one (thing)"
   },
   {
-   "English": "Numbers 6 to 10",
-   "Romanization": "choy, sat, aat, noy, dosh",
-   "Bengali": "ছয়, সাত, আট, নয়, দশ",
-   "Notes": "aat (8) has a long a; noy (9) is the same word as 'is not'"
+   "English": "two",
+   "Romanization": "dui",
+   "Bengali": "দুই",
+   "Notes": "duto = two (things): duto beral"
+  },
+  {
+   "English": "three",
+   "Romanization": "tin",
+   "Bengali": "তিন",
+   "Notes": "tinte = three (things); tinjon = three people"
+  },
+  {
+   "English": "four",
+   "Romanization": "char",
+   "Bengali": "চার",
+   "Notes": "charte = four (things); sare charte = half past four"
+  },
+  {
+   "English": "five",
+   "Romanization": "pach",
+   "Bengali": "পাঁচ",
+   "Notes": "nasal a (পাঁচ); pachta baje = it's five o'clock"
+  },
+  {
+   "English": "six",
+   "Romanization": "choy",
+   "Bengali": "ছয়",
+   "Notes": "also written ছ; choyta = six (things)"
+  },
+  {
+   "English": "seven",
+   "Romanization": "sat",
+   "Bengali": "সাত",
+   "Notes": "short a, like 'shut' with an s"
+  },
+  {
+   "English": "eight",
+   "Romanization": "aat",
+   "Bengali": "আট",
+   "Notes": "long aa; don't mix it up with sat (7)"
+  },
+  {
+   "English": "nine",
+   "Romanization": "noy",
+   "Bengali": "নয়",
+   "Notes": "same word as 'is not' (o bhalo noy)"
+  },
+  {
+   "English": "ten",
+   "Romanization": "dosh",
+   "Bengali": "দশ",
+   "Notes": "dosh minit = ten minutes"
   },
   {
    "English": "twenty",
